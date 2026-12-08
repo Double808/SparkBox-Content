@@ -1,0 +1,15 @@
+# 严禁将运营内部账本、敏感配置或音视频文件提交至公开片单仓
+.env
+.env.*
+*.key
+*.pem
+creators.json
+rejected.json
+candidates.json
+*.draft.json
+*.mp4
+*.mkv
+*.mp3
+*.m4a
+.DS_Store
+Thumbs.db

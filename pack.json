@@ -1,0 +1,1226 @@
+{
+  "version": 1,
+  "publishedAt": "2026-12-08T19:48:00+08:00",
+  "categories": [
+    {
+      "id": "cosmos",
+      "name": "宇宙与自然",
+      "subjects": [
+        {
+          "id": "astronomy",
+          "name": "天文"
+        },
+        {
+          "id": "geography",
+          "name": "地理与人文"
+        },
+        {
+          "id": "biology",
+          "name": "生物与自然"
+        }
+      ]
+    },
+    {
+      "id": "science_tech",
+      "name": "科学与科技",
+      "subjects": [
+        {
+          "id": "science",
+          "name": "科学实验"
+        },
+        {
+          "id": "tech",
+          "name": "科技与工程"
+        }
+      ]
+    },
+    {
+      "id": "mind_lang",
+      "name": "思维与语言",
+      "subjects": [
+        {
+          "id": "math",
+          "name": "数学与逻辑"
+        },
+        {
+          "id": "chinese",
+          "name": "语文与阅读"
+        },
+        {
+          "id": "english",
+          "name": "英语"
+        },
+        {
+          "id": "history",
+          "name": "历史"
+        }
+      ]
+    },
+    {
+      "id": "art_sport",
+      "name": "艺术与运动",
+      "subjects": [
+        {
+          "id": "art",
+          "name": "美术与手工"
+        },
+        {
+          "id": "music",
+          "name": "音乐"
+        },
+        {
+          "id": "dance",
+          "name": "舞蹈"
+        },
+        {
+          "id": "sports",
+          "name": "体育"
+        }
+      ]
+    },
+    {
+      "id": "growth_life",
+      "name": "成长与生活",
+      "subjects": [
+        {
+          "id": "health",
+          "name": "安全与健康"
+        },
+        {
+          "id": "society",
+          "name": "社会与生活"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "col-dino",
+      "title": "🦖 恐龙与史前世界",
+      "subtitle": "重返远古地球与生命演化现场",
+      "match": {
+        "tagsAny": [
+          "恐龙与古生物",
+          "地球演化"
+        ]
+      }
+    },
+    {
+      "id": "col-experiment",
+      "title": "🧪 今天看个小实验",
+      "subtitle": "身边现象背后的奇妙物理与化学",
+      "match": {
+        "contentTypes": [
+          "experiment"
+        ],
+        "tagsAny": [
+          "趣味物理化学",
+          "生活科学"
+        ]
+      }
+    },
+    {
+      "id": "col-future-tech",
+      "title": "🤖 未来科技与工程",
+      "subtitle": "编程逻辑、机械传动与前沿发明",
+      "match": {
+        "subjects": [
+          "tech"
+        ],
+        "tagsAny": [
+          "Scratch/编程思维",
+          "机械结构",
+          "人工智能",
+          "航天探索"
+        ]
+      }
+    },
+    {
+      "id": "col-world",
+      "title": "🌍 世界大探索",
+      "subtitle": "各国人文风俗、地貌奇观与建筑美学",
+      "match": {
+        "subjects": [
+          "geography",
+          "history"
+        ],
+        "tagsAny": [
+          "世界风俗",
+          "中外文明",
+          "建筑与设计赏析"
+        ]
+      }
+    },
+    {
+      "id": "col-diy",
+      "title": "🛠️ 创意发明家",
+      "subtitle": "跟着视频就能动手复现的结构与造物",
+      "match": {
+        "contentTypes": [
+          "diy"
+        ],
+        "tagsAny": [
+          "机械结构",
+          "折纸几何与纸模 DIY"
+        ]
+      }
+    },
+    {
+      "id": "col-fact-check",
+      "title": "🕵️ 脑力挑战与辟谣",
+      "subtitle": "用科学证据和逻辑推理看穿网络传言",
+      "match": {
+        "tagsAny": [
+          "信息真伪辨别",
+          "逻辑谜题",
+          "思辨启蒙"
+        ]
+      }
+    },
+    {
+      "id": "col-nature",
+      "title": "🧭 自然与野外奇观",
+      "subtitle": "走进海洋、极地与身边的神奇动植物",
+      "match": {
+        "subjects": [
+          "biology"
+        ],
+        "tagsAny": [
+          "自然观察",
+          "极地与海洋",
+          "生态保护"
+        ]
+      }
+    },
+    {
+      "id": "col-life",
+      "title": "💼 百业与生活家",
+      "subtitle": "认识社会运转、安全常识与生活智慧",
+      "match": {
+        "subjects": [
+          "health",
+          "society"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "bili-BV1MN411M7Ek",
+      "platform": "bilibili",
+      "videoId": "BV1MN411M7Ek",
+      "sourceType": "official_embed",
+      "title": "TED-Ed 双语：恐龙灭绝的真实缘由",
+      "author": "晶晶电脑",
+      "durationSeconds": 307,
+      "subjects": [
+        "biology",
+        "english"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "恐龙与古生物",
+        "地球演化",
+        "TED-Ed/原版趣味短片"
+      ],
+      "parentOptIn": false,
+      "summary": "中英双语动画还原 6600 万年前小行星撞击地球引发尘埃遮天、光合作用停滞与生态链崩溃的过程，解释为何鸟类祖先得以幸存。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "小行星撞击地球后，并不是全靠爆炸直接把全球恐龙炸没的，真正让大型恐龙撑不住的连锁反应是什么？",
+          "referenceAnswer": "撞击扬起的巨量尘埃和烟雾遮挡阳光，植物无法光合作用大量枯死，导致食物链崩溃和全球变冷",
+          "hints": [
+            "天空被厚厚的灰尘挡住阳光之后，植物会发生什么？",
+            "吃草的恐龙没东西吃之后，食肉恐龙呢？"
+          ],
+          "keywords": [
+            "阳光",
+            "尘埃",
+            "植物",
+            "食物链",
+            "变冷"
+          ]
+        },
+        "openQuestions": [
+          "如果穿越回白垩纪末期，你觉得体型大好活下来，还是体型小、不挑食好活下来？为什么？"
+        ],
+        "handsOnIdea": null,
+        "english": {
+          "words": [
+            "dinosaur",
+            "asteroid",
+            "extinction"
+          ],
+          "prompt": "这集里出现了三个超酷的恐龙词汇，试着跟我念一遍吧：dinosaur、asteroid、extinction！"
+        }
+      }
+    },
+    {
+      "id": "bili-BV18K421h7pn",
+      "platform": "bilibili",
+      "videoId": "BV18K421h7pn",
+      "sourceType": "official_embed",
+      "title": "Kurzgesagt 科普动画：恐龙是怎样灭绝的",
+      "author": "月夜猫疯兔",
+      "durationSeconds": 762,
+      "subjects": [
+        "biology",
+        "geography"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "恐龙与古生物",
+        "地球演化"
+      ],
+      "parentOptIn": false,
+      "summary": "用精美动画视角探讨恐龙灭绝的另一大科学假说——印度德干暗色岩超级火山持续喷发如何改变大气成分与全球气候。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "除了小行星撞击，科学家为什么还会怀疑古代超级火山喷发也是恐龙灭绝的帮凶？",
+          "referenceAnswer": "超级火山长时间喷出大量温室气体和火山灰，剧烈改变全球气温与海洋酸度，破坏了生态系统",
+          "hints": [
+            "火山喷发不仅喷岩浆，还会往天上喷什么气体和灰尘？",
+            "气候剧烈变化对地球生态有什么影响？"
+          ],
+          "keywords": [
+            "火山",
+            "气候",
+            "气体",
+            "生态",
+            "温度"
+          ]
+        },
+        "openQuestions": [
+          "遇到科学界还没 100% 定论的争论，你觉得科学家靠什么去找到更多证据？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1gf4y1W7Dq",
+      "platform": "bilibili",
+      "videoId": "BV1gf4y1W7Dq",
+      "sourceType": "official_embed",
+      "title": "Kurzgesagt：宇宙中最极端的天体——黑洞终极指南",
+      "author": "青知字幕组",
+      "durationSeconds": 737,
+      "subjects": [
+        "astronomy"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "黑洞",
+        "太阳系",
+        "航天探索"
+      ],
+      "parentOptIn": false,
+      "summary": "深入浅出科普恒星级与超大质量黑洞的诞生过程、事件视界的概念，以及黑洞周围奇妙的时间变慢与引力效应。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果跟同学解释什么是黑洞的『事件视界』，你会怎么用一句大白话讲清楚？",
+          "referenceAnswer": "它是黑洞周围的一条临界边界，一旦越过这条线，连光都因为引力太强而逃不出来",
+          "hints": [
+            "宇宙里跑得最快的东西是什么？",
+            "跨过这条边界之后还能回头吗？"
+          ],
+          "keywords": [
+            "边界",
+            "光",
+            "引力",
+            "逃不出",
+            "视界"
+          ]
+        },
+        "openQuestions": [
+          "假设把太阳瞬间换成同等质量的黑洞，地球会被立刻吸进去，还是继续绕着转？猜猜看！"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1MZ4y1F7Cq",
+      "platform": "bilibili",
+      "videoId": "BV1MZ4y1F7Cq",
+      "sourceType": "official_embed",
+      "title": "星球研究所：报告地球，这里是中国空间站！",
+      "author": "星球研究所",
+      "durationSeconds": 568,
+      "subjects": [
+        "astronomy",
+        "tech"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "航天探索",
+        "航空航天",
+        "机械结构"
+      ],
+      "parentOptIn": false,
+      "summary": "全景回顾中国天宫空间站从天和核心舱到问天、梦天实验舱在轨组装的历程，展现航天员在太空中生活与开展科学实验的细节。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "中国空间站那么大，为什么不直接一次发射上天，而要拆成好几个舱段在太空中像拼积木一样对接？",
+          "referenceAnswer": "单枚火箭的运载重量和整流罩空间有限，分舱段发射再在轨对接能建成更大、功能更全的空间站",
+          "hints": [
+            "想想运载火箭一次能扛多重的东西？",
+            "在太空里拼装和在地面拼装有什么区别？"
+          ],
+          "keywords": [
+            "火箭",
+            "运载",
+            "对接",
+            "分舱",
+            "组装"
+          ]
+        },
+        "openQuestions": [
+          "如果让你当一天中国空间站的航天员，你最想在失重环境里做哪件地球上做不到的事？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1SU4y1A7wX",
+      "platform": "bilibili",
+      "videoId": "BV1SU4y1A7wX",
+      "sourceType": "official_embed",
+      "title": "星球研究所：中国从哪里来？——以地理的视角",
+      "author": "星球研究所",
+      "durationSeconds": 548,
+      "subjects": [
+        "geography"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "地球演化",
+        "世界风俗",
+        "自然观察"
+      ],
+      "parentOptIn": false,
+      "summary": "从板块碰撞抬升青藏高原讲起，展现中国三级阶梯地貌、大江大河与季风气候如何共同塑造出丰富多样的自然与人文画卷。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "青藏高原隆起之后，为什么对中国东部的大江大河和气候产生了那么巨大的影响？",
+          "referenceAnswer": "地势西高东低让长江黄河向东奔流，高大的高原还深刻影响了季风环流和降水分布",
+          "hints": [
+            "水往低处流，高原在西边会让大河往哪个方向流？",
+            "这么高的山脉对风和水汽会有什么作用？"
+          ],
+          "keywords": [
+            "西高东低",
+            "河流",
+            "季风",
+            "阶梯",
+            "青藏高原"
+          ]
+        },
+        "openQuestions": [
+          "你去过或者最想去中国哪个地貌最特别的地方（比如高原、沙漠、海岛或喀斯特溶洞）？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1YK4y1W71V",
+      "platform": "bilibili",
+      "videoId": "BV1YK4y1W71V",
+      "sourceType": "official_embed",
+      "title": "倾听深海：这是海洋动物的声音，你听过吗？",
+      "author": "刺猬体验",
+      "durationSeconds": 247,
+      "subjects": [
+        "biology"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "极地与海洋",
+        "生态保护",
+        "自然观察"
+      ],
+      "parentOptIn": false,
+      "summary": "带你聆听鲸鱼、海豚等海洋生物在水下交流与导航的真实声波，并反思人类航运噪音与海洋垃圾对深海生态的影响。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "深海里光线很暗，鲸鱼和海豚为什么特别依赖『声音』来生存？",
+          "referenceAnswer": "声音在水里传播很快很远，它们靠声音彼此沟通、寻找同伴和用回声定位辨别方向与猎物",
+          "hints": [
+            "水下黑漆漆的看不清，声音和光谁在海里传得更远？",
+            "除了聊天，声音还能帮它们找路吗？"
+          ],
+          "keywords": [
+            "声音",
+            "沟通",
+            "定位",
+            "导航",
+            "传播"
+          ]
+        },
+        "openQuestions": [
+          "要是你是一只生活在海里的座头鲸，遇到大货轮轰隆隆开过，你会有什么感受？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Dd1HzVENm",
+      "platform": "bilibili",
+      "videoId": "BV1Dd1HzVENm",
+      "sourceType": "official_embed",
+      "title": "毕导：生活中的气流振动与声音原理",
+      "author": "毕导",
+      "durationSeconds": 754,
+      "subjects": [
+        "science"
+      ],
+      "contentType": "experiment",
+      "tags": [
+        "趣味物理化学",
+        "生活科学"
+      ],
+      "parentOptIn": false,
+      "summary": "从幽默的日常现象切入，用流体力学与化学原理解释气体流速、通道振动与气味分子之间的区别。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果跟家里人分享今天学到的冷知识，为什么声音响不响和气味浓不浓其实是两码事？",
+          "referenceAnswer": "响声主要取决于气体排出的速度和振动，而气味来自微量的化学分子成分",
+          "hints": [
+            "想想吹气球松手时为什么会响？",
+            "声音是振动产生的还是气味分子产生的？"
+          ],
+          "keywords": [
+            "速度",
+            "气流",
+            "振动",
+            "分子",
+            "气味"
+          ]
+        },
+        "openQuestions": [
+          "生活中还有哪些声音也是靠气流让物体振动发出来的（比如某种乐器或日常物品）？"
+        ],
+        "handsOnIdea": "如果家里刚好有气球，吹鼓后捏住气球口慢慢拉宽缝隙放气，听听音调会不会跟着缝隙松紧变化，不试也没关系！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1g6kSz7Ecj",
+      "platform": "bilibili",
+      "videoId": "BV1g6kSz7Ecj",
+      "sourceType": "official_embed",
+      "title": "科学实验探秘：焰色反应是物理变化吗？",
+      "author": "炫酷的Mr氧",
+      "durationSeconds": 714,
+      "subjects": [
+        "science"
+      ],
+      "contentType": "experiment",
+      "tags": [
+        "趣味物理化学",
+        "思辨启蒙"
+      ],
+      "parentOptIn": false,
+      "summary": "通过绚丽的金属盐火焰实验与原子电子跃迁原理，拆解“焰色反应到底是物理变化还是化学变化”这一经典科学思辨题。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么烟花在夜空里能绽放出五颜六色的光，焰色反应发光的关键原因是什么？",
+          "referenceAnswer": "不同金属元素受热时，电子吸收能量跳到高能级再落回低能级，释放出特定颜色的光",
+          "hints": [
+            "不同的金属烧起来颜色一样吗？",
+            "原子的电子受热后能量变化会释放出什么？"
+          ],
+          "keywords": [
+            "金属",
+            "电子",
+            "能量",
+            "跃迁",
+            "颜色"
+          ]
+        },
+        "openQuestions": [
+          "看完这集，你觉得以后看烟花的时候，会不会忍不住猜猜哪种颜色里藏着哪种金属元素？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1LwyVzsETP",
+      "platform": "bilibili",
+      "videoId": "BV1LwyVzsETP",
+      "sourceType": "official_embed",
+      "title": "毕的二阶导：同样是牛奶，凭啥一个保15天一个能放三个月？",
+      "author": "毕的二阶导",
+      "durationSeconds": 212,
+      "subjects": [
+        "science",
+        "society"
+      ],
+      "contentType": "experiment",
+      "tags": [
+        "生活科学",
+        "厨房科学/生活技能",
+        "信息真伪辨别"
+      ],
+      "parentOptIn": false,
+      "summary": "用通俗有趣的科普对比巴氏杀菌奶与超高温瞬时灭菌常温奶的工艺差异，破除“保质期长就一定加了防腐剂”的常见误区。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "常温牛奶能放好几个月不坏，是不是因为里面加了很多防腐剂？真正靠的是什么技术？",
+          "referenceAnswer": "不是靠防腐剂，而是靠超高温瞬时灭菌把几乎所有细菌杀灭，再加上无菌多层包装隔绝外界空气和细菌",
+          "hints": [
+            "牛奶变质主要是谁在捣乱？",
+            "除了高温杀菌，包装盒起到了什么作用？"
+          ],
+          "keywords": [
+            "高温",
+            "灭菌",
+            "细菌",
+            "包装",
+            "防腐剂"
+          ]
+        },
+        "openQuestions": [
+          "家里冰箱的鲜奶和常温奶，你平时更喜欢喝哪一种？猜猜为什么鲜奶必须冷藏？"
+        ],
+        "handsOnIdea": "下次喝完牛奶如果顺手，可以翻看一眼包装盒上的配料表和杀菌方式，看看它写的是不是只有生牛乳，不看也没关系！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1uf4y1P7v8",
+      "platform": "bilibili",
+      "videoId": "BV1uf4y1P7v8",
+      "sourceType": "official_embed",
+      "title": "乐高机械基础：3 种齿轮减速增力装置",
+      "author": "凌小文Val",
+      "durationSeconds": 316,
+      "subjects": [
+        "tech"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "机械结构",
+        "生活科学"
+      ],
+      "parentOptIn": false,
+      "summary": "演示如何用小齿轮带动大齿轮实现减速增扭，让机械结构获得更大的爬坡动力。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "想让一辆积木小车速度变慢一点，但爬陡坡的力气变大很多，应该用大齿轮带小齿轮，还是小齿轮带大齿轮？",
+          "referenceAnswer": "用小齿轮去带动大齿轮，实现减速增力",
+          "hints": [
+            "小齿轮转好几圈，大齿轮才转一圈，谁更省力？",
+            "回想一下视频里的爬坡改装"
+          ],
+          "keywords": [
+            "小齿轮",
+            "大齿轮",
+            "减速"
+          ]
+        },
+        "openQuestions": [
+          "变速自行车上陡坡时调到省力档，你觉得链条是挂在后轮的大齿轮还是小齿轮上？"
+        ],
+        "handsOnIdea": "如果手边有积木齿轮或变速自行车，空转踏板观察一下大小齿轮转圈圈数的差别就很直观啦！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1HX4y1K7RK",
+      "platform": "bilibili",
+      "videoId": "BV1HX4y1K7RK",
+      "sourceType": "official_embed",
+      "title": "科技启蒙：机器人的结构和核心原理",
+      "author": "康桥2019",
+      "durationSeconds": 404,
+      "subjects": [
+        "tech"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "机器人",
+        "人工智能",
+        "机械结构"
+      ],
+      "parentOptIn": false,
+      "summary": "清晰拆解现代机器人的三大核心组成——感知环境的传感器、负责思考决策的控制器，以及执行动作的驱动机构。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果把机器人比作一个人，它的『眼睛耳朵』『大脑』和『手脚肌肉』分别对应哪三个核心部分？",
+          "referenceAnswer": "传感器相当于眼睛耳朵，控制器相当于大脑，电机等驱动执行机构相当于手脚肌肉",
+          "hints": [
+            "用来感知距离和光线的零件叫什么？",
+            "给电机发指令做决定的核心叫什么？"
+          ],
+          "keywords": [
+            "传感器",
+            "控制器",
+            "大脑",
+            "执行",
+            "电机"
+          ]
+        },
+        "openQuestions": [
+          "如果让你设计一台专门帮家里干活的小机器人，你最想给它装什么神奇的传感器？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Y34y1a76J",
+      "platform": "bilibili",
+      "videoId": "BV1Y34y1a76J",
+      "sourceType": "official_embed",
+      "title": "Scratch3 零基础：10分钟做出你的第一个弹球小游戏",
+      "author": "loyqngui",
+      "durationSeconds": 454,
+      "subjects": [
+        "tech",
+        "math"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "Scratch/编程思维",
+        "空间几何"
+      ],
+      "parentOptIn": false,
+      "summary": "一步步演示在 Scratch 中利用碰撞侦测、角度反弹和循环移动积木完成经典弹球小游戏。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "在弹球小游戏里，小球飞过来碰到挡板后怎么知道该往回弹呢？程序里最关键要判断什么？",
+          "referenceAnswer": "循环检测小球是否碰到挡板角色，一旦碰到就改变运动方向继续移动",
+          "hints": [
+            "程序需要一直侦测小球碰到了谁？",
+            "碰到挡板之后要改速度还是改方向？"
+          ],
+          "keywords": [
+            "碰到",
+            "挡板",
+            "方向",
+            "旋转",
+            "反弹"
+          ]
+        },
+        "openQuestions": [
+          "如果让你给这个弹球游戏加一个好玩的创意道具，你会设计什么效果？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1ye411x7Yg",
+      "platform": "bilibili",
+      "videoId": "BV1ye411x7Yg",
+      "sourceType": "official_embed",
+      "title": "用 Scratch 自己做一个互动答题闯关机",
+      "author": "老铁江湖",
+      "durationSeconds": 730,
+      "subjects": [
+        "tech",
+        "math"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "Scratch/编程思维",
+        "逻辑谜题"
+      ],
+      "parentOptIn": false,
+      "summary": "使用询问等待积木与『如果…那么…否则…』条件分支积木，制作自动判题计分的小程序。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "想让电脑判断玩家输入的答案对不对，答对加分、答错提示，核心会用到哪种逻辑积木？",
+          "referenceAnswer": "『如果…那么…否则…』条件判断积木",
+          "hints": [
+            "分两种情况走不同分支的积木叫什么？",
+            "以『如果』开头的那个积木"
+          ],
+          "keywords": [
+            "如果",
+            "否则",
+            "条件",
+            "判断"
+          ]
+        },
+        "openQuestions": [
+          "如果你编一个答题游戏去考考爸妈，你最想出一道什么领域的刁钻问题？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV19z4y1p7C8",
+      "platform": "bilibili",
+      "videoId": "BV19z4y1p7C8",
+      "sourceType": "official_embed",
+      "title": "脑力挑战：三神谜题（史上最烧脑的逻辑谜题）",
+      "author": "幻想奇术师",
+      "durationSeconds": 224,
+      "subjects": [
+        "math"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "逻辑谜题",
+        "思辨启蒙"
+      ],
+      "parentOptIn": false,
+      "summary": "通过科幻迫降情景演示经典的“真话神、假话神、随机神”逻辑谜题，训练嵌套假设与反向排除的严密推理能力。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "面对一个永远说真话、一个永远说假话，还有一个随机乱说的神，为什么第一步必须先排除那个『随机乱说』的神？",
+          "referenceAnswer": "因为随机神的回答没有任何规律，无法提供可靠信息，必须先锁定一个确定不说随机话的对象才能继续推理",
+          "hints": [
+            "如果问到那个随机乱回答的人，他的答案能用来推理吗？",
+            "逻辑推理最怕遇到哪种不可预测的干扰？"
+          ],
+          "keywords": [
+            "随机",
+            "规律",
+            "排除",
+            "确定",
+            "推理"
+          ]
+        },
+        "openQuestions": [
+          "你平时喜欢玩推理游戏、数独或者猜谜语吗？最喜欢哪种动脑筋的挑战？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1hL4y1L7Tj",
+      "platform": "bilibili",
+      "videoId": "BV1hL4y1L7Tj",
+      "sourceType": "official_embed",
+      "title": "诗词故事：苏轼《和董传留别》与“腹有诗书气自华”",
+      "author": "航为传习社",
+      "durationSeconds": 687,
+      "subjects": [
+        "chinese",
+        "history"
+      ],
+      "contentType": "story",
+      "tags": [
+        "古诗词",
+        "成语典故",
+        "中外文明"
+      ],
+      "parentOptIn": false,
+      "summary": "结合北宋风貌与苏轼早年交友轶事，讲述名句“粗缯大布裹生涯，腹有诗书气自华”的创作背景与豁达人生气度。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "苏轼写『粗缯大布裹生涯，腹有诗书气自华』，他想夸赞朋友身上哪一种比华丽衣服更珍贵的气质？",
+          "referenceAnswer": "哪怕穿着朴素，只要内心读过很多书、有学识修养，自然会散发出从容自信的光彩",
+          "hints": [
+            "『粗缯大布』指的是什么样的衣服？",
+            "『腹有诗书』说的是肚子里装了什么？"
+          ],
+          "keywords": [
+            "读书",
+            "学识",
+            "气质",
+            "朴素",
+            "修养"
+          ]
+        },
+        "openQuestions": [
+          "如果让你选一句最酷的古诗词当自己的座右铭，你会想到哪一句？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1AM4y1a7iG",
+      "platform": "bilibili",
+      "videoId": "BV1AM4y1a7iG",
+      "sourceType": "official_embed",
+      "title": "TED-Ed 双语：“嘭”——为什么爆米花会炸开？",
+      "author": "晶晶电脑",
+      "durationSeconds": 320,
+      "subjects": [
+        "english",
+        "science"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "TED-Ed/原版趣味短片",
+        "厨房科学/生活技能",
+        "生活科学"
+      ],
+      "parentOptIn": false,
+      "summary": "中英双语趣味短片揭秘普通玉米和爆裂玉米的区别：坚硬外壳锁住内部水分，受热变成高压蒸汽瞬间冲破外壳让淀粉膨化成蓬松爆米花。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么只有专门的爆裂玉米粒一加热就会『嘭』地炸成大白花，而普通甜玉米却炸不出来？",
+          "referenceAnswer": "爆裂玉米有特别坚硬致密的外壳，能把里面受热变成的水蒸气憋出高压，最后瞬间炸开让淀粉膨化",
+          "hints": [
+            "玉米粒里面藏着什么东西受热会变成蒸汽？",
+            "要是外壳太软漏气了，还能憋出高压炸开吗？"
+          ],
+          "keywords": [
+            "外壳",
+            "水蒸气",
+            "高压",
+            "淀粉",
+            "膨化"
+          ]
+        },
+        "openQuestions": [
+          "看电影时你最喜欢吃焦糖味、黄油味还是原味的爆米花？"
+        ],
+        "handsOnIdea": null,
+        "english": {
+          "words": [
+            "popcorn",
+            "steam",
+            "pressure"
+          ],
+          "prompt": "这集里爆米花炸开的三个英文关键词很好记，跟我一起读读看：popcorn、steam、pressure！"
+        }
+      }
+    },
+    {
+      "id": "bili-BV19t411U7QC",
+      "platform": "bilibili",
+      "videoId": "BV19t411U7QC",
+      "sourceType": "official_embed",
+      "title": "动历史：古代快递与驿站的意想不到冷知识",
+      "author": "动历史",
+      "durationSeconds": 227,
+      "subjects": [
+        "history",
+        "society"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "中外文明",
+        "世界风俗"
+      ],
+      "parentOptIn": false,
+      "summary": "用轻快动画还原中国古代驿站接力换马、八百里加急与民间信局的运作方式，对比古今信息与包裹传递的速度奇迹。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "古代没有汽车和飞机，『八百里加急』靠什么办法让信件跑得比一匹马快得多？",
+          "referenceAnswer": "每隔一段路就设立驿站，快递员一到就换一匹体力充沛的新马甚至换人接力狂奔",
+          "hints": [
+            "一匹马跑累了怎么办？",
+            "像运动会里的什么比赛一样一棒接一棒？"
+          ],
+          "keywords": [
+            "驿站",
+            "换马",
+            "接力",
+            "加急"
+          ]
+        },
+        "openQuestions": [
+          "如果古代也有『快递好评』，你觉得给唐朝的驿卒写评价会夸他们什么？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1FL4y1K7Ve",
+      "platform": "bilibili",
+      "videoId": "BV1FL4y1K7Ve",
+      "sourceType": "official_embed",
+      "title": "创意几何折纸：独特结构的 3D 立体几何体教程",
+      "author": "大师兄手工折纸",
+      "durationSeconds": 618,
+      "subjects": [
+        "art",
+        "math"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "折纸几何与纸模 DIY",
+        "空间几何"
+      ],
+      "parentOptIn": false,
+      "summary": "细致演示如何通过等分折痕与对称折叠，把一张平面的纸变成充满几何美感与结构强度的 3D 立体造型。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "一张软趴趴的平面纸，为什么按照规律折出很多折痕组合成 3D 几何体后，反而会变得挺括结实？",
+          "referenceAnswer": "三角形和多面体折叠结构能把受力均匀分散开，大大增强纸张的抗弯和支撑能力",
+          "hints": [
+            "平面纸容易弯，但折成折扇或瓦楞波浪后是不是更硬了？",
+            "几何图形里哪种结构特别稳固？"
+          ],
+          "keywords": [
+            "折痕",
+            "结构",
+            "支撑",
+            "立体",
+            "对称"
+          ]
+        },
+        "openQuestions": [
+          "生活里你见过哪些东西也用到了类似折纸的折叠设计（比如纸箱、折扇或太空太阳能板）？"
+        ],
+        "handsOnIdea": "如果桌边刚好有张废草稿纸，可以随手折成手风琴波浪形试试它能不能托起一支笔，不试也没关系！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1o54y1r7hq",
+      "platform": "bilibili",
+      "videoId": "BV1o54y1r7hq",
+      "sourceType": "official_embed",
+      "title": "古典乐入门：一次性看懂交响乐团的乐器与站位",
+      "author": "马蒂斯思",
+      "durationSeconds": 513,
+      "subjects": [
+        "music"
+      ],
+      "contentType": "story",
+      "tags": [
+        "乐器与名曲",
+        "建筑与设计赏析"
+      ],
+      "parentOptIn": false,
+      "summary": "拆解交响乐团弦乐、木管、铜管、打击乐四大家族的音色分工，揭秘为什么不同乐器在舞台上的座位排布大有讲究。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "交响乐团演出时，为什么音量特别大的铜管和打击乐通常坐在舞台最后排，而小提琴等弦乐坐在最前面？",
+          "referenceAnswer": "为了平衡不同乐器的音量，防止大音量乐器盖过柔和的弦乐，让观众听到层次分明的合奏",
+          "hints": [
+            "大鼓和小号的声音比小提琴大还是小？",
+            "要是把大鼓放最前排，观众还能听清小提琴吗？"
+          ],
+          "keywords": [
+            "音量",
+            "平衡",
+            "弦乐",
+            "铜管",
+            "打击乐"
+          ]
+        },
+        "openQuestions": [
+          "如果请你去交响乐团里挑一件乐器客串一天，你会选气场超强的大鼓、酷酷的小号还是优雅的小提琴？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1s3411H7KY",
+      "platform": "bilibili",
+      "videoId": "BV1s3411H7KY",
+      "sourceType": "official_embed",
+      "title": "节奏与律动入门：跳舞怎么听懂鼓点与数拍子？",
+      "author": "爱编舞的肉肉",
+      "durationSeconds": 493,
+      "subjects": [
+        "dance",
+        "music"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "街舞与体能协调",
+        "乐器与名曲"
+      ],
+      "parentOptIn": false,
+      "summary": "用直观的八拍计数与重拍拆解，带大童听出流行音乐里的底鼓、军鼓和节拍规律，告别跳舞抢拍或慢半拍。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "跳舞数拍子时，为什么老师总是提醒我们先去听音乐里的『鼓点重音』而不是光顾着听歌词？",
+          "referenceAnswer": "鼓点决定了整首歌稳定的节奏骨架，抓准重拍就能让身体动作和音乐严丝合缝地卡上点",
+          "hints": [
+            "歌词的快慢经常变化，但哪一种乐器一直在稳稳打拍子？",
+            "抓准鼓点对卡点动作有什么帮助？"
+          ],
+          "keywords": [
+            "鼓点",
+            "节奏",
+            "重拍",
+            "卡点",
+            "八拍"
+          ]
+        },
+        "openQuestions": [
+          "你平时听到特别带感的音乐，会忍不住跟着点头或者用脚打拍子吗？"
+        ],
+        "handsOnIdea": "待会儿如果听到喜欢的歌，可以随手用手指在腿上跟着鼓点轻轻数一轮 1 到 8 拍玩玩，不试也没关系！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1rJ411p7MN",
+      "platform": "bilibili",
+      "videoId": "BV1rJ411p7MN",
+      "sourceType": "official_embed",
+      "title": "足球中的物理：不可思议的“香蕉球”任意球原理",
+      "author": "薛定谔的9叔",
+      "durationSeconds": 203,
+      "subjects": [
+        "sports",
+        "science"
+      ],
+      "contentType": "experiment",
+      "tags": [
+        "球类与奥运故事",
+        "趣味物理化学"
+      ],
+      "parentOptIn": false,
+      "summary": "解析 1997 年卡洛斯经典 35 米外脚背任意球弧线背后的马格努斯效应——高速旋转的足球如何借空气流速差在空中拐弯。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "足球飞在半空中又没有方向盘，为什么踢出强烈旋转后，它能像香蕉一样绕过人墙拐进死角？",
+          "referenceAnswer": "高速旋转让球两侧的空气流速不同、压强产生差值，空气把球推向压强小的一侧，这就是马格努斯效应",
+          "hints": [
+            "球在飞的同时，本身还在做什么动作？",
+            "球左右两边的空气压强变得不一样之后，会把球往哪推？"
+          ],
+          "keywords": [
+            "旋转",
+            "空气",
+            "压强",
+            "马格努斯",
+            "弧线"
+          ]
+        },
+        "openQuestions": [
+          "除了足球的香蕉球，你觉得乒乓球或羽毛球里是不是也能看到这种旋转拐弯的绝招？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1kf4y1e7yd",
+      "platform": "bilibili",
+      "videoId": "BV1kf4y1e7yd",
+      "sourceType": "official_embed",
+      "title": "安全急救必备：海姆立克急救法“剪刀、石头、布”口诀",
+      "author": "米果儿",
+      "durationSeconds": 147,
+      "subjects": [
+        "health"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "急救与防灾"
+      ],
+      "parentOptIn": false,
+      "summary": "用好记的“剪刀、石头、布”定位法，演示异物卡喉窒息时如何利用腹部快速冲击产生气流冲出异物，掌握关键时刻能救命的技能。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "海姆立克急救法的口诀是『剪刀、石头、布』，这三步分别帮我们做什么？",
+          "referenceAnswer": "剪刀（两指）在肚脐上方找准位置，石头（握拳）顶住该点，布（另一只手包住拳头）快速向内向上冲击腹部",
+          "hints": [
+            "第一步『剪刀』两根手指是放在肚脐上面找什么用的？",
+            "最后一步『布』包住拳头后，要往哪个方向用力？"
+          ],
+          "keywords": [
+            "肚脐",
+            "握拳",
+            "向上",
+            "向内",
+            "冲击"
+          ]
+        },
+        "openQuestions": [
+          "除了记住这个急救法，你觉得平时吃果冻、坚果或者吃东西时，养成什么小习惯最能预防呛噎？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1mzWrzgEm6",
+      "platform": "bilibili",
+      "videoId": "BV1mzWrzgEm6",
+      "sourceType": "official_embed",
+      "title": "瞻云科普：人睡觉的时候，大脑都在偷偷干什么？",
+      "author": "瞻云Mind",
+      "durationSeconds": 761,
+      "subjects": [
+        "health",
+        "biology"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "营养睡眠",
+        "自然观察"
+      ],
+      "parentOptIn": false,
+      "summary": "揭秘睡眠并不是大脑“关机”，而是大脑忙着清理白天积累的代谢废物、整理巩固长期记忆以及修复神经系统的黄金维护期。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "原来人睡着以后大脑并没有休息偷懒，它在夜里悄悄帮我们做的两件超级重要的工作是什么？",
+          "referenceAnswer": "清理白天大脑产生的代谢废物，并且把白天学到的重要知识整理巩固进长期记忆里",
+          "hints": [
+            "大脑像电脑一样，晚上需要清理什么『垃圾』？",
+            "白天刚背过的东西，睡一觉之后为什么反而记得更牢？"
+          ],
+          "keywords": [
+            "清理",
+            "废物",
+            "记忆",
+            "整理",
+            "修复"
+          ]
+        },
+        "openQuestions": [
+          "知道睡觉其实是在给大脑做『夜间升级大扫除』之后，你对早睡这件事有没有一点新看法？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1e34y1b7NY",
+      "platform": "bilibili",
+      "videoId": "BV1e34y1b7NY",
+      "sourceType": "official_embed",
+      "title": "印钞厂揭秘：人民币是怎么制作出来的？",
+      "author": "蒙面科普说",
+      "durationSeconds": 333,
+      "subjects": [
+        "society",
+        "tech"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "财商启蒙",
+        "职业体验",
+        "机械结构"
+      ],
+      "parentOptIn": false,
+      "summary": "走进印钞流水线，揭秘纸币并不是普通木浆纸，而是用棉短绒制成，并融合水印、安全线、凹版印刷等多重精密防伪工艺。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "纸币每天在大家手里摸来摸去、折来折去，为什么不像普通作业本纸那样一碰水就烂，还很难被伪造？",
+          "referenceAnswer": "纸币用的是韧性极强的特种棉质印钞纸，而且印制时加入了水印、安全线和凹凸手感等多重高难度防伪技术",
+          "hints": [
+            "印钞纸的原料和普通木头造的纸一样吗？",
+            "摸一摸纸币表面或者对着光看，能发现哪些防伪小机关？"
+          ],
+          "keywords": [
+            "棉",
+            "防伪",
+            "水印",
+            "安全线",
+            "凹凸"
+          ]
+        },
+        "openQuestions": [
+          "现在大家出门经常用手机扫码付款，你觉得未来纸币会完全消失吗？为什么？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    }
+  ]
+}
