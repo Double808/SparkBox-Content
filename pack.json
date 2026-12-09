@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "publishedAt": "2026-12-08T19:48:00+08:00",
+  "version": 2,
+  "publishedAt": "2026-12-09T16:20:00+08:00",
   "categories": [
     {
       "id": "cosmos",
@@ -202,9 +202,1098 @@
           "society"
         ]
       }
+    },
+    {
+      "id": "col-sports",
+      "title": "⚽ 动起来 · 运动技能",
+      "subtitle": "球类基本功与科学体能练习，看完就去动一动",
+      "match": {
+        "subjects": [
+          "sports"
+        ]
+      }
     }
   ],
   "items": [
+    {
+      "id": "bili-BV1R34y1Y7yN",
+      "platform": "bilibili",
+      "videoId": "BV1R34y1Y7yN",
+      "sourceType": "official_embed",
+      "title": "大象粪场：云南野象谷最有意思的生态观察",
+      "author": "无穷小亮的科普日常",
+      "durationSeconds": 317,
+      "subjects": [
+        "biology",
+        "geography"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "自然观察",
+        "生态保护"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "带孩子走进云南野象谷，通过观察亚洲象留下的痕迹与排泄物，了解野生动物的食性、迁徙习性与森林生态循环。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "科学家和博物学者在野外找不到大象的时候，为什么能靠观察大象的粪便了解它的生活？",
+          "referenceAnswer": "粪便里能看出大象吃过什么植物、走过哪些路线，以及健康和年龄情况",
+          "hints": [
+            "大象吃进去的植物纤维会完全消化掉吗？",
+            "沿着痕迹还能知道它往哪边走了"
+          ],
+          "keywords": [
+            "食物",
+            "植物",
+            "路线",
+            "痕迹",
+            "生态"
+          ]
+        },
+        "openQuestions": [
+          "如果有一天你去野生动物园或大自然观察，你最想追踪哪种动物留下的线索？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1GfLw6vEbY",
+      "platform": "bilibili",
+      "videoId": "BV1GfLw6vEbY",
+      "sourceType": "official_embed",
+      "title": "网络热传生物鉴定 第60期：看懂自然界的奇妙伪装",
+      "author": "无穷小亮的科普日常",
+      "durationSeconds": 552,
+      "subjects": [
+        "biology",
+        "society"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "自然观察",
+        "信息真伪辨别"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "用动物分类学与生活习性拆解网友拍到的各种稀奇古怪生物视频，教孩子区分真实奇特物种与拍摄错觉、剪辑套路。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "刷到网上特别奇怪、看起来像外星生物的视频时，小亮老师通常会先看哪些线索来查明真相？",
+          "referenceAnswer": "观察生物身体结构特征、生活环境，并核实有没有剪辑或角度错觉",
+          "hints": [
+            "想想他是看标题吓不吓人，还是先看动物长了几个脚、什么花纹？"
+          ],
+          "keywords": [
+            "结构",
+            "特征",
+            "环境",
+            "错觉",
+            "证据"
+          ]
+        },
+        "openQuestions": [
+          "你在生活里见过最让你惊讶的小虫子或植物是什么？它长得像什么？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1qx411V7uv",
+      "platform": "bilibili",
+      "videoId": "BV1qx411V7uv",
+      "sourceType": "official_embed",
+      "title": "金属置换：一个化学反应换出一片金属森林",
+      "author": "美丽科学BOS",
+      "durationSeconds": 152,
+      "subjects": [
+        "science"
+      ],
+      "contentType": "experiment",
+      "tags": [
+        "趣味物理化学",
+        "生活科学"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "用显微摄影记录锌、铜、银等金属在溶液中的置换反应，在镜头下像魔法一样生长出闪烁的金属结晶“森林”。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么把一种金属放进另一种金属的溶液里，就能像种树一样长出漂亮的“金属森林”？",
+          "referenceAnswer": "更活泼的金属把原本溶液里的金属“挤”了出来，让它重新变成固体结晶生长",
+          "hints": [
+            "还记得哪一种金属更活跃、更有“抢座位”的本事吗？"
+          ],
+          "keywords": [
+            "置换",
+            "金属",
+            "结晶",
+            "生长",
+            "活泼"
+          ]
+        },
+        "openQuestions": [
+          "如果让你用显微镜拍一个变化过程，你最想拍家里哪种东西的变化？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1eqkYBsEbM",
+      "platform": "bilibili",
+      "videoId": "BV1eqkYBsEbM",
+      "sourceType": "official_embed",
+      "title": "晶体花园：在培养皿里种出四季色彩",
+      "author": "美丽科学BOS",
+      "durationSeconds": 168,
+      "subjects": [
+        "science",
+        "art"
+      ],
+      "contentType": "experiment",
+      "tags": [
+        "趣味物理化学",
+        "生活科学"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "展示盐类晶体在溶液蒸发与过饱和条件下有序排列、绽放出如四季花朵般几何形态的微观过程。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么水慢慢变少之后，原本看不见的溶解物会重新变成形状规则的小晶体？",
+          "referenceAnswer": "水蒸发后溶液太挤了，物质分子只好整齐排好队析出变成晶体",
+          "hints": [
+            "水越来越少，里面的小微粒还装得下吗？"
+          ],
+          "keywords": [
+            "溶解",
+            "蒸发",
+            "晶体",
+            "排列",
+            "规则"
+          ]
+        },
+        "openQuestions": [
+          "你见过雪花或者盐粒吗？为什么大自然里的晶体常常棱角分明？"
+        ],
+        "handsOnIdea": "如果家里有食盐和温水，往杯子里加盐直到融不动，用棉线泡进去放两天看看能不能长出小盐粒，不试也没关系！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV17z4y1z7WR",
+      "platform": "bilibili",
+      "videoId": "BV17z4y1z7WR",
+      "sourceType": "official_embed",
+      "title": "混知漫画：大禹治水与夏朝的诞生",
+      "author": "混知",
+      "durationSeconds": 263,
+      "subjects": [
+        "history",
+        "society"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "中外文明",
+        "思辨启蒙"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "用幽默漫画动画讲清大禹如何放弃父亲鲧单纯堵水的办法，改用疏导治水赢得部落信任，并开启夏朝的历史序幕。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "大禹治水和他爸爸鲧的办法最大的区别在哪里，为什么疏导比硬堵管用？",
+          "referenceAnswer": "鲧只筑堤硬堵容易决口，大禹挖通河道顺着水流把水引向大海",
+          "hints": [
+            "水被死死拦住会越积越高，顺着地势给它一条路走呢？"
+          ],
+          "keywords": [
+            "疏导",
+            "堵",
+            "河道",
+            "大禹",
+            "水流"
+          ]
+        },
+        "openQuestions": [
+          "平时遇到困难或者情绪特别烦躁的时候，是硬憋着好，还是找个办法“疏导”出来更好？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1ua4y1A7HV",
+      "platform": "bilibili",
+      "videoId": "BV1ua4y1A7HV",
+      "sourceType": "official_embed",
+      "title": "混知漫画：中国夏朝时期，世界上其他地方在干啥？",
+      "author": "混知",
+      "durationSeconds": 229,
+      "subjects": [
+        "history",
+        "geography"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "中外文明",
+        "世界风俗"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "把四千年前的中国夏朝放进同一条世界时间线里，横向对比古埃及金字塔、两河流域汉谟拉比法典与印度河文明。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "原来同一个时代地球上不同地方都在发展文明！还记得视频里夏朝那会儿，古埃及或两河流域大概在做什么吗？",
+          "referenceAnswer": "古埃及已经建过金字塔、进入中王国时期，两河流域也出现了城市和早期的法典文字",
+          "hints": [
+            "想想沙漠边的大石头建筑，或者刻在石柱上的法律"
+          ],
+          "keywords": [
+            "古埃及",
+            "金字塔",
+            "两河",
+            "同时代",
+            "文明"
+          ]
+        },
+        "openQuestions": [
+          "如果当时有“古代世界朋友圈”，你觉得夏朝人和古埃及人最想互相晒什么？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1iu4y1D7AZ",
+      "platform": "bilibili",
+      "videoId": "BV1iu4y1D7AZ",
+      "sourceType": "official_embed",
+      "title": "戴建业：从小会背的《春晓》，到底美在哪里？",
+      "author": "戴建业老师",
+      "durationSeconds": 542,
+      "subjects": [
+        "chinese",
+        "history"
+      ],
+      "contentType": "story",
+      "tags": [
+        "古诗词",
+        "中外文明"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "戴建业老师用接地气又幽默的语言重新拆解孟浩然的《春晓》，从听觉、画面与落花惜春的心境带孩子真正读懂这首经典唐诗。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "我们小时候都会背《春晓》，但戴老师说诗人早上醒来其实主要不是用眼睛看，而是靠什么感受春天的？",
+          "referenceAnswer": "靠耳朵听！先听到处处啼鸟，又想起夜里风雨声，再猜花落了多少",
+          "hints": [
+            "诗人刚醒来还没推开窗时，先传进屋子的是什么？"
+          ],
+          "keywords": [
+            "声音",
+            "听觉",
+            "鸟",
+            "风雨",
+            "落花"
+          ]
+        },
+        "openQuestions": [
+          "你闭上眼睛回想一个春天的早晨，最先想到的声音是什么？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV18k4y1S7Ta",
+      "platform": "bilibili",
+      "videoId": "BV18k4y1S7Ta",
+      "sourceType": "official_embed",
+      "title": "戴建业：黄冈寻苏记——苏轼和张怀民的月夜散步",
+      "author": "戴建业老师",
+      "durationSeconds": 669,
+      "subjects": [
+        "chinese",
+        "history"
+      ],
+      "contentType": "story",
+      "tags": [
+        "古诗词",
+        "中外文明"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "走访湖北黄冈实地讲解《记承天寺夜游》，讲述苏轼在人生低谷时依然能在月光与竹柏影中发现生活诗意的豁达心态。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "苏轼大晚上把好朋友张怀民喊起来，没吃夜宵也没玩游戏，两个人到底去看什么了？",
+          "referenceAnswer": "看月光映在院子里的竹子和柏树影子，像清澈的水和里面的水草一样美",
+          "hints": [
+            "他把月光下的院子比作了什么清亮的东西？"
+          ],
+          "keywords": [
+            "月光",
+            "影子",
+            "竹",
+            "闲人",
+            "豁达"
+          ]
+        },
+        "openQuestions": [
+          "如果晚上突然发现窗外月亮特别圆，你会拉着谁一起看？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Kx4y1v7Am",
+      "platform": "bilibili",
+      "videoId": "BV1Kx4y1v7Am",
+      "sourceType": "official_embed",
+      "title": "混乱博物馆补档：为什么天空会出现倒悬的彩虹？",
+      "author": "Sedenion",
+      "durationSeconds": 136,
+      "subjects": [
+        "science",
+        "astronomy"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "趣味物理化学",
+        "自然观察"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "揭秘高空卷云里扁平六边形小冰晶如何像棱镜一样折射太阳光，形成笑脸般的倒挂彩虹“环天顶弧”。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "平时彩虹弯向地面，可那种像笑脸一样朝天弯的“倒挂彩虹”是怎么变出来的？",
+          "referenceAnswer": "太阳光照进高空里扁平的六边形冰晶，发生折射色散形成的环天顶弧",
+          "hints": [
+            "高空特别冷，云里不是小水滴，而是什么形状的小晶体？"
+          ],
+          "keywords": [
+            "冰晶",
+            "折射",
+            "六边形",
+            "环天顶弧",
+            "阳光"
+          ]
+        },
+        "openQuestions": [
+          "你平时抬头看云时，还见过像羽毛、棉花糖还是什么奇怪形状的云或光圈？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1PYnc6AEqe",
+      "platform": "bilibili",
+      "videoId": "BV1PYnc6AEqe",
+      "sourceType": "official_embed",
+      "title": "混乱博物馆补档：圆周率的征途",
+      "author": "Sedenion",
+      "durationSeconds": 312,
+      "subjects": [
+        "math",
+        "history"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "空间几何",
+        "中外文明"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "从古人量绳测圆到阿基米德、刘徽、祖冲之用“割圆术”逼近圆周率，再讲到现代超级计算机算到几万亿位背后的算法进步。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "古时候没有电脑，祖冲之和阿基米德是用什么聪明办法一点点把圆周率算得越来越准的？",
+          "referenceAnswer": "用多边形去套住圆（割圆术），边数越多越接近真实的圆",
+          "hints": [
+            "正六边形、正十二边形、正二十四边形……边数越多长得越像什么？"
+          ],
+          "keywords": [
+            "多边形",
+            "割圆",
+            "逼近",
+            "祖冲之",
+            "圆周率"
+          ]
+        },
+        "openQuestions": [
+          "既然圆周率日常算圆用 3.14 就够了，你猜科学家为什么还要不停刷新它的位数记录？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1NEW16wEGN",
+      "platform": "bilibili",
+      "videoId": "BV1NEW16wEGN",
+      "sourceType": "official_embed",
+      "title": "为什么买不到 10 米长的 USB 线？延长线硬接行不行？",
+      "author": "柴知道",
+      "durationSeconds": 654,
+      "subjects": [
+        "tech",
+        "science"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "机械结构",
+        "生活科学"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "用通俗动画讲清电信号在铜线里跑太远会衰减、互相干扰以及时钟延迟，解释数据线为什么不能无限做长。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "USB 数据线要是做得像跳绳那么长，甚至几十米，电脑为什么就认不出另一头的设备了？",
+          "referenceAnswer": "电信号在长导线里会衰减、受干扰而且来回传递超时，数据就乱了",
+          "hints": [
+            "就像隔着很远喊话，声音会变小还会回声延迟"
+          ],
+          "keywords": [
+            "信号",
+            "衰减",
+            "延迟",
+            "干扰",
+            "长度"
+          ]
+        },
+        "openQuestions": [
+          "如果真的需要把信号传到几公里甚至跨洋的地方，工程师用的是铜线还是别的东西？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Yu6iBWEzy",
+      "platform": "bilibili",
+      "videoId": "BV1Yu6iBWEzy",
+      "sourceType": "official_embed",
+      "title": "校门口的小鸡为什么消失了？城市记忆里的科学观察",
+      "author": "柴知道",
+      "durationSeconds": 353,
+      "subjects": [
+        "society",
+        "biology"
+      ],
+      "contentType": "story",
+      "tags": [
+        "生态保护",
+        "生活科学"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "从街边五毛钱小鸡的变迁讲起，科普现代养殖业如何筛分公母雏鸡、城市卫生规范以及为什么染色小鸡不容易养活。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "以前人们有时会在街边看到彩色的小鸡，为什么其实不应该买也不太好养活？",
+          "referenceAnswer": "雏鸡很脆弱需要恒温照料，染料还可能伤害小鸡，随意售卖也不符合动物卫生规范",
+          "hints": [
+            "小鸡刚出壳怕冷还是怕热？染料对它好不好？"
+          ],
+          "keywords": [
+            "脆弱",
+            "保暖",
+            "染料",
+            "卫生",
+            "照顾"
+          ]
+        },
+        "openQuestions": [
+          "如果要真正认真养一只小动物，你觉得提前最需要准备哪两件事？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV19i421Z7Gp",
+      "platform": "bilibili",
+      "videoId": "BV19i421Z7Gp",
+      "sourceType": "official_embed",
+      "title": "现代科学之父伽利略：一个爱“发呆”的科学家",
+      "author": "李永乐老师官方",
+      "durationSeconds": 240,
+      "subjects": [
+        "science",
+        "astronomy"
+      ],
+      "contentType": "story",
+      "tags": [
+        "趣味物理化学",
+        "中外文明"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "讲述伽利略从观察教堂吊灯摆动发现单摆等时性，到改良望远镜观测木星卫星，用实验挑战权威开启现代科学的故事。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "伽利略盯着教堂里摇晃的吊灯发呆时，发现了一个关于摆动的什么神奇规律？",
+          "referenceAnswer": "不管摆动的幅度大一点还是小一点，来回摆一次花的时间几乎是一样的",
+          "hints": [
+            "他用自己的脉搏去数吊灯摇一次的时间，结果发现变了吗？"
+          ],
+          "keywords": [
+            "单摆",
+            "时间",
+            "一样",
+            "等时",
+            "实验"
+          ]
+        },
+        "openQuestions": [
+          "伽利略当年用自制望远镜看到木星旁边有四颗小卫星在转，为什么这彻底改变了大家的宇宙观？"
+        ],
+        "handsOnIdea": "拿根绳子拴个小橡皮或钥匙当摆锤，先拉高一点松手、再拉低一点松手，默数10秒摆几下试试看，不试也没关系！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1zt421b7uK",
+      "platform": "bilibili",
+      "videoId": "BV1zt421b7uK",
+      "sourceType": "official_embed",
+      "title": "20世纪最牛科学明星：霍金究竟有哪些贡献？",
+      "author": "李永乐老师官方",
+      "durationSeconds": 242,
+      "subjects": [
+        "astronomy",
+        "science"
+      ],
+      "contentType": "story",
+      "tags": [
+        "黑洞",
+        "太阳系"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "用孩子听得懂的语言解释霍金为什么了不起：提出黑洞并非只进不出（霍金辐射），还写出了风靡全球的《时间简史》。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "大家原本以为黑洞只会吸东西进去，但霍金提出了一个什么让人意想不到的发现？",
+          "referenceAnswer": "黑洞其实也会极其缓慢地向外发出微弱辐射（霍金辐射），慢慢蒸发变小",
+          "hints": [
+            "哪怕是黑洞，也是“只进不出”还是会慢慢“吐”出一点点能量？"
+          ],
+          "keywords": [
+            "黑洞",
+            "辐射",
+            "蒸发",
+            "霍金",
+            "时间简史"
+          ]
+        },
+        "openQuestions": [
+          "霍金身体不能动却能思考整个宇宙，你觉得是什么让他一直坚持下去的？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1M4411f7GS",
+      "platform": "bilibili",
+      "videoId": "BV1M4411f7GS",
+      "sourceType": "official_embed",
+      "title": "巧解方程：换个角度把复杂算式变简单",
+      "author": "数学林老师",
+      "durationSeconds": 163,
+      "subjects": [
+        "math"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "逻辑谜题",
+        "思辨启蒙"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "展示面对看起来很吓人的方程时，不要硬算，而是通过观察结构与巧妙变形一步步化繁为简的数学思维。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "遇到数字很大或者特别长的数学题时，林老师最推荐先做什么，而不是直接闷头硬算？",
+          "referenceAnswer": "先观察算式左右和括号里的规律结构，看看能不能换个视角拆解化简",
+          "hints": [
+            "拿到难题先别急着列大竖式，先看看题目长相有什么对称或巧合的地方"
+          ],
+          "keywords": [
+            "观察",
+            "规律",
+            "结构",
+            "化简",
+            "巧算"
+          ]
+        },
+        "openQuestions": [
+          "你平时做数学题有没有自己发现过什么偷懒又好用的小妙招？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1PKWj62Ekm",
+      "platform": "bilibili",
+      "videoId": "BV1PKWj62Ekm",
+      "sourceType": "official_embed",
+      "title": "英语兔：《小王子》经典原版名著逐句精读",
+      "author": "英语兔",
+      "durationSeconds": 342,
+      "subjects": [
+        "english",
+        "chinese"
+      ],
+      "contentType": "story",
+      "tags": [
+        "TED-Ed/原版趣味短片",
+        "科幻与名著导读"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "英语兔逐句带读经典名著《小王子》英文片段，结合生动插画拆解词汇、句式和大人与孩子看待世界的不同视角。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "《小王子》里那个像“帽子”一样的画，大人以为是帽子，可小朋友和飞行员眼里其实是什么？",
+          "referenceAnswer": "一条吞下了整只大象的蟒蛇",
+          "hints": [
+            "那可不是普通的帽子，里面装着一只很大很大的动物！"
+          ],
+          "keywords": [
+            "蟒蛇",
+            "大象",
+            "帽子",
+            "想象力"
+          ]
+        },
+        "openQuestions": [
+          "你觉得长大之后，人类最不应该丢掉的小朋友超能力是什么？"
+        ],
+        "handsOnIdea": null,
+        "english": {
+          "words": [
+            "boa constrictor",
+            "hat",
+            "elephant"
+          ],
+          "prompt": "试着用英文说说看：It looks like a hat, but it is an elephant inside!"
+        }
+      }
+    },
+    {
+      "id": "bili-BV1GeytzfEFr",
+      "platform": "bilibili",
+      "videoId": "BV1GeytzfEFr",
+      "sourceType": "official_embed",
+      "title": "这本书卖了 3 亿多册！《小王子》到底好在哪里？",
+      "author": "英语兔",
+      "durationSeconds": 137,
+      "subjects": [
+        "english",
+        "chinese"
+      ],
+      "contentType": "story",
+      "tags": [
+        "科幻与名著导读",
+        "TED-Ed/原版趣味短片"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "用轻松的导读视角介绍世界经典《小王子》的创作背景、玫瑰与狐狸的隐喻，激发孩子阅读整本原著或双语版的兴趣。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "小狐狸告诉小王子“驯服（tame）”之后，原本普通的麦田和玫瑰为什么会变得独一无二？",
+          "referenceAnswer": "因为你花时间去关心和陪伴它，它对你来说就成了世界上唯一的",
+          "hints": [
+            "小王子星球上有那么多玫瑰，为什么他心里只记挂那一朵？"
+          ],
+          "keywords": [
+            "陪伴",
+            "时间",
+            "独特",
+            "狐狸",
+            "玫瑰"
+          ]
+        },
+        "openQuestions": [
+          "你身边有没有一样对你来说“独一无二”的小物件或者好朋友？"
+        ],
+        "handsOnIdea": null,
+        "english": {
+          "words": [
+            "unique",
+            "tame",
+            "fox"
+          ],
+          "prompt": "试着跟读这个词：unique（独一无二的）"
+        }
+      }
+    },
+    {
+      "id": "bili-BV13x41117TL",
+      "platform": "bilibili",
+      "videoId": "BV13x41117TL",
+      "sourceType": "official_embed",
+      "title": "阿滴英文：英文歌听力与地道短语拆解 #6",
+      "author": "阿滴英文",
+      "durationSeconds": 554,
+      "subjects": [
+        "english",
+        "music"
+      ],
+      "contentType": "story",
+      "tags": [
+        "TED-Ed/原版趣味短片",
+        "乐器与名曲"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "阿滴通过流行英文歌曲的歌词逐句拆解连读规律与常用口语搭配，让孩子在听歌中自然提升英文听力语感。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "听英文歌或者外国人说话总觉得一串连在一起听不清，阿滴分享了什么听歌练耳的小技巧？",
+          "referenceAnswer": "注意单词之间的连读和弱读规律，先看懂常用短语搭配再跟着哼唱",
+          "hints": [
+            "两个单词挨在一起读的时候，发音经常会怎么样？"
+          ],
+          "keywords": [
+            "连读",
+            "歌词",
+            "短语",
+            "听力",
+            "语感"
+          ]
+        },
+        "openQuestions": [
+          "你最喜欢的一首英文歌或者动画片主题曲是什么？"
+        ],
+        "handsOnIdea": null,
+        "english": {
+          "words": [
+            "lyrics",
+            "rhythm",
+            "closer"
+          ],
+          "prompt": "试着读出单词：lyrics（歌词）和 rhythm（节奏）"
+        }
+      }
+    },
+    {
+      "id": "bili-BV1jxMy6CELf",
+      "platform": "bilibili",
+      "videoId": "BV1jxMy6CELf",
+      "sourceType": "official_embed",
+      "title": "Kurzgesagt科普：为什么人类很难走出太阳系？",
+      "author": "Kurzgesagt-科普",
+      "durationSeconds": 848,
+      "subjects": [
+        "astronomy",
+        "tech"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "太阳系",
+        "航天探索"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "通过精致的扁平科普动画展示宇宙尺度的惊人距离，解释火箭燃料瓶颈与光速限制为何让星际航行如此艰难。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "现在的火箭已经能飞出地球了，为什么飞去最近的一颗恒星却还要几万年？",
+          "referenceAnswer": "恒星之间的距离实在太远，火箭燃料越多本身越重，速度远远追不上光速",
+          "hints": [
+            "火箭带越多燃料，自己就变得越重还是越轻？"
+          ],
+          "keywords": [
+            "距离",
+            "燃料",
+            "光速",
+            "太阳系",
+            "宇宙"
+          ]
+        },
+        "openQuestions": [
+          "如果将来人类造出光速飞船，你最想去系外哪一颗行星上看一看？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1RmLR6XEgq",
+      "platform": "bilibili",
+      "videoId": "BV1RmLR6XEgq",
+      "sourceType": "official_embed",
+      "title": "Kurzgesagt科普：记忆是如何储存在你的大脑里的？",
+      "author": "Kurzgesagt-科普",
+      "durationSeconds": 762,
+      "subjects": [
+        "biology",
+        "health"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "自然观察",
+        "营养睡眠"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "用精美的神经元动画揭秘大脑如何把每天的新鲜体验通过突触连接写进记忆网络，以及为什么睡眠对巩固记忆至关重要。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "我们背下来的新知识和经历，并不是像硬盘文件一样存成一个点，而是怎么留在脑子里的？",
+          "referenceAnswer": "通过许多脑细胞（神经元）之间重新搭起并加强连接网络，每次回忆还会再加固一次",
+          "hints": [
+            "脑子里千亿个神经元之间是怎么“牵手”连成一张网的？"
+          ],
+          "keywords": [
+            "神经元",
+            "连接",
+            "睡眠",
+            "回忆",
+            "网络"
+          ]
+        },
+        "openQuestions": [
+          "你小时候最早记得的一件开心小事是什么？为什么它现在还很清楚？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Za411C7WJ",
+      "platform": "bilibili",
+      "videoId": "BV1Za411C7WJ",
+      "sourceType": "official_embed",
+      "title": "篮球基本功：投篮手型与发力纠正训练",
+      "author": "曲绍斌篮球训练",
+      "durationSeconds": 733,
+      "subjects": [
+        "sports"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "球类与奥运故事"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "示范青少年投篮时从脚下蹬地、核心传导到手指拨球的连贯发力顺序，纠正常见甩手腕和发力脱节问题。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "记住今天的三步口诀：脚下蹬稳、手肘抬正、指尖柔和拨球！待会儿找个空地练十次出手吧！",
+          "referenceAnswer": "体育运动类视频免除问答，鼓励起身练习",
+          "hints": [],
+          "keywords": [
+            "投篮",
+            "发力",
+            "去运动"
+          ]
+        },
+        "openQuestions": [],
+        "handsOnIdea": "拿上篮球去楼下投十个近距离擦板球，感受一下手指拨球弧度！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Fh41157TT",
+      "platform": "bilibili",
+      "videoId": "BV1Fh41157TT",
+      "sourceType": "official_embed",
+      "title": "篮球进阶：持球突破与急停跳投衔接细节",
+      "author": "曲绍斌篮球训练",
+      "durationSeconds": 237,
+      "subjects": [
+        "sports"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "球类与奥运故事"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "拆解高速运球突破过程中如何利用重心降落刹住脚步，稳定衔接急停中投。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "急停跳投最帅的秘诀是“先降重心踩稳，再向上起跳”。今天别光看，去球场试试急停两步吧！",
+          "referenceAnswer": "体育运动类视频免除问答，鼓励起身练习",
+          "hints": [],
+          "keywords": [
+            "急停",
+            "重心",
+            "去运动"
+          ]
+        },
+        "openQuestions": [],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1wZ4y1573M",
+      "platform": "bilibili",
+      "videoId": "BV1wZ4y1573M",
+      "sourceType": "official_embed",
+      "title": "足球教学：学不会颠球？先改掉这几个常见动作",
+      "author": "锦江7号",
+      "durationSeconds": 330,
+      "subjects": [
+        "sports"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "球类与奥运故事"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "针对青少年踢球时颠球总飞掉的问题，逐一演示脚踝锁定、触球部位和膝盖微屈的调整要点。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "颠球时记得锁紧脚踝、别把球踢太高！现在站起来空脚模拟踢五下找找感觉，或者出门颠几个球吧！",
+          "referenceAnswer": "体育运动类视频免除问答，鼓励起身练习",
+          "hints": [],
+          "keywords": [
+            "颠球",
+            "脚踝",
+            "去运动"
+          ]
+        },
+        "openQuestions": [],
+        "handsOnIdea": "找个空地挑战连续颠球 5 个不落地，加油！",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1je4y1R7zs",
+      "platform": "bilibili",
+      "videoId": "BV1je4y1R7zs",
+      "sourceType": "official_embed",
+      "title": "在家就能练：30 种小范围足球控球练习",
+      "author": "锦江7号",
+      "durationSeconds": 139,
+      "subjects": [
+        "sports"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "球类与奥运故事"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "只需一块小空地就能进行的脚底踩拉、双脚内侧拨球等球感训练动作合集。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "里面只需要垫子大小的地方就能练！挑 2 个最简单的踩拉球动作，待会儿起身练 3 分钟吧！",
+          "referenceAnswer": "体育运动类视频免除问答，鼓励起身练习",
+          "hints": [],
+          "keywords": [
+            "控球",
+            "球感",
+            "去运动"
+          ]
+        },
+        "openQuestions": [],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1pb4y1a7sR",
+      "platform": "bilibili",
+      "videoId": "BV1pb4y1a7sR",
+      "sourceType": "official_embed",
+      "title": "15 个少儿足球控球球感基础训练方法",
+      "author": "足球教练克鲁伊夫",
+      "durationSeconds": 288,
+      "subjects": [
+        "sports"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "球类与奥运故事"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "专为少儿与入门阶段设计的 15 个足球基本功球感动作，从慢速踩球过渡到连续脚内外侧触球。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "球感是一点点练出来的！站起来做十秒钟原地震动碎步热热身，有空就带着球去草地练一练吧！",
+          "referenceAnswer": "体育运动类视频免除问答，鼓励起身练习",
+          "hints": [],
+          "keywords": [
+            "球感",
+            "基本功",
+            "去运动"
+          ]
+        },
+        "openQuestions": [],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
     {
       "id": "bili-BV1MN411M7Ek",
       "platform": "bilibili",
@@ -1221,6 +2310,1218 @@
         "handsOnIdea": null,
         "english": null
       }
+    }
+  ],
+  "series": [
+    {
+      "id": "series-sikana-football",
+      "kind": "series",
+      "platform": "bilibili",
+      "sourceKind": "multi_p",
+      "title": "SIKANA 足球教程（共51P）",
+      "author": "SIKANA",
+      "subjects": [
+        "sports"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "球类与奥运故事"
+      ],
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "description": "从足球规则、传球停球到射门配合的系统入门课程，建议按集数顺序边看边练。",
+      "episodes": [
+        {
+          "index": 1,
+          "title": "01了解足球比赛的基本规则_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 1,
+          "durationSeconds": 161
+        },
+        {
+          "index": 2,
+          "title": "02踢足球前的肌肉热身运动_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 2,
+          "durationSeconds": 167
+        },
+        {
+          "index": 3,
+          "title": "03运动前有氧热身练习_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 3,
+          "durationSeconds": 232
+        },
+        {
+          "index": 4,
+          "title": "04踢足球前的肌肉拉伸_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 4,
+          "durationSeconds": 177
+        },
+        {
+          "index": 5,
+          "title": "05踢足球前的四肢伸展运动_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 5,
+          "durationSeconds": 85
+        },
+        {
+          "index": 6,
+          "title": "06踢足球前的技术性练习_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 6,
+          "durationSeconds": 182
+        },
+        {
+          "index": 7,
+          "title": "07用脚内侧射门_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 7,
+          "durationSeconds": 98
+        },
+        {
+          "index": 8,
+          "title": "08如何用脚背射门_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 8,
+          "durationSeconds": 103
+        },
+        {
+          "index": 9,
+          "title": "09.1用脚外侧踢球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 9,
+          "durationSeconds": 100
+        },
+        {
+          "index": 10,
+          "title": "09弧线球射门_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 10,
+          "durationSeconds": 115
+        },
+        {
+          "index": 11,
+          "title": "10如何挑球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 11,
+          "durationSeconds": 91
+        },
+        {
+          "index": 12,
+          "title": "11罚直接任意球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 12,
+          "durationSeconds": 120
+        },
+        {
+          "index": 13,
+          "title": "12如何踢点球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 13,
+          "durationSeconds": 104
+        },
+        {
+          "index": 14,
+          "title": "13如何进行头球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 14,
+          "durationSeconds": 108
+        },
+        {
+          "index": 15,
+          "title": "14如何跳起完成头球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 15,
+          "durationSeconds": 116
+        },
+        {
+          "index": 16,
+          "title": "15如何进行短传_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 16,
+          "durationSeconds": 113
+        },
+        {
+          "index": 17,
+          "title": "16如何完成长距离传球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 17,
+          "durationSeconds": 74
+        },
+        {
+          "index": 18,
+          "title": "17如何传中_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 18,
+          "durationSeconds": 119
+        },
+        {
+          "index": 19,
+          "title": "18鸽式控球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 19,
+          "durationSeconds": 69
+        },
+        {
+          "index": 20,
+          "title": "19如何进行二过一_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 20,
+          "durationSeconds": 136
+        },
+        {
+          "index": 21,
+          "title": "20如何用脚后跟传球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 21,
+          "durationSeconds": 98
+        },
+        {
+          "index": 22,
+          "title": "21挑球过顶过人_彩虹过人_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 22,
+          "durationSeconds": 76
+        },
+        {
+          "index": 23,
+          "title": "22如何在对手两腿间传球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 23,
+          "durationSeconds": 111
+        },
+        {
+          "index": 24,
+          "title": "23如何进行人球分过_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 24,
+          "durationSeconds": 92
+        },
+        {
+          "index": 25,
+          "title": "24踩单车动作_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 25,
+          "durationSeconds": 136
+        },
+        {
+          "index": 26,
+          "title": "25如何做假动作_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 26,
+          "durationSeconds": 93
+        },
+        {
+          "index": 27,
+          "title": "26快速切球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 27,
+          "durationSeconds": 103
+        },
+        {
+          "index": 28,
+          "title": "27如何使用回旋动作_马赛回旋_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 28,
+          "durationSeconds": 80
+        },
+        {
+          "index": 29,
+          "title": "28脚内侧运球过人_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 29,
+          "durationSeconds": 123
+        },
+        {
+          "index": 30,
+          "title": "29向后拉球变向_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 30,
+          "durationSeconds": 68
+        },
+        {
+          "index": 31,
+          "title": "30如何控制地滚球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 31,
+          "durationSeconds": 117
+        },
+        {
+          "index": 32,
+          "title": "31控制空中传球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 32,
+          "durationSeconds": 128
+        },
+        {
+          "index": 33,
+          "title": "32如何控制方向来球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 33,
+          "durationSeconds": 99
+        },
+        {
+          "index": 34,
+          "title": "33如何盘带_盘球带球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 34,
+          "durationSeconds": 111
+        },
+        {
+          "index": 35,
+          "title": "34如何用胸部停球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 35,
+          "durationSeconds": 91
+        },
+        {
+          "index": 36,
+          "title": "35掷界外球的规则_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 36,
+          "durationSeconds": 88
+        },
+        {
+          "index": 37,
+          "title": "36如何发远距离界外球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 37,
+          "durationSeconds": 91
+        },
+        {
+          "index": 38,
+          "title": "37守门员如何扑救_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 38,
+          "durationSeconds": 89
+        },
+        {
+          "index": 39,
+          "title": "38守门员如何进行手抛球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 39,
+          "durationSeconds": 118
+        },
+        {
+          "index": 40,
+          "title": "39门将如何开大脚抛踢球解围_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 40,
+          "durationSeconds": 91
+        },
+        {
+          "index": 41,
+          "title": "40足球防守_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 41,
+          "durationSeconds": 70
+        },
+        {
+          "index": 42,
+          "title": "41认识防守犯规动作_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 42,
+          "durationSeconds": 109
+        },
+        {
+          "index": 43,
+          "title": "42提高传球的准确性_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 43,
+          "durationSeconds": 139
+        },
+        {
+          "index": 44,
+          "title": "43提高盘球技巧_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 44,
+          "durationSeconds": 91
+        },
+        {
+          "index": 45,
+          "title": "44头球练习_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 45,
+          "durationSeconds": 118
+        },
+        {
+          "index": 46,
+          "title": "45提高控球能力_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 46,
+          "durationSeconds": 148
+        },
+        {
+          "index": 47,
+          "title": "46用脚颠球_zh_hd",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 47,
+          "durationSeconds": 139
+        },
+        {
+          "index": 48,
+          "title": "47认识防守犯规动作 - 足球教程",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 48,
+          "durationSeconds": 109
+        },
+        {
+          "index": 49,
+          "title": "48利用废弃塑料制品自制足球",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 49,
+          "durationSeconds": 156
+        },
+        {
+          "index": 50,
+          "title": "49利用pvc管自制足球球门",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 50,
+          "durationSeconds": 205
+        },
+        {
+          "index": 51,
+          "title": "50编织足球球网",
+          "videoId": "BV1Tu411i7Wh",
+          "page": 51,
+          "durationSeconds": 162
+        }
+      ]
+    },
+    {
+      "id": "series-mendeleev",
+      "kind": "series",
+      "platform": "bilibili",
+      "sourceKind": "bangumi",
+      "title": "门捷列夫很忙",
+      "author": "央视纪录片",
+      "subjects": [
+        "science"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "趣味物理化学",
+        "生活科学"
+      ],
+      "chatMode": "standard",
+      "requiresVip": true,
+      "description": "用拟人动画和生动实验把元素周期表变成好玩的故事，需要 B 站大会员观看。",
+      "episodes": [
+        {
+          "index": 1,
+          "title": "1：门捷列夫是怎样“炼”成的",
+          "episodeId": "ep377412",
+          "videoId": "BV1cK411G7js",
+          "durationSeconds": 1501
+        },
+        {
+          "index": 2,
+          "title": "2：四大天王",
+          "episodeId": "ep378465",
+          "videoId": "BV1xZ4y1g7XP",
+          "durationSeconds": 1501
+        },
+        {
+          "index": 3,
+          "title": "3：你好毒",
+          "episodeId": "ep379153",
+          "videoId": "BV17y4y1S7rM",
+          "durationSeconds": 1501
+        },
+        {
+          "index": 4,
+          "title": "4：高冷的贵族和吓人的暴君",
+          "episodeId": "ep380185",
+          "videoId": "BV1sp4y1z7bL",
+          "durationSeconds": 1501
+        },
+        {
+          "index": 5,
+          "title": "5：改变世界的元素",
+          "episodeId": "ep380196",
+          "videoId": "BV1cK411G7dR",
+          "durationSeconds": 1501
+        }
+      ]
+    },
+    {
+      "id": "theater-hongmao-lantu",
+      "kind": "theater",
+      "platform": "bilibili",
+      "sourceKind": "bangumi",
+      "title": "虹猫蓝兔七侠传",
+      "author": "宏梦卡通",
+      "subjects": [
+        "chinese",
+        "history"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "经典国漫"
+      ],
+      "chatMode": "theater_light",
+      "requiresVip": false,
+      "description": "每日探索解锁 1 集的经典武侠国漫剧场：七剑传人携手守护森林和平。",
+      "episodes": [
+        {
+          "index": 1,
+          "title": "第1集 魔道出",
+          "episodeId": "ep93414",
+          "videoId": "BV14s41117zN",
+          "durationSeconds": 901
+        },
+        {
+          "index": 2,
+          "title": "第2集 火海突围",
+          "episodeId": "ep93415",
+          "videoId": "BV18h41147Yk",
+          "durationSeconds": 901
+        },
+        {
+          "index": 3,
+          "title": "第3集 绝命险崖",
+          "episodeId": "ep93416",
+          "videoId": "BV1HQ4y1v7zu",
+          "durationSeconds": 901
+        },
+        {
+          "index": 4,
+          "title": "第4集 黑虎魔窟",
+          "episodeId": "ep93417",
+          "videoId": "BV1h3411t7Xj",
+          "durationSeconds": 902
+        },
+        {
+          "index": 5,
+          "title": "第5集 玉蟾宫",
+          "episodeId": "ep93418",
+          "videoId": "BV1SP4y1G7Ce",
+          "durationSeconds": 901
+        },
+        {
+          "index": 6,
+          "title": "第6集 桃花林之战",
+          "episodeId": "ep93419",
+          "videoId": "BV1Vg411N7kM",
+          "durationSeconds": 901
+        },
+        {
+          "index": 7,
+          "title": "第7集 水面之战",
+          "episodeId": "ep93420",
+          "videoId": "BV1zh41147hh",
+          "durationSeconds": 901
+        },
+        {
+          "index": 8,
+          "title": "第8集 混世魔王",
+          "episodeId": "ep93421",
+          "videoId": "BV1uS4y1R7MZ",
+          "durationSeconds": 901
+        },
+        {
+          "index": 9,
+          "title": "第9集 蓝兔绣花",
+          "episodeId": "ep93422",
+          "videoId": "BV1oR4y1t77K",
+          "durationSeconds": 901
+        },
+        {
+          "index": 10,
+          "title": "第10集 魔出内讧",
+          "episodeId": "ep93423",
+          "videoId": "BV1cF411a74h",
+          "durationSeconds": 901
+        },
+        {
+          "index": 11,
+          "title": "第11集 竹林之战",
+          "episodeId": "ep93424",
+          "videoId": "BV1eg411N799",
+          "durationSeconds": 901
+        },
+        {
+          "index": 12,
+          "title": "第12集 洞房之夜",
+          "episodeId": "ep93425",
+          "videoId": "BV1F34y1o7dP",
+          "durationSeconds": 901
+        },
+        {
+          "index": 13,
+          "title": "第13集 突出重围",
+          "episodeId": "ep93426",
+          "videoId": "BV1VP4y1L7Hn",
+          "durationSeconds": 901
+        },
+        {
+          "index": 14,
+          "title": "第14集 移花接木",
+          "episodeId": "ep93427",
+          "videoId": "BV1cq4y1r79n",
+          "durationSeconds": 901
+        },
+        {
+          "index": 15,
+          "title": "第15集 相认",
+          "episodeId": "ep93428",
+          "videoId": "BV1hL4y1i7SM",
+          "durationSeconds": 901
+        },
+        {
+          "index": 16,
+          "title": "第16集 猪无戒搅局",
+          "episodeId": "ep93429",
+          "videoId": "BV1q3411t7ao",
+          "durationSeconds": 901
+        },
+        {
+          "index": 17,
+          "title": "第17集 发现暗层",
+          "episodeId": "ep93430",
+          "videoId": "BV1vF411h7Qe",
+          "durationSeconds": 901
+        },
+        {
+          "index": 18,
+          "title": "第18集 合璧失败",
+          "episodeId": "ep93431",
+          "videoId": "BV1Ag411N7X6",
+          "durationSeconds": 901
+        },
+        {
+          "index": 19,
+          "title": "第19集 招魂引",
+          "episodeId": "ep93432",
+          "videoId": "BV1JL4y1i7iA",
+          "durationSeconds": 901
+        },
+        {
+          "index": 20,
+          "title": "第20集 哑巴说话",
+          "episodeId": "ep93433",
+          "videoId": "BV19q4y167ih",
+          "durationSeconds": 901
+        },
+        {
+          "index": 21,
+          "title": "第21集 大奔采药",
+          "episodeId": "ep93434",
+          "videoId": "BV1CM4y1A7LL",
+          "durationSeconds": 901
+        },
+        {
+          "index": 22,
+          "title": "第22集 哑女失踪",
+          "episodeId": "ep93435",
+          "videoId": "BV1zQ4y1U7HN",
+          "durationSeconds": 901
+        },
+        {
+          "index": 23,
+          "title": "第23集 再次合璧",
+          "episodeId": "ep93436",
+          "videoId": "BV1CF411h73B",
+          "durationSeconds": 901
+        },
+        {
+          "index": 24,
+          "title": "第24集 山洞追踪",
+          "episodeId": "ep93437",
+          "videoId": "BV1SF411h7RH",
+          "durationSeconds": 901
+        },
+        {
+          "index": 25,
+          "title": "第25集 巧赌进山",
+          "episodeId": "ep93438",
+          "videoId": "BV1aq4y1u79c",
+          "durationSeconds": 901
+        },
+        {
+          "index": 26,
+          "title": "第26集 紫云剑",
+          "episodeId": "ep93439",
+          "videoId": "BV17g411N7PC",
+          "durationSeconds": 901
+        },
+        {
+          "index": 27,
+          "title": "第27集 大战蟒蛇",
+          "episodeId": "ep93440",
+          "videoId": "BV1j44y1Y7kU",
+          "durationSeconds": 901
+        },
+        {
+          "index": 28,
+          "title": "第28集 真情赌局",
+          "episodeId": "ep93441",
+          "videoId": "BV1Dq4y1u7qq",
+          "durationSeconds": 901
+        },
+        {
+          "index": 29,
+          "title": "第29集 哑女",
+          "episodeId": "ep93442",
+          "videoId": "BV1NP4y1L7FF",
+          "durationSeconds": 901
+        },
+        {
+          "index": 30,
+          "title": "第30集 解药",
+          "episodeId": "ep93443",
+          "videoId": "BV1734y1o7Vb",
+          "durationSeconds": 901
+        },
+        {
+          "index": 31,
+          "title": "第31集 宝塔夜斗",
+          "episodeId": "ep93444",
+          "videoId": "BV1xF411h7XT",
+          "durationSeconds": 901
+        },
+        {
+          "index": 32,
+          "title": "第32集 调虎离山",
+          "episodeId": "ep93445",
+          "videoId": "BV1544y1Y7Bx",
+          "durationSeconds": 901
+        },
+        {
+          "index": 33,
+          "title": "第33集 地道惊魂",
+          "episodeId": "ep93446",
+          "videoId": "BV1S3411t7oR",
+          "durationSeconds": 901
+        },
+        {
+          "index": 34,
+          "title": "第34集 少侠有托",
+          "episodeId": "ep93447",
+          "videoId": "BV1A34y1o7L8",
+          "durationSeconds": 901
+        },
+        {
+          "index": 35,
+          "title": "第35集 假作真时真亦假",
+          "episodeId": "ep93448",
+          "videoId": "BV1RM4y1A7bb",
+          "durationSeconds": 901
+        },
+        {
+          "index": 36,
+          "title": "第36集 宝塔爆炸",
+          "episodeId": "ep93449",
+          "videoId": "BV1V44y1Y7Qn",
+          "durationSeconds": 901
+        },
+        {
+          "index": 37,
+          "title": "第37集 三剑合璧",
+          "episodeId": "ep93450",
+          "videoId": "BV1FU4y1u7Q2",
+          "durationSeconds": 901
+        },
+        {
+          "index": 38,
+          "title": "第38集 跳跳送人",
+          "episodeId": "ep93451",
+          "videoId": "BV1Dq4y1u7We",
+          "durationSeconds": 901
+        },
+        {
+          "index": 39,
+          "title": "第39集 神医逗逗",
+          "episodeId": "ep93452",
+          "videoId": "BV1rQ4y1U7fJ",
+          "durationSeconds": 901
+        },
+        {
+          "index": 40,
+          "title": "第40集 穿云洞",
+          "episodeId": "ep93453",
+          "videoId": "BV1Jb4y1b7YU",
+          "durationSeconds": 901
+        },
+        {
+          "index": 41,
+          "title": "第41集 聪明反被聪明误",
+          "episodeId": "ep93454",
+          "videoId": "BV1ob4y1t7xE",
+          "durationSeconds": 901
+        },
+        {
+          "index": 42,
+          "title": "第42集 蓝兔采药",
+          "episodeId": "ep93455",
+          "videoId": "BV1xh41147Zx",
+          "durationSeconds": 901
+        },
+        {
+          "index": 43,
+          "title": "第43集 碧血真情七叶花",
+          "episodeId": "ep93456",
+          "videoId": "BV17L4y1p7wd",
+          "durationSeconds": 901
+        },
+        {
+          "index": 44,
+          "title": "第44集 伤心剑客",
+          "episodeId": "ep93457",
+          "videoId": "BV1sg411N7Rb",
+          "durationSeconds": 901
+        },
+        {
+          "index": 45,
+          "title": "第45集 机智脱困",
+          "episodeId": "ep93458",
+          "videoId": "BV1wb4y1b777",
+          "durationSeconds": 901
+        },
+        {
+          "index": 46,
+          "title": "第46集 红蜘蛛",
+          "episodeId": "ep93459",
+          "videoId": "BV1934y1d75y",
+          "durationSeconds": 901
+        },
+        {
+          "index": 47,
+          "title": "第47集 火山疗伤",
+          "episodeId": "ep93460",
+          "videoId": "BV1BM4y1A7tU",
+          "durationSeconds": 901
+        },
+        {
+          "index": 48,
+          "title": "第48集 雪山疗伤",
+          "episodeId": "ep93461",
+          "videoId": "BV1jg411N7FP",
+          "durationSeconds": 901
+        },
+        {
+          "index": 49,
+          "title": "第49集 高山雪崩",
+          "episodeId": "ep93462",
+          "videoId": "BV1c44y1Y736",
+          "durationSeconds": 901
+        },
+        {
+          "index": 50,
+          "title": "第50集 雪域遇险",
+          "episodeId": "ep93463",
+          "videoId": "BV1C34y1d7hM",
+          "durationSeconds": 901
+        },
+        {
+          "index": 51,
+          "title": "第51集 绝处逢生",
+          "episodeId": "ep93464",
+          "videoId": "BV1EL4y1i72J",
+          "durationSeconds": 901
+        },
+        {
+          "index": 52,
+          "title": "第52集 逗逗试药",
+          "episodeId": "ep93465",
+          "videoId": "BV1TF411a7L9",
+          "durationSeconds": 901
+        },
+        {
+          "index": 53,
+          "title": "第53集 夜送莎丽",
+          "episodeId": "ep93466",
+          "videoId": "BV1H3411t76F",
+          "durationSeconds": 901
+        },
+        {
+          "index": 54,
+          "title": "第54集 巧计阻敌",
+          "episodeId": "ep93467",
+          "videoId": "BV1qM4y1A7EK",
+          "durationSeconds": 901
+        },
+        {
+          "index": 55,
+          "title": "第55集 追杀大奔",
+          "episodeId": "ep93468",
+          "videoId": "BV1qF411h7nu",
+          "durationSeconds": 901
+        },
+        {
+          "index": 56,
+          "title": "第56集 救援莎丽",
+          "episodeId": "ep93469",
+          "videoId": "BV1bh41147nE",
+          "durationSeconds": 901
+        },
+        {
+          "index": 57,
+          "title": "第57集 大奔脱困",
+          "episodeId": "ep93470",
+          "videoId": "BV1Mq4y1g7xg",
+          "durationSeconds": 901
+        },
+        {
+          "index": 58,
+          "title": "第58集 莎丽悟道",
+          "episodeId": "ep93471",
+          "videoId": "BV1Aq4y1g7vX",
+          "durationSeconds": 901
+        },
+        {
+          "index": 59,
+          "title": "第59集 四剑合璧",
+          "episodeId": "ep93472",
+          "videoId": "BV1jq4y167gA",
+          "durationSeconds": 901
+        },
+        {
+          "index": 60,
+          "title": "第60集 宝剑失锋",
+          "episodeId": "ep93473",
+          "videoId": "BV1zq4y167DF",
+          "durationSeconds": 901
+        },
+        {
+          "index": 61,
+          "title": "第61集 快活林",
+          "episodeId": "ep93474",
+          "videoId": "BV1rR4y1t7Be",
+          "durationSeconds": 901
+        },
+        {
+          "index": 62,
+          "title": "第62集 强制戒酒",
+          "episodeId": "ep93475",
+          "videoId": "BV1SF411h7LN",
+          "durationSeconds": 901
+        },
+        {
+          "index": 63,
+          "title": "第63集 奔雷山庄",
+          "episodeId": "ep93476",
+          "videoId": "BV15P4y1L7Es",
+          "durationSeconds": 901
+        },
+        {
+          "index": 64,
+          "title": "第64集 步步危机",
+          "episodeId": "ep93477",
+          "videoId": "BV1ob4y1t7Z5",
+          "durationSeconds": 901
+        },
+        {
+          "index": 65,
+          "title": "第65集 陵园激战",
+          "episodeId": "ep93478",
+          "videoId": "BV17b4y1b7jD",
+          "durationSeconds": 901
+        },
+        {
+          "index": 66,
+          "title": "第66集 扑朔迷离",
+          "episodeId": "ep93479",
+          "videoId": "BV1qM4y1A7ff",
+          "durationSeconds": 901
+        },
+        {
+          "index": 67,
+          "title": "第67集 粗中有细",
+          "episodeId": "ep93480",
+          "videoId": "BV1AL411M7TW",
+          "durationSeconds": 901
+        },
+        {
+          "index": 68,
+          "title": "第68集 火烧连营",
+          "episodeId": "ep93481",
+          "videoId": "BV17b4y1b7xS",
+          "durationSeconds": 901
+        },
+        {
+          "index": 69,
+          "title": "第69集 救援大奔",
+          "episodeId": "ep93482",
+          "videoId": "BV1Yr4y1k7JG",
+          "durationSeconds": 901
+        },
+        {
+          "index": 70,
+          "title": "第70集 大奔救母",
+          "episodeId": "ep93483",
+          "videoId": "BV1wL411M7C5",
+          "durationSeconds": 901
+        },
+        {
+          "index": 71,
+          "title": "第71集 孤岛",
+          "episodeId": "ep93484",
+          "videoId": "BV1jL411M7s6",
+          "durationSeconds": 901
+        },
+        {
+          "index": 72,
+          "title": "第72集 戒酒戒赌",
+          "episodeId": "ep93485",
+          "videoId": "BV1F34y1o7Zh",
+          "durationSeconds": 901
+        },
+        {
+          "index": 73,
+          "title": "第73集 救援成功",
+          "episodeId": "ep93486",
+          "videoId": "BV1kF411h7b1",
+          "durationSeconds": 901
+        },
+        {
+          "index": 74,
+          "title": "第74集 舍身取棍",
+          "episodeId": "ep93487",
+          "videoId": "BV1xF411h7c7",
+          "durationSeconds": 900
+        },
+        {
+          "index": 75,
+          "title": "第75集 取剑",
+          "episodeId": "ep93488",
+          "videoId": "BV1Wb4y1b7AA",
+          "durationSeconds": 901
+        },
+        {
+          "index": 76,
+          "title": "第76集 五剑合璧",
+          "episodeId": "ep93489",
+          "videoId": "BV1uP4y1L78M",
+          "durationSeconds": 901
+        },
+        {
+          "index": 77,
+          "title": "第77集 野猪林",
+          "episodeId": "ep93490",
+          "videoId": "BV1bT4y1R7HQ",
+          "durationSeconds": 901
+        },
+        {
+          "index": 78,
+          "title": "第78集 考验",
+          "episodeId": "ep93491",
+          "videoId": "BV1eh41147f4",
+          "durationSeconds": 901
+        },
+        {
+          "index": 79,
+          "title": "第79集 复仇使者",
+          "episodeId": "ep93492",
+          "videoId": "BV17q4y1g7DY",
+          "durationSeconds": 901
+        },
+        {
+          "index": 80,
+          "title": "第80集 考验",
+          "episodeId": "ep93493",
+          "videoId": "BV1m44y1a7y4",
+          "durationSeconds": 901
+        },
+        {
+          "index": 81,
+          "title": "第81集 疑云密布",
+          "episodeId": "ep93494",
+          "videoId": "BV1Vr4y1k7U8",
+          "durationSeconds": 901
+        },
+        {
+          "index": 82,
+          "title": "第82集 假麒麟",
+          "episodeId": "ep93495",
+          "videoId": "BV1AR4y1b7oZ",
+          "durationSeconds": 901
+        },
+        {
+          "index": 83,
+          "title": "第83集 沼泽脱险",
+          "episodeId": "ep93496",
+          "videoId": "BV1YQ4y1U7HU",
+          "durationSeconds": 901
+        },
+        {
+          "index": 84,
+          "title": "第84集 人质",
+          "episodeId": "ep93497",
+          "videoId": "BV1CF411h7Ec",
+          "durationSeconds": 901
+        },
+        {
+          "index": 85,
+          "title": "第85集 第六剑",
+          "episodeId": "ep93498",
+          "videoId": "BV1V34y1o77m",
+          "durationSeconds": 901
+        },
+        {
+          "index": 86,
+          "title": "第86集 真相",
+          "episodeId": "ep93499",
+          "videoId": "BV1TY41147rK",
+          "durationSeconds": 901
+        },
+        {
+          "index": 87,
+          "title": "第87集 六剑合璧",
+          "episodeId": "ep93500",
+          "videoId": "BV1TS4y1R7kj",
+          "durationSeconds": 901
+        },
+        {
+          "index": 88,
+          "title": "第88集 疯狂剑客",
+          "episodeId": "ep93501",
+          "videoId": "BV1oL411T7ny",
+          "durationSeconds": 901
+        },
+        {
+          "index": 89,
+          "title": "第89集 灵泉宝玉",
+          "episodeId": "ep93502",
+          "videoId": "BV1Z341187xF",
+          "durationSeconds": 901
+        },
+        {
+          "index": 90,
+          "title": "第90集 误会",
+          "episodeId": "ep93503",
+          "videoId": "BV1jU4y1u79N",
+          "durationSeconds": 901
+        },
+        {
+          "index": 91,
+          "title": "第91集 七剑汇合",
+          "episodeId": "ep93504",
+          "videoId": "BV1jL4y1p7kA",
+          "durationSeconds": 901
+        },
+        {
+          "index": 92,
+          "title": "第92集 再入虎穴",
+          "episodeId": "ep93505",
+          "videoId": "BV15Y41147p8",
+          "durationSeconds": 901
+        },
+        {
+          "index": 93,
+          "title": "第93集 虹猫戒毒",
+          "episodeId": "ep93506",
+          "videoId": "BV1K44y1Y7S3",
+          "durationSeconds": 901
+        },
+        {
+          "index": 94,
+          "title": "第94集 魔鬼的交易",
+          "episodeId": "ep93507",
+          "videoId": "BV1Uq4y1u7rZ",
+          "durationSeconds": 901
+        },
+        {
+          "index": 95,
+          "title": "第95集 天大阴谋",
+          "episodeId": "ep93508",
+          "videoId": "BV1s44y1Y7GQ",
+          "durationSeconds": 901
+        },
+        {
+          "index": 96,
+          "title": "第96集 真假虹猫",
+          "episodeId": "ep93509",
+          "videoId": "BV14Q4y1v7Jf",
+          "durationSeconds": 901
+        },
+        {
+          "index": 97,
+          "title": "第97集 子母困局",
+          "episodeId": "ep93510",
+          "videoId": "BV1gf4y1K7K4",
+          "durationSeconds": 901
+        },
+        {
+          "index": 98,
+          "title": "第98集 治疗虹猫",
+          "episodeId": "ep93511",
+          "videoId": "BV1gP4y1L7mf",
+          "durationSeconds": 901
+        },
+        {
+          "index": 99,
+          "title": "第99集 逗逗被制",
+          "episodeId": "ep93512",
+          "videoId": "BV1VL411g7S4",
+          "durationSeconds": 901
+        },
+        {
+          "index": 100,
+          "title": "第100集 又见虹猫",
+          "episodeId": "ep93513",
+          "videoId": "BV1pQ4y1v7Ht",
+          "durationSeconds": 901
+        },
+        {
+          "index": 101,
+          "title": "第101集 蓝兔受制",
+          "episodeId": "ep93514",
+          "videoId": "BV1r3411t7Jk",
+          "durationSeconds": 901
+        },
+        {
+          "index": 102,
+          "title": "第102集 七剑危机",
+          "episodeId": "ep93515",
+          "videoId": "BV1GL4y1p77c",
+          "durationSeconds": 901
+        },
+        {
+          "index": 103,
+          "title": "第103集 控制跳跳",
+          "episodeId": "ep93516",
+          "videoId": "BV1UM4y1A7qm",
+          "durationSeconds": 901
+        },
+        {
+          "index": 104,
+          "title": "第104集 救人夺宝",
+          "episodeId": "ep93517",
+          "videoId": "BV12M4y1A78s",
+          "durationSeconds": 901
+        },
+        {
+          "index": 105,
+          "title": "第105集 火舞旋风",
+          "episodeId": "ep93518",
+          "videoId": "BV1ZU4y1K7w1",
+          "durationSeconds": 901
+        },
+        {
+          "index": 106,
+          "title": "第106集 自取灭亡",
+          "episodeId": "ep93519",
+          "videoId": "BV1aQ4y1U7L5",
+          "durationSeconds": 901
+        },
+        {
+          "index": 107,
+          "title": "第107集 突围",
+          "episodeId": "ep93520",
+          "videoId": "BV1Wr4y1k7ba",
+          "durationSeconds": 901
+        },
+        {
+          "index": 108,
+          "title": "第108集 七剑合璧",
+          "episodeId": "ep93521",
+          "videoId": "BV1pf4y1M7fK",
+          "durationSeconds": 901
+        }
+      ]
     }
   ]
 }
