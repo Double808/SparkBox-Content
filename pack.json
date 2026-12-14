@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "publishedAt": "2026-12-09T16:20:00+08:00",
+  "version": 3,
+  "publishedAt": "2026-12-14T09:45:18.715Z",
   "categories": [
     {
       "id": "cosmos",
@@ -215,6 +215,828 @@
     }
   ],
   "items": [
+    {
+      "id": "bili-BV1wT411V77U",
+      "platform": "bilibili",
+      "videoId": "BV1wT411V77U",
+      "sourceType": "original_creator",
+      "title": "曾侯乙编钟“一钟双音”的奥秘。",
+      "author": "项绍清-曾侯乙编钟",
+      "durationSeconds": 223,
+      "subjects": [
+        "history",
+        "music"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "曾侯乙编钟",
+        "一钟双音",
+        "古代音律",
+        "青铜铸造",
+        "文物科普"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频围绕曾侯乙编钟的“一钟双音”现象展开，结合编钟实物讲解同一钟体可发出两个不同音高的原理，并提到钟体内部结构对双音的影响。片中还出现侧鼓部刻小鸟记号、用于标示音位的细节；讲解者对部分说法坦言文献尚未印证，态度较为审慎。整体是短小精悍的古代器物与音律科普，适合对大童做文物与音乐知识启蒙。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你向同学解释“一钟双音”，你会怎么说明敲击位置和钟体结构的关系？",
+          "referenceAnswer": "同一口钟的正鼓部和侧鼓部对应不同振动模式，敲击不同位置会发出两个不同音高；钟体内部结构设计让两种振动都能稳定存在。",
+          "hints": [
+            "先想想敲钟时敲的是正面中间还是侧面。",
+            "再联系钟体内部形状对振动的影响。"
+          ],
+          "keywords": [
+            "一钟双音",
+            "正鼓部",
+            "侧鼓部",
+            "振动模式",
+            "钟体结构"
+          ]
+        },
+        "openQuestions": [
+          "为什么古代工匠要在钟上刻小鸟等记号来标音位？",
+          "如果让你设计一个能发出两个音的乐器，你会怎么做？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Xz411b7Sn",
+      "platform": "bilibili",
+      "videoId": "BV1Xz411b7Sn",
+      "sourceType": "original_creator",
+      "title": "字母消消乐",
+      "author": "老铁江湖",
+      "durationSeconds": 1036,
+      "subjects": [
+        "tech"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "Scratch编程",
+        "游戏制作",
+        "字母消除",
+        "逻辑思维",
+        "教程"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "该视频标题为《字母消消乐》，作者说明是用 Scratch 实现的字母消消乐游戏，标签集中在编程、教程与教育。全片约 17 分钟，预期会展示游戏制作或实现思路，但输入缺少字幕抽样和 AI 大纲，无法确认具体教学步骤、知识点覆盖与难度。高赞评论仅有一条“求分享源码”，弹幕无抽样，观众反馈证据有限。建议运营人工抽看原片，重点核对是否适合 9~13 岁、是否以完整编程教学为主。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你用 Scratch 做一个字母消消乐，你会怎么设计“出现什么字母”和“点中后怎么消除”的规则？",
+          "referenceAnswer": "可以先让字母随机出现在不同位置，玩家点击或输入匹配的字母后将其消除，再用变量记录分数和剩余数量，最后设置时间或错误次数作为结束条件。",
+          "hints": [
+            "先想玩家怎样判断该消哪个字母。",
+            "再想用什么变量记录分数、剩余字母和游戏结束。"
+          ],
+          "keywords": [
+            "Scratch",
+            "字母匹配",
+            "消除规则",
+            "变量",
+            "计分"
+          ]
+        },
+        "openQuestions": [
+          "如果要把字母消消乐改造成单词消消乐，你会增加哪些规则？",
+          "怎样让游戏难度逐步提高，但又不会一下太难？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1rP34zREV6",
+      "platform": "bilibili",
+      "videoId": "BV1rP34zREV6",
+      "sourceType": "original_creator",
+      "title": "敦煌壁画中的色彩密码",
+      "author": "出发吧老张",
+      "durationSeconds": 165,
+      "subjects": [
+        "art",
+        "history"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "敦煌壁画",
+        "传统色彩",
+        "矿物颜料",
+        "艺术史",
+        "文物保护"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频以《敦煌壁画中的色彩密码》为题，围绕敦煌壁画的颜色来源、传统颜料和绘制工艺展开短篇讲解，试图揭示壁画色彩背后的文化与技术线索。全片约165秒，篇幅很短，具体知识点、画面质量和讲解深度仍需结合正片进一步确认。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果敦煌壁画原本颜色很鲜艳，为什么今天看到的很多壁画会变暗、变色？请用你自己的话解释可能的原因。",
+          "referenceAnswer": "壁画颜色变化可能与颜料本身的稳定性、光照、空气氧化、湿度、盐分和壁画层脱落有关；不同矿物颜料和有机颜料褪色变色的程度也不同。",
+          "hints": [
+            "先想想光照、空气和水汽会不会影响颜料。",
+            "再比较矿物颜料和植物或有机颜料哪个更稳定。"
+          ],
+          "keywords": [
+            "敦煌壁画",
+            "矿物颜料",
+            "褪色变色",
+            "光照氧化",
+            "文物保护"
+          ]
+        },
+        "openQuestions": [
+          "如果你能复原一幅敦煌壁画，你最想还原哪一种颜色？你会用什么证据判断它原来的样子？",
+          "博物馆复制壁画和真迹在色彩呈现上可能有什么不同？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Nm4y1K7Cr",
+      "platform": "bilibili",
+      "videoId": "BV1Nm4y1K7Cr",
+      "sourceType": "original_creator",
+      "title": "甲骨文 商人的一天！有趣的一天！",
+      "author": "bili_14047847116",
+      "durationSeconds": 141,
+      "subjects": [
+        "history",
+        "chinese"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "甲骨文",
+        "象形字",
+        "商朝",
+        "汉字演变",
+        "动画科普"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "短片以动画形式想象商代人的一天，把甲骨文放回日常场景中讲述，并借“鹿”等象形字展示古人如何用线条抓住事物特征。弹幕称“正片开始”“鹿是一个象形字”，热评则赞叹文字有感情、有温度、很漂亮。全片仅约两分半，适合作为汉字与商代历史的轻量启蒙，但具体史实与知识密度仍需结合原片复核。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你用甲骨文画出一个“鹿”字，你会抓住鹿的哪个特征？为什么古人会这样造字？",
+          "referenceAnswer": "象形字会抓住事物最显著的特征，比如鹿角、鹿身或鹿腿，用简练线条画出来；古人这样造字是为了让人一看就能联想到对应的事物。",
+          "hints": [
+            "先想想鹿身上最显眼、最容易认出来的部位是什么。",
+            "把甲骨文想成一幅极简的简笔画，而不是今天的规范汉字。"
+          ],
+          "keywords": [
+            "甲骨文",
+            "象形字",
+            "鹿",
+            "造字",
+            "汉字"
+          ]
+        },
+        "openQuestions": [
+          "商代人一天里可能会用甲骨文记录哪些事情？",
+          "为什么象形文字会让人感到“有温度”和“有感情”？"
+        ],
+        "handsOnIdea": "拿纸笔先画一只简笔鹿，再查一查“鹿”的甲骨文字形，对比古人抓住了哪些特征。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1dp4y1C7oJ",
+      "platform": "bilibili",
+      "videoId": "BV1dp4y1C7oJ",
+      "sourceType": "original_creator",
+      "title": "乘法口诀练习",
+      "author": "老铁江湖",
+      "durationSeconds": 696,
+      "subjects": [
+        "tech",
+        "math"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "Scratch编程",
+        "变量",
+        "广播",
+        "乘法口诀",
+        "互动练习"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频演示用 Scratch 制作乘法口诀练习：用变量保存当前题目、答案或得分，用时间广播协调出题、作答反馈和切换题目等流程。观众可以跟着理解变量与广播的基本用法，并把口算练习做成一个小互动程序。内容偏图形化编程入门，数学部分较基础。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你用 Scratch 做一个乘法口诀小练习，你会用变量记录什么？广播又该在什么时候发出？",
+          "referenceAnswer": "变量可记录当前题目、答案或得分；广播可在答对或答错后通知角色切换题目或给出反馈。",
+          "hints": [
+            "先想清楚程序要记住哪些数字：题目、答案还是得分？",
+            "把“出下一题”和“显示反馈”拆成不同事件，用广播通知它们。"
+          ],
+          "keywords": [
+            "变量",
+            "广播",
+            "乘法口诀",
+            "Scratch",
+            "互动练习"
+          ]
+        },
+        "openQuestions": [
+          "如果答错时想让程序多给一次机会，你会在流程里加什么判断？",
+          "除了乘法口诀，还能用同样的方法做哪种口算练习？"
+        ],
+        "handsOnIdea": "打开 Scratch，用变量记录得分，做3道乘法题；答对后广播切换到下一题。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1dP4y1j78A",
+      "platform": "bilibili",
+      "videoId": "BV1dP4y1j78A",
+      "sourceType": "authorized_clip",
+      "title": "《地理中国-百年地理大发现》 竹子与物候-竺可桢",
+      "author": "beidouliang",
+      "durationSeconds": 377,
+      "subjects": [
+        "geography",
+        "science"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "物候学",
+        "竺可桢",
+        "气候变化",
+        "自然观察",
+        "地理中国"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "本片源自央视《地理中国》，围绕竺可桢的物候研究展开，借竹子等植物的生长节律，介绍如何通过自然观察记录季节与气候的变化。内容把地理、气象和植物现象联系起来，适合9~13岁孩子理解“物候”这一观察工具，并学习用长期记录发现环境规律。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果竹子每年发芽、落叶的时间会随气温变化，竺可桢怎样用这些记录推断气候？",
+          "referenceAnswer": "把同一地点多年的物候记录与气温等数据对照，发现植物节律随冷暖变化，从而用植物发芽、开花等时间作为观察气候变化的线索。",
+          "hints": [
+            "先想物候记录为什么需要连续很多年。",
+            "把发芽、开花等时间与气温数据放在一起比较。"
+          ],
+          "keywords": [
+            "物候",
+            "气温",
+            "长期记录",
+            "竺可桢"
+          ]
+        },
+        "openQuestions": [
+          "你身边哪种植物最能让你感到季节变化？为什么？",
+          "如果没有温度计，古人还能靠什么判断季节和气候？"
+        ],
+        "handsOnIdea": "连续一周观察小区或路边同一种植物，记录发芽、开花或落叶变化，并写下当天天气，做一张简易物候小表。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV195411K7mM",
+      "platform": "bilibili",
+      "videoId": "BV195411K7mM",
+      "sourceType": "original_creator",
+      "title": "「儿童青少年体能」儿童过早参加单一的运动有什么样的坏处？",
+      "author": "秦老师的小课堂",
+      "durationSeconds": 292,
+      "subjects": [
+        "sports",
+        "health"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "青少年体能",
+        "运动专项化",
+        "基本动作技能",
+        "运动损伤预防",
+        "生长发育"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频用约5分钟讲儿童青少年过早参加单一专项运动的潜在问题：长期重复同一动作模式容易造成局部负荷过度、提升运动损伤几率，同时跑跳投爬等基本动作技能可能发展不全，还可能带来心理倦怠与过早放弃。UP主倾向于先把体能基础和运动种类铺宽，再逐步走向专项化。评论区多位家长顺着话题追问几岁适合开始专项训练、跆拳道或跑酷能否作为基础项目。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果一个人从小只练一种运动，你觉得他身体里哪些能力可能会被“落下”？为什么？",
+          "referenceAnswer": "基本动作技能（跑、跳、投、攀、爬、滚、平衡）练得不全，身体协调与适应能力受限；常用部位反复承受同样负荷容易受伤；只练一项也容易腻，失去对运动的兴趣。多种运动轮着练，大脑和神经能学到更多动作模式，之后再专攻一项反而更稳。",
+          "hints": [
+            "想一想，不同运动分别要用到哪些动作和身体部位？只练一种会漏掉哪些？",
+            "同一部位天天做同样的发力动作，时间久了可能会出什么问题？"
+          ],
+          "keywords": [
+            "基本动作技能",
+            "重复负荷",
+            "运动损伤",
+            "运动专项化",
+            "兴趣倦怠"
+          ]
+        },
+        "openQuestions": [
+          "如果让你给班里的同学设计一周运动安排，你会放几种不同的运动？为什么这么配？",
+          "能不能查到一些运动员小时候练过多种项目、后来才专攻一项的例子，说说他们的经历？"
+        ],
+        "handsOnIdea": "做一张“动作清单”：把自己会的动作按跑、跳、投、爬、滚、平衡分类打勾，看看是不是只集中在一种运动里，再挑一个空白格这周去试一试。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV114411j7AD",
+      "platform": "bilibili",
+      "videoId": "BV114411j7AD",
+      "sourceType": "original_creator",
+      "title": "【动历史】中国人为什么越来越“重口味”？",
+      "author": "动历史",
+      "durationSeconds": 198,
+      "subjects": [
+        "history",
+        "society"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "饮食文化",
+        "中国历史",
+        "调味料",
+        "地域口味",
+        "辣椒传播"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频从现代调味料和辣条等重口味食品切入，追问中国人为何越来越偏好咸辣等强刺激口味，并把线索拉回两千多年前的饮食史，讨论调味料、食材本味与地域口味差异。弹幕集中在辣椒、广东清淡、川湘辣等地域争论，显示话题有讨论度，但具体史料与数据仍需核对。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你给没看过视频的朋友解释，为什么中国人的口味会越来越重，你会把哪些原因串起来？",
+          "referenceAnswer": "可以从两条线索解释：一是现代食品工业让调味料更易得，强刺激口味更常见；二是视频认为口味变化有更早的历史根源，并与各地物产、气候和饮食传统有关。最后要区分‘视频观点’和‘已证实结论’。",
+          "hints": [
+            "先想想现代生活里哪些调味品和加工食品变多了。",
+            "再想想不同地区的物产、气候和做菜习惯会怎样影响口味。"
+          ],
+          "keywords": [
+            "调味料",
+            "重口味",
+            "饮食史",
+            "地域口味",
+            "食材本味"
+          ]
+        },
+        "openQuestions": [
+          "为什么同一道菜在不同地区会被做成不同口味？",
+          "你觉得‘重口味’一定是坏事吗？怎样在好吃和健康之间找平衡？"
+        ],
+        "handsOnIdea": "把同一根黄瓜切两片，一片直接吃，另一片蘸极少酱油，比较调味如何改变食材本味；少量尝味即可。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1y5411K7sW",
+      "platform": "bilibili",
+      "videoId": "BV1y5411K7sW",
+      "sourceType": "original_creator",
+      "title": "「儿童青少年体能」儿童和青少年每天应该睡多长时间？",
+      "author": "秦老师的小课堂",
+      "durationSeconds": 219,
+      "subjects": [
+        "health",
+        "sports"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "青少年睡眠",
+        "健康作息",
+        "睡眠时长",
+        "体能健康",
+        "成长发育"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频围绕儿童青少年每天应睡多长时间展开，强调睡眠不足会影响一整天的状态，并讨论睡眠对成长发育和体能表现的重要性。主题贴近9~13岁孩子的日常作息，具备健康科普价值。不过缺少字幕抽样与AI大纲，无法确认片中给出的具体睡眠时长、数据来源和建议是否准确，适合人工复核后使用。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果同学说“少睡一点没关系，周末补回来就行”，你会怎么用睡眠对白天状态的影响来解释？",
+          "referenceAnswer": "睡眠不足会影响注意力、情绪和运动表现，儿童青少年处在生长发育期，更需要规律、充足的睡眠；周末补觉不能完全替代每天稳定作息。",
+          "hints": [
+            "先想想睡不够时第二天的注意力、情绪和运动状态",
+            "再联系生长发育和每天规律作息的需要"
+          ],
+          "keywords": [
+            "睡眠时长",
+            "规律作息",
+            "注意力",
+            "生长发育",
+            "白天状态"
+          ]
+        },
+        "openQuestions": [
+          "你觉得自己现在的作息里，哪一件事最影响入睡时间？",
+          "如果想提前半小时睡，家里可以一起做哪些小调整？"
+        ],
+        "handsOnIdea": "和家人一起记录一周入睡与起床时间，算出平均睡眠时长，并观察第二天精神状态的简单变化。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1rvsqznE3Q",
+      "platform": "bilibili",
+      "videoId": "BV1rvsqznE3Q",
+      "sourceType": "original_creator",
+      "title": "中国古建不用钉子的谣言是怎么产生的？",
+      "author": "小蚂哥园林笔记",
+      "durationSeconds": 478,
+      "subjects": [
+        "history",
+        "art"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "中国古建筑",
+        "榫卯结构",
+        "谣言溯源",
+        "阿房宫赋",
+        "批判性思维"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频追查“中国古代建筑不用一根钉子”这一流行说法的来龙去脉：从民间的民族自豪式叙事、应县木塔等被宣传为“无钉建造”的单体案例，到榫卯被神化的科普传播，指出这种说法如何层层夸大。片中引用《阿房宫赋》“钉头磷磷，多于在庾之粟粒”等文献与实例，说明古人营造大型建筑其实大量使用铁钉，并从金属成本、建筑等级与结构用途解释榫卯与钉子的实际分工，提醒观众对“传统智慧无敌”式结论保持独立判断。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果有人说“中国古建筑一颗钉子都不用”，你会用古人的文字或一座真实建筑怎样回应他？",
+          "referenceAnswer": "杜牧《阿房宫赋》写宫室奢华时用了“钉头磷磷，多于在庾之粟粒”，说明秦汉大型宫室上钉头密密麻麻、数量惊人，可见古建是大量用钉的；“不用钉子”其实只是应县木塔等个别建筑被宣传后的特殊说法，被以讹传讹放大成了“所有古建”的规律。",
+          "hints": [
+            "想想《阿房宫赋》写宫室奢华时，为什么专门提到“钉头”这种小构件？",
+            "再想想：若所有古建都不用钉，为什么铁钉在古代是贵重材料，营造时仍要大量使用？"
+          ],
+          "keywords": [
+            "阿房宫赋",
+            "铁钉",
+            "榫卯",
+            "应县木塔",
+            "以讹传讹"
+          ]
+        },
+        "openQuestions": [
+          "除了建筑，你还听过哪些“古人不用X”“中国古人早就发明了X”式的说法？你会怎样一步步去核实它？",
+          "如果让你为一座要抗震的木塔选择连接方式，你会怎么权衡榫卯和金属件的成本与强度？"
+        ],
+        "handsOnIdea": "用硬纸板剪出带凹凸卡口的插片，拼一个人字形“榫卯”小支架；再剪一个用回形针充当“钉子”固定的版本，对比两者被轻推时哪种更稳、哪种更容易松脱。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1LSC1zUE7p",
+      "platform": "bilibili",
+      "videoId": "BV1LSC1zUE7p",
+      "sourceType": "original_creator",
+      "title": "焦点透视和散点透视",
+      "author": "于小于哈",
+      "durationSeconds": 270,
+      "subjects": [
+        "art",
+        "math"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "艺术史",
+        "透视法",
+        "几何",
+        "名画赏析",
+        "中西绘画"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频围绕焦点透视和散点透视展开，尝试说明焦点透视背后的几何与数学基础，以及散点透视为何适合中国画长卷的观看方式，并涉及《最后的晚餐》等作品。评论区进一步讨论航海、三角函数与透视法产生的关系。片长仅约4分半，信息密度较高；部分弹幕对片中图示和论证提出质疑，需人工复核。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你向朋友解释：为什么一幅画里所有平行线都往一个点收，会让画面看起来更“像真的”？",
+          "referenceAnswer": "因为焦点透视模仿了我们从一个固定位置看世界的方式：远处的物体变小，平行线在视觉上汇聚到消失点。它用几何规则把近大远小、纵深关系画得更统一，所以更容易让观众产生身临其境的空间感。",
+          "hints": [
+            "想想你站在马路中间看两侧路灯和路面边线时，它们会往哪里靠拢。",
+            "把“观察位置固定”和“平行线汇聚到消失点”联系起来。"
+          ],
+          "keywords": [
+            "焦点透视",
+            "消失点",
+            "几何",
+            "散点透视",
+            "长卷"
+          ]
+        },
+        "openQuestions": [
+          "散点透视的中国长卷为什么常让人产生“边走边看”的观看体验？",
+          "如果古代画家缺少某些数学工具，绘画中的空间表达可能会怎样不同？"
+        ],
+        "handsOnIdea": "在一张纸上画一条地平线，定一个消失点，再把桌边或窗框的平行线延长到该点，观察画面纵深感和空间感的变化。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1J9pJ67E9F",
+      "platform": "bilibili",
+      "videoId": "BV1J9pJ67E9F",
+      "sourceType": "original_creator",
+      "title": "EP01 没有钉子，木塔凭什么千年不倒？",
+      "author": "拆开讲",
+      "durationSeconds": 600,
+      "subjects": [
+        "history",
+        "tech"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "中国古建筑",
+        "榫卯与斗栱",
+        "应县木塔",
+        "抗震结构",
+        "科学辟谣"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频从“中国古建筑不用一根钉子”这句流行说法入手，指出这其实是误解，宋代《营造法式》中就有专门章节计算钉子与胶的用量。真正撑起应县木塔的是榫卯与斗栱：视频把馒头榫、燕尾榫、箍头榫等结构一件件拆开演示，讲它们如何互相咬合并传递受力，也点出燕尾榫在特定受力方向下会松脱的细节。后半段借故宫的振动台实验，解释古建抗震能力的真实来源，并追溯网上流传的“扛住10.1级地震”说法的出处，示范如何用资料和实验去核对一个传说。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你用两张硬纸板做一个小方框并让它不用任何钉子就拼起来，你会怎么设计插口，才能让它既不容易散、又不会一压就晃？",
+          "referenceAnswer": "可以在两张纸板的交接处剪出互相咬合的凹口（榫与卯），让纸板穿插卡紧；如果把凹口做成上宽下窄的梯形（类似燕尾榫），在一个方向上就更难脱开。同时要让整个框架留一点活动余地，这样受力时会变形但不散，就像榫卯和斗栱让古建筑整体有柔性一样。",
+          "hints": [
+            "先想想插口宽窄不一样时，哪个方向能卡住、哪个方向能拔出来",
+            "试试把框架轻轻左右推一推，看看咬合点有没有余量可以缓冲"
+          ],
+          "keywords": [
+            "榫卯",
+            "咬合",
+            "燕尾榫",
+            "柔性",
+            "抗震"
+          ]
+        },
+        "openQuestions": [
+          "如果古建筑并不像传说那样完全不用钉子，那“不用一根钉子”的口号为什么能流传这么广？什么样的科普说法更容易被反复传播？",
+          "假设你要给一座高楼做抗震设计，你会选择全部用刚性连接，还是保留一些可以变形的连接？各有什么好处和风险？"
+        ],
+        "handsOnIdea": "用两张硬卡纸各剪一道宽度相同的口子，互相垂直插接成十字，再把四片卡纸拼成一个小方框，轻轻压住两边晃动，观察哪个方向最稳、哪个方向会松脱；想更稳时，可以把卡口剪成上宽下窄的梯形，对比前后差别。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1uUyCzvEhF",
+      "platform": "bilibili",
+      "videoId": "BV1uUyCzvEhF",
+      "sourceType": "original_creator",
+      "title": "39块木头不用一颗钉子：一朵斗拱是怎么拼起来的",
+      "author": "小干咸鱼",
+      "durationSeconds": 143,
+      "subjects": [
+        "history",
+        "tech"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "斗拱",
+        "榫卯",
+        "营造法式",
+        "古建筑",
+        "杠杆原理"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "短片用按《营造法式》尺寸建的电脑模型，把一朵“五铺作重栱出单抄单下昂”柱头铺作拆成39块木构件再拼回去：栌斗打底，栱与栱上下开口十字相交，斗坐在栱头上靠木销定位，最长那根斜木“昂”是杠杆，屋檐压其头、梁压其尾。拼好后沿檐排开25朵，铺椽盖瓦再摇晃，演示接缝滑移怎样靠摩擦耗能。片中还纠正两点：椽子角梁其实用铁钉，斗拱这一层才靠榫卯；斗拱也不是唯一抗震功臣。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果把这朵斗拱上的木销都拔掉，再让屋檐慢慢往下压，你猜最先开始滑的是哪一部分？为什么它没有直接散架？",
+          "referenceAnswer": "最先动的是构件相接的缝——栱与栱、斗与栱之间并不是钉死的，而是靠上下开口的榫卯咬合和木销定位，受力时能小幅滑移；越晃摩擦力越把能量消耗掉。最长的斜木“昂”像杠杆，屋檐压头、梁压尾，把力量传到后面，所以整朵不会一下子散开。",
+          "hints": [
+            "想一想：栱和栱是怎么相交的？一根从上开口、一根从下开口，它们能自己滑出去吗？",
+            "再想想“昂”这根斜木，它两头分别被谁压着？这像不像你玩过的跷跷板？"
+          ],
+          "keywords": [
+            "斗拱",
+            "榫卯",
+            "木销",
+            "杠杆",
+            "摩擦耗能"
+          ]
+        },
+        "openQuestions": [
+          "如果让你给一栋现代楼房也设计“能滑动的接缝”来抗震，你会把它放在哪一层，为什么？",
+          "《营造法式》里连一根椽子上几颗钉都写得清清楚楚，这种“记数字”的习惯对今天的工程师有什么启发？"
+        ],
+        "handsOnIdea": "找一根筷子当“昂”，一支铅笔当支点：把硬币放在筷子两端不同位置，感受“头压尾翘”的杠杆比变化，看看支点挪一挪，要多大的力才能压起来。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1iPF7ePEpN",
+      "platform": "bilibili",
+      "videoId": "BV1iPF7ePEpN",
+      "sourceType": "original_creator",
+      "title": "真正的封神不在电影院，而在殷墟！【文明史诗】【4K】",
+      "author": "星球研究所",
+      "durationSeconds": 863,
+      "subjects": [
+        "science"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "历史",
+        "甲骨文",
+        "祭祀",
+        "封神",
+        "青铜器"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "封神真的存在吗？真相或许超越神话！\n\n2025年新年之际，星球研究所将与你一起，穿越到3000多年前的殷墟，一睹封神时代下的奇迹与狂热！",
+      "chatSeed": {
+        "comprehension": {
+          "question": "看完《真正的封神不在电影院，而在殷墟！【文明史诗】【4K】》，最让你觉得有意思的知识点是什么？",
+          "referenceAnswer": "封神真的存在吗？真相或许超越神话！\n\n2025年新年之际，星球研究所将与你一起，穿越到3000多年前的殷墟，一睹封神时代下的奇迹与狂热！",
+          "hints": [
+            "回想片子里最核心的那个例子或实验",
+            "用自己的话讲讲它的原因"
+          ],
+          "keywords": [
+            "历史",
+            "甲骨文",
+            "祭祀",
+            "封神"
+          ]
+        },
+        "openQuestions": [
+          "你觉得这个知识在日常生活里还能用在哪里？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1xr4y1y7Dd",
+      "platform": "bilibili",
+      "videoId": "BV1xr4y1y7Dd",
+      "sourceType": "original_creator",
+      "title": "【动历史】长城到底有多长？",
+      "author": "动历史",
+      "durationSeconds": 238,
+      "subjects": [
+        "history",
+        "geography"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "长城",
+        "中国古代史",
+        "历史地理",
+        "测量",
+        "工程遗产"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频从‘万里长城’这一熟悉叫法切入，抛出长城总长21196.18千米、约半条赤道的数字，解释现代测量并非只量一条墙，而是把不同朝代、不同地段的长城遗存纳入统计。片中结合地名与历史段落，帮助观众理解长城的分布与长度口径，也提醒我们：传统称呼和现代测量说的并不是同一件事。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "视频说长城总长两万多公里，可我们常叫它‘万里长城’。你能用自己的话解释，这两个说法为什么不矛盾吗？",
+          "referenceAnswer": "‘万里’是传统称呼，强调长城很长；两万多公里是现代对各个朝代、各个地段长城遗存总长度的测量统计，统计范围和口径不同，所以并不矛盾。",
+          "hints": [
+            "想想‘万里’是古代习惯说法，还是精确测量结果？",
+            "再想想统计的是不是所有朝代、所有段落的长城遗存。"
+          ],
+          "keywords": [
+            "万里长城",
+            "21196.18千米",
+            "测量口径",
+            "朝代遗存",
+            "赤道"
+          ]
+        },
+        "openQuestions": [
+          "如果让你给长城做一次长度测量，你会怎样划分段落、避免重复计算？",
+          "为什么不同朝代都要修长城？地理环境起了什么作用？"
+        ],
+        "handsOnIdea": "用一张中国地图和一根细绳，沿地图上的长城示意线摆一摆、量一量，再按比例换算，感受‘地图上量长度’和‘实际长度’的差别。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1dpBoB7EMV",
+      "platform": "bilibili",
+      "videoId": "BV1dpBoB7EMV",
+      "sourceType": "original_creator",
+      "title": "年度最夯工程？愚公看了都要投币！",
+      "author": "星球研究所",
+      "durationSeconds": 596,
+      "subjects": [
+        "science"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "新疆",
+        "工程",
+        "极氪001",
+        "天山胜利隧道",
+        "乌尉高速"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "2025年12月26日，新疆天山胜利隧道建成通车，成功超越秦岭终南山隧道，晋升为世界最长高速公路隧道。\n\n欢迎观看由@中国交建  @极氪  @星球研究所  联合制作的科普视频。谨以此片，致敬千千万万的建设者。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "看完《年度最夯工程？愚公看了都要投币！》，最让你觉得有意思的知识点是什么？",
+          "referenceAnswer": "2025年12月26日，新疆天山胜利隧道建成通车，成功超越秦岭终南山隧道，晋升为世界最长高速公路隧道。\n\n欢迎观看由@中国交建  @极氪  @星球研究所  联合制作的科普视频。谨以此片，致敬千千万万的建设者。",
+          "hints": [
+            "回想片子里最核心的那个例子或实验",
+            "用自己的话讲讲它的原因"
+          ],
+          "keywords": [
+            "新疆",
+            "工程",
+            "极氪001",
+            "天山胜利隧道"
+          ]
+        },
+        "openQuestions": [
+          "你觉得这个知识在日常生活里还能用在哪里？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1fYes6xEmq",
+      "platform": "bilibili",
+      "videoId": "BV1fYes6xEmq",
+      "sourceType": "original_creator",
+      "title": "大禹看了沉默，愚公看了流泪",
+      "author": "星球研究所",
+      "durationSeconds": 805,
+      "subjects": [
+        "science"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "平陆运河",
+        "通江达海",
+        "钦州",
+        "大西南",
+        "南宁"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "这是广西的、西南的、中国的平陆运河！\n\n2026年9月16日，位于广西的平陆运河正式通航，这是新中国第一条通江达海的大运河。\n\n不是每个人的家园生来就面朝大海，但每片土地都应有机会通江达海。\n\n欢迎观看由 平陆运河集团有限公司 与@星球研究所  联合制作的科普视频《平陆运河，非挖不可？》，一起见证中国人的向海之路！",
+      "chatSeed": {
+        "comprehension": {
+          "question": "看完《大禹看了沉默，愚公看了流泪》，最让你觉得有意思的知识点是什么？",
+          "referenceAnswer": "这是广西的、西南的、中国的平陆运河！\n\n2026年9月16日，位于广西的平陆运河正式通航，这是新中国第一条通江达海的大运河。\n\n不是每个人的家园生来就面朝大海，但每片土地都应有机会通江达海。\n\n欢迎观看由 平陆运河集团有限公司 与@星球研究",
+          "hints": [
+            "回想片子里最核心的那个例子或实验",
+            "用自己的话讲讲它的原因"
+          ],
+          "keywords": [
+            "平陆运河",
+            "通江达海",
+            "钦州",
+            "大西南"
+          ]
+        },
+        "openQuestions": [
+          "你觉得这个知识在日常生活里还能用在哪里？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
     {
       "id": "bili-BV1R34y1Y7yN",
       "platform": "bilibili",
