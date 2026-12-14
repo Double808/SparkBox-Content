@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": 2,
-  "publishedAt": "2026-12-09T16:20:00+08:00",
+  "version": 3,
+  "publishedAt": "2026-12-14T09:45:18.715Z",
   "packPath": "pack.json",
-  "itemCount": 49,
+  "itemCount": 66,
   "seriesCount": 3,
-  "sha256": "4868489aa3382b421eae409011d2e2f3fd86534e00a9dcf0ab36ed6d22c61450",
+  "sha256": "d717b87619351136edd7023708ac64690a03a5e8f6d9292d6950d04dcb0058e1",
   "minClientVersion": "0.1.0"
 }
