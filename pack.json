@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "publishedAt": "2026-12-14T09:45:18.715Z",
+  "version": 4,
+  "publishedAt": "2026-12-14T16:00:48.827Z",
   "categories": [
     {
       "id": "cosmos",
@@ -131,7 +131,8 @@
           "Scratch/编程思维",
           "机械结构",
           "人工智能",
-          "航天探索"
+          "航天探索",
+          "机械原理"
         ]
       }
     },
@@ -161,7 +162,8 @@
         ],
         "tagsAny": [
           "机械结构",
-          "折纸几何与纸模 DIY"
+          "折纸几何与纸模 DIY",
+          "机械原理"
         ]
       }
     },
@@ -215,6 +217,1192 @@
     }
   ],
   "items": [
+    {
+      "id": "bili-BV1H34y1R7qc",
+      "platform": "bilibili",
+      "videoId": "BV1H34y1R7qc",
+      "sourceType": "original_creator",
+      "title": "\"Million\"的发音和你想象的不一样！",
+      "author": "爱说英语的Celili",
+      "durationSeconds": 310,
+      "subjects": [
+        "english"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "英语发音",
+        "大数字",
+        "音节重音",
+        "口语表达",
+        "听力辨析"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频用约5分钟集中讲解英语大数字的发音，重点辨析million中容易被读成“米林”的问题，提示中间/j/滑音和音节拆分，并延伸到billion、trillion、bazillion等相关词汇。观众热评与弹幕显示，不少人第一次意识到/j/音的存在，也有人仍觉得听辨困难，适合作为英语语音小专题供9~13岁孩子跟读和辨析。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么million听起来像“米利恩”而不是“米林”？你能用自己的话解释中间那个音怎么发吗？",
+          "referenceAnswer": "million可以拆成mi-和-llion两部分，中间有/j/滑音，不能按中文“林”直接替代；发音时先发/mɪ/，再带/j/滑向/ən/，重音在前。",
+          "hints": [
+            "先慢慢拆成mi-和-llion两部分",
+            "注意舌头从/i/向/ə/滑动，中间不要吞掉/j/"
+          ],
+          "keywords": [
+            "million",
+            "/j/滑音",
+            "音节拆分",
+            "重音",
+            "连读"
+          ]
+        },
+        "openQuestions": [
+          "billion、trillion、zillion这些词和million在发音上有什么共同规律？",
+          "你还遇到过哪些英语单词，看起来简单但一读就容易按中文习惯读错？"
+        ],
+        "handsOnIdea": "用手机录下自己读million、billion、trillion各三遍，回听并标记最容易吞掉/j/或读错重音的位置。",
+        "english": {
+          "words": [
+            "million",
+            "billion",
+            "trillion"
+          ],
+          "prompt": "跟着视频慢读三词，注意重音在前、中间带/j/滑音，再录一遍对比。"
+        }
+      }
+    },
+    {
+      "id": "bili-BV1Yknb6fEdn",
+      "platform": "bilibili",
+      "videoId": "BV1Yknb6fEdn",
+      "sourceType": "original_creator",
+      "title": "混子哥边画边讲：一句一句画《长征》",
+      "author": "混子哥边画边讲",
+      "durationSeconds": 287,
+      "subjects": [
+        "history",
+        "chinese"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "长征",
+        "七律·长征",
+        "遵义会议",
+        "四渡赤水",
+        "历史地理"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "混子哥以边画边讲的方式，把《七律·长征》逐句拆开，结合长征路线和关键历史节点（如遵义会议、四渡赤水、乌蒙山、大渡河、夹金山等），解释诗句背后的地理与战史背景。弹幕中观众会跟着背诵诗句、讨论战役和路线，也有人补充史实细节，整体把语文诗句与历史地理串了起来。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么说《七律·长征》不只是写景，而是在用山、水、桥这些路线讲长征经历？",
+          "referenceAnswer": "诗中的五岭、乌蒙、金沙江、大渡河、岷山等既是景物也是长征路线节点，作者借这些地理意象表现红军行军艰难与乐观精神。",
+          "hints": [
+            "先找出诗里提到的山、河、桥",
+            "想一想这些地点在长征路线上的位置和难度"
+          ],
+          "keywords": [
+            "七律·长征",
+            "地理意象",
+            "长征路线",
+            "乐观精神"
+          ]
+        },
+        "openQuestions": [
+          "长征路上还有哪些关键会议或战役？它们分别改变了什么？",
+          "如果给你一张长征路线图，你会用哪些符号标出最艰难的节点？为什么？"
+        ],
+        "handsOnIdea": "找一张中国地图，用彩笔把诗里出现的五岭、乌蒙山、金沙江、大渡河、岷山连成一条长征路线，并标出你觉得最难走的一段。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1CV411E7q4",
+      "platform": "bilibili",
+      "videoId": "BV1CV411E7q4",
+      "sourceType": "original_creator",
+      "title": "干货：作曲配器法之双簧管（上）构造与发声原理，同家族乐器介绍，双簧管音色",
+      "author": "来自沼之底的咕噜噜",
+      "durationSeconds": 597,
+      "subjects": [
+        "music"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "双簧管",
+        "乐器发声原理",
+        "古典音乐",
+        "乐器家族",
+        "音色辨识"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频从双簧管的名字由来和双簧片发声方式讲起，展示乐器构造，并区分不同类型的双簧管系统。随后介绍双簧管家族中的高音双簧管、柔音双簧管、英国管、低音双簧管和黑克尔管等，结合音色特点帮助观众理解这件古典乐器为何在乐队中具有独特辨识度。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "双簧管为什么叫“双簧”？它的声音又是怎样产生的？",
+          "referenceAnswer": "双簧管靠两片芦竹簧片相对振动发声。气流通过时使簧片快速开合，带动管内空气柱振动，再通过管身和音孔改变音高，所以音色很有辨识度。",
+          "hints": [
+            "先想想“双簧”指的是几片簧片，它们是怎样相对运动的。",
+            "把簧片振动和管内空气柱振动联系起来，再想想音孔怎样改变音高。"
+          ],
+          "keywords": [
+            "双簧管",
+            "双簧片",
+            "空气柱",
+            "振动",
+            "音色"
+          ]
+        },
+        "openQuestions": [
+          "如果把双簧管和单簧管放在一起听，你能听出它们音色上的差异吗？",
+          "为什么同一个双簧管家族里还要做出高音、柔音、英国管、低音等不同尺寸的乐器？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Q9CCzTE7i",
+      "platform": "bilibili",
+      "videoId": "BV1Q9CCzTE7i",
+      "sourceType": "original_creator",
+      "title": "台湾岛上的一条缝！世外桃园般的花东纵谷，为何让人又爱又怕",
+      "author": "地李游天下",
+      "durationSeconds": 249,
+      "subjects": [
+        "geography",
+        "science"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "花东纵谷",
+        "板块运动",
+        "地震断层",
+        "台湾地理",
+        "人地关系"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频从卫星地图切入，介绍台湾岛东部花东纵谷的狭长地形：西靠中央山脉、东邻海岸山脉，长约180公里、平均宽约5公里。谷地原是板块碰撞缝合线，两侧溪流长期淤积形成沃土，孕育池上稻米与金针花海；但谷底断层活跃，地震和台风暴雨带来山洪土石风险，也解释了城镇为何多集中在南北两端。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么花东纵谷既被称为“板块缝合线”，又能成为东部的农业粮仓？",
+          "referenceAnswer": "它位于欧亚板块与菲律宾海板块碰撞带，两侧山脉被挤压抬升；河流长期把泥沙冲进谷底，淤积出平坦沃土，所以既能种稻，也有断层地震风险。",
+          "hints": [
+            "先看谷地两侧的山脉是怎么来的。",
+            "再想河流把泥沙带到谷底后会发生什么。"
+          ],
+          "keywords": [
+            "板块碰撞",
+            "断层",
+            "冲积平原",
+            "地震",
+            "农业"
+          ]
+        },
+        "openQuestions": [
+          "如果断层活动一直持续，百万年后的花东纵谷可能变成什么样？",
+          "为什么谷地南北两端更容易形成城市，而谷底中部城镇少？"
+        ],
+        "handsOnIdea": "用两本书或两块纸板相向挤压，中间留缝并撒上一层米或沙，模拟板块挤压与河流沉积怎样在群山间填出平地。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Pg4y1f7Dn",
+      "platform": "bilibili",
+      "videoId": "BV1Pg4y1f7Dn",
+      "sourceType": "original_creator",
+      "title": "87.汉字演变：史、事、吏、使，四字同源",
+      "author": "青青汉字",
+      "durationSeconds": 467,
+      "subjects": [
+        "chinese",
+        "history"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "汉字字源",
+        "甲骨文",
+        "古代史官",
+        "金文简帛",
+        "文字演变"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频围绕“史、事、吏、使”四字同源展开，借甲骨文、金文、战国简帛与篆隶字形，梳理它们从相近构形到意义分化的过程，并联系史官、官吏、使者及“使持节”等古代制度。观众评论与弹幕也围绕字形辨认、符节象征和同源关系展开讨论，说明内容有一定知识密度。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么“史、事、吏、使”会共用一个字形来源？视频里用哪些部件或动作来解释？",
+          "referenceAnswer": "视频认为四字同源，核心是“手持某物/执行事务”的意象，后来通过加部件或语境分化出史官、事情、官吏、使者等意义。",
+          "hints": [
+            "先看甲骨文、金文里手的动作和所持之物",
+            "再对比后来加“亻”等偏旁后的意义分化"
+          ],
+          "keywords": [
+            "同源字",
+            "甲骨文",
+            "史官",
+            "使者",
+            "字形演变"
+          ]
+        },
+        "openQuestions": [
+          "为什么古代“使持节”里的“节”能代表皇帝授权？",
+          "你还见过哪些字加上不同偏旁后意义分家？"
+        ],
+        "handsOnIdea": "在纸上写“史、事、吏、使”，圈出相同部件，猜猜各自多出的部件带来什么新意思，再查一个字的甲骨文写法。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1QC411x7jX",
+      "platform": "bilibili",
+      "videoId": "BV1QC411x7jX",
+      "sourceType": "original_creator",
+      "title": "何以为“年”？在甲骨文和诗经里寻找“年”",
+      "author": "一分钟学汉字",
+      "durationSeconds": 235,
+      "subjects": [
+        "chinese",
+        "history"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "甲骨文",
+        "汉字演变",
+        "诗经",
+        "农业起源",
+        "年文化"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频从甲骨文“年”字的字形出发，指出它像人背负禾谷，本义是谷物成熟、收成，因谷物一年一熟而引申为时间单位“年”，并结合《诗经》中的相关记载还原古人的年节观念。片中还辨析甲骨文“犬”与“猪”在翘尾、垂尾上的象形差异，并延伸讨论稻、小麦等作物的起源与传播，展现汉字与农业、天文历法之间的深层联系。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "视频说甲骨文里的“年”和什么有关？古人为什么会用这个形象来表示“一年”？",
+          "referenceAnswer": "甲骨文“年”像人背负禾谷，本义是谷物成熟、收成；古代谷物一年一熟，所以“年”从丰收引申为时间单位，一年代表一个农事周期。",
+          "hints": [
+            "先看看“年”字在甲骨文里由哪两个部分组合而成。",
+            "想想古人一年中最重要的事是什么，收成和季节更替有什么关系。"
+          ],
+          "keywords": [
+            "甲骨文",
+            "禾",
+            "收成",
+            "谷物成熟",
+            "年成"
+          ]
+        },
+        "openQuestions": [
+          "如果让你用一个形象来记录“一年”，你会选什么画面？为什么？",
+          "甲骨文里的“犬”和“猪”靠尾巴翘不翘来区分，你还能找出哪些容易混淆的甲骨文字？"
+        ],
+        "handsOnIdea": "拿纸笔临摹甲骨文“年”（上禾下人）以及“犬”“豕”，观察古人抓住了哪些典型特征。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1jhK36VEG2",
+      "platform": "bilibili",
+      "videoId": "BV1jhK36VEG2",
+      "sourceType": "original_creator",
+      "title": "摊牌吧，你家里有矿！",
+      "author": "星球研究所",
+      "durationSeconds": 649,
+      "subjects": [
+        "science",
+        "tech"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "电子垃圾",
+        "城市矿山",
+        "再生金属",
+        "电解精炼",
+        "资源循环"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频从“你家里有矿”的玩笑切入，讨论手机等电子产品中隐藏的金、铜、铝等金属，把电子垃圾视作可开采的“城市矿山”。结合弹幕可知，片中用电解池、阳极泥等案例解释金属提纯，并延伸到再生金属供应链、中国再生有色金属产业，以及Apple工厂中iPhone制造与再生材料的使用，强调资源循环。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "手机、电脑这些电子垃圾为什么被称为“城市矿山”？从里面回收金属和直接开矿相比，可能有哪些好处和难处？",
+          "referenceAnswer": "因为电子产品里含有金、铜、铝等金属，废弃量又大，像一座可开采的“矿”。回收能减少矿山开采和污染，但收集、拆解、提纯成本高，还可能产生二次污染。",
+          "hints": [
+            "先想想一部手机里哪些零件会用到金属。",
+            "再比较开矿和回收在资源、能耗、污染、成本上的差别。"
+          ],
+          "keywords": [
+            "城市矿山",
+            "电子垃圾",
+            "金属回收",
+            "电解精炼",
+            "资源循环"
+          ]
+        },
+        "openQuestions": [
+          "如果回收一吨电子垃圾的成本比开矿还高，我们还要不要坚持回收？为什么？",
+          "除了金属，旧手机里还有哪些材料值得回收或再利用？"
+        ],
+        "handsOnIdea": "在家长陪同下，用磁铁分别靠近铁勺、铝箔、铜线，观察哪些被吸住，想想回收时为什么要先分选金属。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1CJ411575b",
+      "platform": "bilibili",
+      "videoId": "BV1CJ411575b",
+      "sourceType": "original_creator",
+      "title": "电影级油画教程（第三期）：油画基本调色技巧+色彩理论讲解+名画实例分析",
+      "author": "教油画的姜老师",
+      "durationSeconds": 955,
+      "subjects": [
+        "art"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "油画调色",
+        "色彩理论",
+        "名画色彩",
+        "绘画入门",
+        "艺术技法"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频面向油画初学者，讲解基本调色方法与色彩理论：从色相、冷暖、明度、纯度等维度观察颜色，示范如何用基础颜料调出目标色，并分析名画中的色彩关系。弹幕中观众围绕蓝黄绿混色、偏青蓝的冷暖与纯度展开讨论，热评还追问‘颜色脏了怎么救’。老师强调调色需要反复练习，光看不练没有帮助。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么调色时不能只看‘这是什么颜色’，还要同时看它的冷暖、明暗和纯度？",
+          "referenceAnswer": "因为同一个色相在不同冷暖、明度和纯度下看起来完全不同；只看色相容易调偏，把颜色调脏或调闷。先判断冷暖、明暗和纯度，才能更有方向地加色、减色和修正。",
+          "hints": [
+            "先想想：同样是蓝色，偏青的蓝和偏紫的蓝给人的感觉一样吗？",
+            "再想想：如果颜色发灰发脏，可能是明度、纯度还是冷暖判断出了偏差？"
+          ],
+          "keywords": [
+            "色相",
+            "冷暖",
+            "明度",
+            "纯度",
+            "调色"
+          ]
+        },
+        "openQuestions": [
+          "如果一幅画里的颜色发‘脏’，你会先从冷暖、明度还是纯度检查？为什么？",
+          "找一幅你喜欢的名画，试着说出它的主色调偏冷还是偏暖，以及这种色调带来了什么感觉。"
+        ],
+        "handsOnIdea": "用红、黄、蓝三色水彩或彩色铅笔在纸上做混色小测：分别调出偏暖的绿和偏冷的绿，再试着加入一点点互补色，观察颜色如何变灰、变沉。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV19axg6HEny",
+      "platform": "bilibili",
+      "videoId": "BV19axg6HEny",
+      "sourceType": "original_creator",
+      "title": "《清明上河图》中的汴水虹桥，抽走一根木头就会塌？",
+      "author": "扇子有画",
+      "durationSeconds": 121,
+      "subjects": [
+        "tech",
+        "history"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "清明上河图",
+        "汴水虹桥",
+        "古建筑结构",
+        "木拱桥",
+        "建筑智慧"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "短片以《清明上河图》中的汴水虹桥为对象，用原创动画拆解这座木拱桥的结构。画面通过分色搭木与红色箭头，展示多根木梁如何相互搭接、彼此承托，把桥面荷载层层传递到两岸桥台，并讨论抽走一根关键木头是否会导致整体失稳。视频把古画细节与工程原理结合，帮助观众理解传统桥梁的巧妙构造。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果虹桥的木梁像积木一样互相压住，为什么抽走一根就可能影响整座桥？",
+          "referenceAnswer": "因为木拱桥靠多根构件相互挤压、搭接形成整体受力，关键构件缺失会改变力的传递路径，降低桥的整体稳定性。",
+          "hints": [
+            "先想桥面重量会经过哪些木头传到岸边",
+            "再想每根木梁是不是都在帮旁边的木梁顶住力"
+          ],
+          "keywords": [
+            "木拱桥",
+            "荷载传递",
+            "搭接",
+            "桥台",
+            "稳定性"
+          ]
+        },
+        "openQuestions": [
+          "如果在现场观察一座木桥，你会怎样判断哪些构件在承担主要重量？",
+          "《清明上河图》里还有哪些细节能说明宋代城市工程智慧？"
+        ],
+        "handsOnIdea": "用几根筷子或冰棍棒互相搭接，搭一个小拱桥模型，轻压中间观察力怎样传到两端；注意别用尖锐或过长的材料。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1gs411m7XZ",
+      "platform": "bilibili",
+      "videoId": "BV1gs411m7XZ",
+      "sourceType": "authorized_clip",
+      "title": "【绝美指弹吉他】未闻花名ED「secret base~你给我的所有」",
+      "author": "厨二不笑猫",
+      "durationSeconds": 336,
+      "subjects": [
+        "music"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "指弹吉他",
+        "音乐欣赏",
+        "动漫音乐",
+        "吉他技法",
+        "未闻花名"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "日本指弹演奏者uBio授权搬运的木吉他演奏视频，完整改编《未闻花名》ED《secret base~你给我的所有》。全片以指弹独奏为主，旋律温柔，观众弹幕频繁提到泛音、拍泛音与琶音等技法，也有人表示想重新学吉他、回忆起动画情节。整体是偏音乐欣赏与指弹启蒙的演奏记录。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "视频里大家反复提到泛音、拍泛音和琶音，你能用自己的话说说这些技法可能怎样让一把吉他的独奏更有层次吗？",
+          "referenceAnswer": "可以这样理解：泛音让音色变亮变透，像高处的光点；拍泛音是用右手拍弦产生清脆的点状音；琶音则把和弦音一颗颗拨响，让伴奏有流动感。它们一起让独奏不只是旋律，还有亮色和层次。",
+          "hints": [
+            "先留意旋律之外那些清脆、发亮的高音点。",
+            "再想和弦是不是被一颗颗拨开，而不是一次扫响。"
+          ],
+          "keywords": [
+            "指弹吉他",
+            "泛音",
+            "拍泛音",
+            "琶音",
+            "音乐欣赏"
+          ]
+        },
+        "openQuestions": [
+          "如果你为一段校园回忆配吉他，你会选明亮泛音还是温柔低音？为什么？",
+          "看完后你最想尝试哪种指弹技法？"
+        ],
+        "handsOnIdea": "用一根橡皮筋套在空纸盒上，轻触橡皮筋不同位置再拨动，听听音色变化，感受泛音与共鸣。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1o34y1j7iQ",
+      "platform": "bilibili",
+      "videoId": "BV1o34y1j7iQ",
+      "sourceType": "original_creator",
+      "title": "交响乐知识科普：座位有啥讲究？规模大小乐器种类一眼就能看出门道？",
+      "author": "吹ob的大兔子",
+      "durationSeconds": 479,
+      "subjects": [
+        "music"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "交响乐团",
+        "乐器编制",
+        "座位排布",
+        "古典音乐",
+        "音乐知识"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频从交响乐团的舞台座位讲起，解释弦乐、木管、铜管和打击乐为何按当前方式分区，并借乐团人数与乐器组合说明“编制”大小如何判断。片中穿插介绍小提琴、中提琴、大提琴、倍大提琴、短笛、长号、定音鼓等乐器的位置与特点，还聊到萨克斯为何少见于标准交响乐团、定音鼓踏板如何调音，以及马勒第八这类超大编制作品。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你给一个从没听过交响乐的朋友指路，你会怎样根据座位和乐器数量判断这个乐团是大编制还是小编制？",
+          "referenceAnswer": "先看舞台前方人数最多的弦乐声部，尤其小提琴、大提琴、倍大提琴的规模；再看木管、铜管是否成组齐全，打击乐是否丰富。人数多、声部完整通常说明编制更大。",
+          "hints": [
+            "先注意舞台最前面占人数最多的弦乐声部。",
+            "再数木管、铜管和打击乐是否按组出现、种类是否丰富。"
+          ],
+          "keywords": [
+            "乐团编制",
+            "弦乐声部",
+            "木管铜管",
+            "打击乐",
+            "座位排布"
+          ]
+        },
+        "openQuestions": [
+          "为什么萨克斯很少出现在标准交响乐团里？它的音色和音量可能带来什么问题？",
+          "中提琴常被开玩笑，但从音色和声部作用看，它真的“不重要”吗？"
+        ],
+        "handsOnIdea": "拿一张纸画出你心中的交响乐团座位图，用不同颜色标出弦乐、木管、铜管和打击乐，再给每个声部写一句“负责什么”。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1RtwrzwEdi",
+      "platform": "bilibili",
+      "videoId": "BV1RtwrzwEdi",
+      "sourceType": "original_creator",
+      "title": "背锅10年，直径500米那种",
+      "author": "星球研究所",
+      "durationSeconds": 638,
+      "subjects": [
+        "astronomy",
+        "tech"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "中国天眼",
+        "射电望远镜",
+        "脉冲星",
+        "宇宙探索",
+        "南仁东"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频以“背锅”玩梗切入，介绍中国天眼FAST为何建在贵州喀斯特洼地、500米反射面如何接收宇宙射电波，并解释馈源舱、主动变形与合成孔径等原理。片中回看FAST从2013年建设到2025年的观测进展，展示它发现脉冲星、参与黑洞成像和未来星际导航的潜力，也致敬南仁东等科研人员，引导观众理解人类在宇宙中的位置。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果让你向同学解释“中国天眼”为什么能听到宇宙的声音，你会怎么用一口大锅来打比方？",
+          "referenceAnswer": "FAST像一口巨大的凹面锅，把来自宇宙的微弱射电波反射汇聚到馈源舱；接收面积越大、汇聚越准，就越容易捕捉遥远天体的信号。",
+          "hints": [
+            "先想凹面镜或锅盖如何把分散的光或波聚到一点。",
+            "再说500米口径和可变形反射面为什么能提高接收能力。"
+          ],
+          "keywords": [
+            "射电波",
+            "凹面反射",
+            "馈源舱",
+            "口径",
+            "脉冲星"
+          ]
+        },
+        "openQuestions": [
+          "为什么FAST要建在喀斯特洼地里？如果建在平原会多出哪些工程难题？",
+          "脉冲星导航离我们还有多远？它和现在的GPS导航原理有什么不同？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1NoW36TEJ7",
+      "platform": "bilibili",
+      "videoId": "BV1NoW36TEJ7",
+      "sourceType": "original_creator",
+      "title": "岷江峭壁的植物怎么全是迷你叶子！",
+      "author": "无穷小亮的科普日常",
+      "durationSeconds": 631,
+      "subjects": [
+        "biology",
+        "geography"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "植物适应",
+        "峭壁生态",
+        "野外观察",
+        "九死还魂草",
+        "叶片形态"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "无穷小亮在岷江沿岸峭壁观察野生植物，发现不少植物叶片明显偏小，借现场样本讲解峭壁强风、土壤贫瘠、水分难存等环境压力如何塑造迷你叶形态，并穿插黄栌与黄芦的名称区别、九死还魂草耐旱特性等植物鉴定知识。视频以边走边看的方式把植物形态与生存环境联系起来，引导观众理解“小叶子”背后的适应智慧。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "为什么岷江峭壁上的植物会普遍长出迷你叶子？试着用自己的话解释。",
+          "referenceAnswer": "峭壁风大、土壤少、水分不容易保存，小叶子能减少水分散失和受风面积，帮助植物在恶劣环境里存活，是长期适应环境的结果。",
+          "hints": [
+            "先想想峭壁和普通草地相比，风、土、水有什么不同。",
+            "叶子越大蒸腾和受风面积越大，小叶子可能更省水、更抗风。"
+          ],
+          "keywords": [
+            "迷你叶",
+            "峭壁环境",
+            "耐旱",
+            "风阻",
+            "植物适应"
+          ]
+        },
+        "openQuestions": [
+          "如果把峭壁上的植物移到湿润肥沃的地方，它们的叶子会慢慢变大吗？为什么？",
+          "除了峭壁，还有哪些环境会让植物演化出特别的叶子形态？"
+        ],
+        "handsOnIdea": null,
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1rB4y197qo",
+      "platform": "bilibili",
+      "videoId": "BV1rB4y197qo",
+      "sourceType": "original_creator",
+      "title": "一看就会用的配色技巧，拯救你的配色！",
+      "author": "新来的设计师",
+      "durationSeconds": 214,
+      "subjects": [
+        "art"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "配色技巧",
+        "色彩理论",
+        "色相环",
+        "美术设计",
+        "互补色"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频用约三分半钟讲透配色的底层逻辑：先选一个主色相，只改饱和度和明度，就是最不容易出错的单色相配色；色相环上相隔60度以内是邻近色，120度是对比色，180度是互补色，视觉冲击依次增强。作者用示例图演示同一画面换不同配色方案后的效果差别，帮初学者摆脱“颜色一多就乱”的困境。评论区有观众整理出完整笔记，也有人对示例图的配色效果提出不同看法。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "视频说单色相配色最不容易出错——你能用自己的话解释，为什么只改同一个颜色的深浅，画面就不容易乱吗？",
+          "referenceAnswer": "因为这些颜色都来自同一个色相，天生就是“一家人”，不会互相打架；只调明度和饱和度，画面就有统一的色调，再用深浅区分主次就够了。",
+          "hints": [
+            "想想画面里同时出现红、绿、蓝、黄四个完全不同的颜色时，眼睛会先看哪里？",
+            "同一个蓝色，加白变浅、加黑变深，把它们放在一起会觉得冲突吗？"
+          ],
+          "keywords": [
+            "色相",
+            "明度",
+            "饱和度",
+            "统一色调",
+            "主色"
+          ]
+        },
+        "openQuestions": [
+          "如果让你给“海底火山”这个场景配色，你会选哪一组颜色关系？为什么？",
+          "生活里有没有哪个App或动画片的配色让你一眼记住？它可能用了视频里的哪种配色法？"
+        ],
+        "handsOnIdea": "在纸上画一个简易色相环，点出红、黄、蓝等几个主色；再挑一个最喜欢的颜色，分别加白、加黑各调出两格，做成四格色卡，看看它们放在一起是不是天然和谐。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Fj421Z7MF",
+      "platform": "bilibili",
+      "videoId": "BV1Fj421Z7MF",
+      "sourceType": "original_creator",
+      "title": "三体问题究竟是什么？为什么说科学的尽头是神学？",
+      "author": "李永乐老师官方",
+      "durationSeconds": 839,
+      "subjects": [
+        "astronomy",
+        "math"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "三体问题",
+        "混沌理论",
+        "万有引力",
+        "庞加莱",
+        "天体力学"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频从《三体》小说切入，讲解三体问题的数学本质：为什么三个天体在万有引力作用下的运动会比两个天体难得多。李永乐在板上推演，说明两体问题有精确的公式解，而三体因彼此引力相互牵制、轨道对起点极其敏感，庞加莱证明它不存在通用解析解，并由此开创了混沌研究。节目进一步解释“微小扰动改变未来”的含义，指出这正是小说里恒纪元与乱纪元来回切换的科学背景，最后讲到牛顿曾想从天体运行中寻找上帝存在的证据。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "用自己的话说说：为什么只是多了一个天体，问题就从“能算出来”变成“算不出来”了？",
+          "referenceAnswer": "两个天体在万有引力下的运动有精确公式解，轨道像椭圆一样可以提前画出来。加到三个天体后，每个天体同时被另外两个拉扯，引力相互牵制，轨道对出发时的位置和速度极其敏感，差一点点结果就会天差地别。庞加莱证明这类问题不存在通用的解析解，只能一步步做数值近似，时间一长就无法精确预测。",
+          "hints": [
+            "先想两个天体：谁绕谁转是确定的，像画一个规整的椭圆；三个天体时，每个天体同时被另外两个拽着。",
+            "再想“差一点点”：如果出发位置只差一毫米，过了很久以后，两条轨道还会差不多吗？"
+          ],
+          "keywords": [
+            "三体问题",
+            "万有引力",
+            "混沌",
+            "庞加莱",
+            "初始条件"
+          ]
+        },
+        "openQuestions": [
+          "太阳系其实也是一个多体系统，它为什么能稳定运转几十亿年？这个“稳定”放到宇宙尺度上还算长吗？",
+          "既然混沌让长期预测变得不可能，那天气预报还有意义吗？它究竟能准到什么程度？"
+        ],
+        "handsOnIdea": "拿两张一样的纸，一张完全摊平、一张轻轻折一道痕，同时从同一高度松手，看落点差多远；重复几次，体会“初始条件差一点点，结果差很多”。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1Mg411U7Sq",
+      "platform": "bilibili",
+      "videoId": "BV1Mg411U7Sq",
+      "sourceType": "original_creator",
+      "title": "过目不忘词源故事4 | 源自希腊神话的必学英语习语",
+      "author": "夏冰雹频道",
+      "durationSeconds": 147,
+      "subjects": [
+        "english",
+        "history"
+      ],
+      "contentType": "story",
+      "tags": [
+        "希腊神话",
+        "英语习语",
+        "词源记忆",
+        "词汇拓展",
+        "神话典故"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "本片是「过目不忘词源故事」系列第 4 集，围绕源自希腊神话的英语习语展开：先讲神话人物的遭遇，再引出由人名或故事演化而来的英文表达，如 Cassandra（预警不被相信的人）、Herculean（需要巨力的）、Midas touch（点石成金的本事），并说明这些词在现代英语里的实际用法。全片不足三分钟，一集只解决一个词源知识点，属于轻量、可反复观看的词汇拓展内容。需要说明的是，本次抓取的字幕文本与标题、评论内容严重不符，实际讲解细节仍需以原片为准。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "有人说某位商人有 Midas touch，这到底是在夸他还是提醒他？如果把这个故事反过来讲，会变成什么样的警告？",
+          "referenceAnswer": "Midas touch 指做什么都能赚钱、点石成金的本事，是夸奖；但神话原故事里迈达斯王最后连食物和女儿都变成金子，差点饿死，所以反过来讲就是警告：只盯着财富可能失去更重要的东西。同一个典故既能夸人，也藏着教训。",
+          "hints": [
+            "先回忆故事结尾：国王得到点金术后，最先遭殃的是什么？",
+            "再想想：如果一个词既能夸人又带警告，说话人靠什么语气和场合来区分？"
+          ],
+          "keywords": [
+            "Midas touch",
+            "点石成金",
+            "希腊神话",
+            "习语",
+            "反讽"
+          ]
+        },
+        "openQuestions": [
+          "中文里也有很多成语来自古代故事，比如「叶公好龙」「守株待兔」。你觉得用故事记成语和用故事记英语习语，方法上有什么相通的地方？",
+          "如果让你从希腊神话里挑一个角色，为他造一个新英文单词，你会选谁？这个词该表示什么意思？"
+        ],
+        "handsOnIdea": "做三张「神话人物—英语习语」对照小卡：正面画人物简笔小像，背面写习语、一句中文故事梗概和一句自己造的英文例句，贴在书桌前。",
+        "english": {
+          "words": [
+            "Cassandra",
+            "Herculean",
+            "Midas touch"
+          ],
+          "prompt": "跟读三遍，注意 Herculean 的重音在第三个音节 /hɜːˈkjuːliən/，Midas touch 中 Midas 的 s 读 /s/ 不读 /z/。"
+        }
+      }
+    },
+    {
+      "id": "bili-BV1sx411r7pG",
+      "platform": "bilibili",
+      "videoId": "BV1sx411r7pG",
+      "sourceType": "original_creator",
+      "title": "3个诀窍讲出流利英文",
+      "author": "阿滴英文",
+      "durationSeconds": 375,
+      "subjects": [
+        "english"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "英语口语",
+        "发音技巧",
+        "连读弱读",
+        "英语学习",
+        "口语流利度"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频中阿滴用约六分钟分享让英文听起来更流利的三个诀窍，落点主要在发音层面：一是母语者说话时元音后的 t、d、p、g、k 常被弱化甚至省略，二是单词之间的连读与浊化（如 t/d 在两个元音之间变软）会让整句更顺，三是提醒「讲得快」不等于「讲得流利」，重点在节奏与重音的自然。片中穿插示范与对比，风格轻松。观众弹幕也围绕「td 浊化」「省音」等点展开讨论，属于轻量的口语发音技巧课。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "阿滴说，让人听起来流利的关键往往不是「多背单词、说得更快」，而是把一些音「省掉」。你能用自己的话解释一下，为什么省音和连读反而让英语更地道吗？",
+          "referenceAnswer": "因为母语者说话时会把力气放在重读的词上，功能词和非重读音节就被压扁、弱化，甚至把 t、d、p、g、k 这类音吞掉；相邻单词的尾音和首音还会连起来读。这样一串话就有了节奏和起伏，听起来自然顺滑，而不是一个词一个词地蹦出来。",
+          "hints": [
+            "想想我们说中文时会不会也把「一个」说得含含糊糊，重点词才咬清楚？",
+            "试着把一句话里不重要的词读得很轻很轻，只把关键词读重，听听效果有什么不同。"
+          ],
+          "keywords": [
+            "连读",
+            "弱读",
+            "省音",
+            "重音节奏",
+            "流利度"
+          ]
+        },
+        "openQuestions": [
+          "你平时听英文歌或看英文视频时，有没有哪句台词你觉得「他根本没把音发全」，但你却听懂了？那是靠什么听懂的？",
+          "如果让你把自己说的一段英文录下来，和原声对比，你猜自己最容易「吃掉」的是哪几个音？"
+        ],
+        "handsOnIdea": "用手机录下自己读一句英文短句，再播放一遍原声或跟读音频，用笔在句子上圈出「自己读得很清楚、但原声里几乎听不到」的音，比较两遍的差别。",
+        "english": {
+          "words": [
+            "fluent",
+            "pronunciation",
+            "linking"
+          ],
+          "prompt": "跟着慢读三遍，再把重音放在 fluent 和 linking 上快读一遍：Fluent speech comes from linking words together."
+        }
+      }
+    },
+    {
+      "id": "bili-BV1sF1rzWERJ",
+      "platform": "bilibili",
+      "videoId": "BV1sF1rzWERJ",
+      "sourceType": "original_creator",
+      "title": "网络热传生物鉴定 第66期",
+      "author": "无穷小亮的科普日常",
+      "durationSeconds": 810,
+      "subjects": [
+        "biology",
+        "society"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "生物鉴定",
+        "辟谣纠错",
+        "物种识别",
+        "生活常识",
+        "严谨表达"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "本期是网络热传生物与常识的鉴定合集：小亮老师逐条核查网友转发的视频和说法，指出其中被传错的物种名称与概念——例如把「基地围场养殖虾」误传成某种虾的品种名，把抗生素笼统叫作「消炎药」，以及把动画、漫画、动漫混为一谈。他先还原说法的来源，再给出准确解释，并顺带预判弹幕里可能出现的「这不都一样吗」式反驳，强调错误说法一旦流传就会以讹传讹、难以找到正确源头。全片节奏轻松，但核心是教观众分清「听起来差不多」和「事实正确」的差别。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "视频里为什么说「差不多、一个意思」这种说法其实很危险？如果换你来跟同学解释，你会怎么讲清楚？",
+          "referenceAnswer": "因为名字一旦被叫错并广泛传播，错误就会替代正确说法，以后想找正确来源都难。比如「基围虾」原本说的是用围场方式养殖的虾，而不是某个虾的品种；「消炎药」和抗生素也不是一回事。所以要么不说，要说就说准确，并给出依据。",
+          "hints": [
+            "想想如果全班都把同一个词用错了，后来还能查回正确说法吗？",
+            "试着举一个视频里的具体例子，先讲原来的意思，再讲被传成的意思。"
+          ],
+          "keywords": [
+            "以讹传讹",
+            "基围虾",
+            "抗生素",
+            "准确表达",
+            "证据"
+          ]
+        },
+        "openQuestions": [
+          "你在生活中听过哪些「大家都这么说但其实不对」的说法？打算怎么去核实它？",
+          "如果朋友坚持一个错误说法并且不愿意看完解释，你会用什么方式让他愿意听下去？"
+        ],
+        "handsOnIdea": "和家长一起翻一翻家里的药盒说明书，找找有没有「抗生素」「抗菌」字样，看看它和平时说的「消炎」是不是一回事（只读说明，不动药）。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1jV4y1A79N",
+      "platform": "bilibili",
+      "videoId": "BV1jV4y1A79N",
+      "sourceType": "original_creator",
+      "title": "还怕没动作？POPPING干货⚠️fresno的59种变化",
+      "author": "Vanqor",
+      "durationSeconds": 289,
+      "subjects": [
+        "dance"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "街舞",
+        "Popping",
+        "Fresno",
+        "舞蹈教学",
+        "律动训练"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频用约五分钟讲解Popping中的基础动作Fresno（弗雷斯诺）：先给出前后左右四拍的原始框架，再通过改变方向顺序、节奏切分、身体朝向与手臂角度，衍生出数十种组合变化；全程反复强调每个位置都要把pop打清晰、动作到位后再发力，避免只学外形不学发力。整体是面向有基础舞者的动作库扩充教程，适合跟练参考。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果把Fresno原本的“前-后-左-右”改成“前-左-后-右”，你觉得观众看到的画面感觉会有什么不一样？为什么？",
+          "referenceAnswer": "原顺序前后、左右对称，看起来平衡、稳，有种“对称美”；改顺序后身体重心和视线会偏斜，节奏感更强但少了平衡感，观众会觉得更“歪”更有变化，但也更容易乱。",
+          "hints": [
+            "先想前后左右两两对称时，身体重心落在哪里。",
+            "再想顺序打乱后，观众的眼睛会先被哪一侧的动作吸引。"
+          ],
+          "keywords": [
+            "Fresno",
+            "pop",
+            "对称",
+            "方向变化",
+            "节奏切分"
+          ]
+        },
+        "openQuestions": [
+          "视频说一个基础动作能变出几十种花样，这种“一变多”的思路还能用在你正在学的哪些事情上？",
+          "如果让你给Fresno再加一种变化，你会改方向、改节奏还是改身体高度？为什么？"
+        ],
+        "handsOnIdea": "对着镜子做4拍Fresno：前-后-左-右，每拍先到位停半秒，再打一次pop；录10秒视频回看自己左右是否对称。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1nUJZzeETV",
+      "platform": "bilibili",
+      "videoId": "BV1nUJZzeETV",
+      "sourceType": "original_creator",
+      "title": "2025版规定动作-街舞-初级-A套",
+      "author": "大写的伯特",
+      "durationSeconds": 418,
+      "subjects": [
+        "dance"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "街舞",
+        "规定动作",
+        "初级A套",
+        "比赛考级",
+        "舞蹈练习"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频围绕“2025版规定动作-街舞-初级-A套”展开，展示或教学街舞初级A套的规定动作组合，帮助学习者熟悉成套动作的顺序与音乐节拍。弹幕中不少观众提到正在学这套动作、准备比赛考级或彩排，说明它与少儿街舞赛事和考级练习场景联系紧密。由于缺少字幕抽样和AI大纲，视频对动作的分解程度、讲解清晰度及安全提示需运营抽看原片进一步确认。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果你要把这套初级A动作教给同伴，你会先带他练哪一段、怎么数拍子？",
+          "referenceAnswer": "先挑动作衔接最顺的一段，按音乐节拍慢速分解：先练脚步和重心转换，再合拍做上肢，最后把前后动作连起来，并提醒同伴保持节奏和动作到位。",
+          "hints": [
+            "先把成套动作拆成4拍或8拍的小段。",
+            "用慢速口令数拍，再逐步合上原速音乐。"
+          ],
+          "keywords": [
+            "街舞",
+            "规定动作",
+            "节拍",
+            "动作衔接",
+            "跟练"
+          ]
+        },
+        "openQuestions": [
+          "你觉得比赛规定动作和自由编舞，练习重点有什么不同？",
+          "如果想让自己跳得更整齐，你会怎么用手机录像自查？"
+        ],
+        "handsOnIdea": "在家找一块防滑空旷地面，用慢速数拍把视频里的一段动作拆成4拍练习，录10秒回看手脚是否同步。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV15m4y1p7eR",
+      "platform": "bilibili",
+      "videoId": "BV15m4y1p7eR",
+      "sourceType": "original_creator",
+      "title": "烂画拯救计划之【清洗】 常用化学试剂 | 揭秘古法秘方 | 业内准则",
+      "author": "在下曼妥思",
+      "durationSeconds": 600,
+      "subjects": [
+        "art",
+        "science"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "名画修复",
+        "化学试剂",
+        "文物修复",
+        "溶剂清洗",
+        "古法工艺"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "UP主用一期十分钟的实操，演示如何把一幅状态糟糕的旧画救回来：先判断画面脏污程度与颜料、墨色的耐受度，再挑选合适的化学试剂在不显眼处做小范围试样，确认不会跑墨、掉色后才正式清洗。片中交代了肥皂类表面活性剂、有机溶剂等常见清洗材料的作用与风险，也提到“蒸画”这类古法手段，以及修复行业里不伤画心、优先可逆的准则。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "修复师给一幅老画清洗之前，为什么总要先在角落里试一点点药水？",
+          "referenceAnswer": "因为每幅画的纸张、颜料和墨对溶剂的耐受度都不一样，先在小范围试用，可以观察会不会掉色、跑墨或伤到画心，确认安全后再大面积使用，避免造成无法挽回的损失。",
+          "hints": [
+            "想想画面上的颜料和墨遇到水或溶剂时，可能会发生什么变化",
+            "如果整幅画直接上药水，出了问题是还能补救，还是彻底没救了？"
+          ],
+          "keywords": [
+            "溶剂",
+            "跑墨",
+            "小范围试样",
+            "不可逆",
+            "画心"
+          ]
+        },
+        "openQuestions": [
+          "如果让你清洗家里的旧书或旧照片，你会先做哪一步测试，才敢继续往下擦？",
+          "古人没有现代化学试剂，他们可能用哪些材料和方法来清洁书画？"
+        ],
+        "handsOnIdea": "找一张自己画过的旧画或废纸，用棉签蘸一点清水，在边角轻轻擦几下，看看颜料和墨会不会晕开——这就是修复师动手前必做的“小范围试样”。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV11uHQ6CEH4",
+      "platform": "bilibili",
+      "videoId": "BV11uHQ6CEH4",
+      "sourceType": "original_creator",
+      "title": "【千古难题】律动/Groove究竟是什么，一节课让你彻底弄懂",
+      "author": "GrooveHypnos",
+      "durationSeconds": 330,
+      "subjects": [
+        "music",
+        "dance"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "街舞律动",
+        "音乐节奏",
+        "Groove",
+        "Hiphop",
+        "乐感训练"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频尝试用一节课解释街舞与音乐中的“律动/Groove”概念，强调它不只是某个固定动作，而是身体对音乐声部互锁关系的感受与表达；并区分Bounce、Rock、Swing等常用表现模式与Groove本身。高赞热评进一步讨论Rhythm、Pulse与Groove的区别，说明内容能引发观众继续学习，适合对街舞和音乐节奏感兴趣的大童。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果不用“律动”这个词，你会怎么向朋友解释Groove？它和单纯做Bounce动作有什么不同？",
+          "referenceAnswer": "Groove更像身体对音乐里不同声部互相咬合、推动的感觉作出整体回应；Bounce只是常用表现方式之一，不能代表全部Groove。",
+          "hints": [
+            "先想想音乐里是不是有鼓点、贝斯等不同声音在互相配合。",
+            "再想想身体只能上下弹动，还是可以用点头、肩膀、脚步等不同部位一起表达。"
+          ],
+          "keywords": [
+            "律动",
+            "声部互锁",
+            "身体表达",
+            "Bounce",
+            "音乐节奏"
+          ]
+        },
+        "openQuestions": [
+          "为什么同一段音乐，不同舞者跳出来的Groove感觉可能不一样？",
+          "你能找一首歌，指出其中让你想点头或跺脚的节奏层吗？"
+        ],
+        "handsOnIdea": "放一段节奏清晰的音乐，先用手指轻拍稳定脉冲，再用点头或肩膀加入另一层节奏，感受两个动作“咬合”起来的律动。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV1qp4y1s7P1",
+      "platform": "bilibili",
+      "videoId": "BV1qp4y1s7P1",
+      "sourceType": "original_creator",
+      "title": "人民币是怎么制作的？揭秘人民币制作全过程",
+      "author": "Big秘探",
+      "durationSeconds": 298,
+      "subjects": [
+        "tech",
+        "society"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "人民币",
+        "印钞工艺",
+        "防伪技术",
+        "制造揭秘",
+        "货币知识"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频围绕人民币的印制流程展开，从纸张材料、雕刻模板、水印、变色油墨、无酸纸到凸轮印刷机等防伪与印刷环节进行揭秘，并提到冠字号码和抽样检测等质量把控。观众弹幕对棉浆纸、电脑化升级等细节展开讨论，也有人对‘普通白纸’等说法提出质疑。整体属于制造工艺类科普，但正片准确性与表述严谨度仍需复核。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果朋友问你‘人民币为什么不是随便一张纸就能印’，你会用视频里的哪些工艺来解释？",
+          "referenceAnswer": "可以从纸张材料、雕刻模板、水印、变色油墨、无酸纸和印刷设备等方面说明：人民币用了特殊材料和多重防伪工艺，不是普通白纸加普通印刷就能复制。",
+          "hints": [
+            "先想想视频提到的人民币纸张和普通纸有什么不同。",
+            "再回忆防伪环节：水印、变色油墨、雕刻模板分别起什么作用。"
+          ],
+          "keywords": [
+            "棉浆纸",
+            "水印",
+            "变色油墨",
+            "雕刻模板",
+            "防伪"
+          ]
+        },
+        "openQuestions": [
+          "除了人民币，你还知道哪些国家在货币上用了特殊材料或防伪技术？",
+          "如果让你设计一张校园纪念币，你会加入什么防伪或识别设计？"
+        ],
+        "handsOnIdea": "在家长陪同下拿一张纸币，用放大镜观察水印、安全线和凹凸感，讨论这些设计如何帮助防伪。",
+        "english": null
+      }
+    },
+    {
+      "id": "bili-BV15Cum6QEU1",
+      "platform": "bilibili",
+      "videoId": "BV15Cum6QEU1",
+      "sourceType": "original_creator",
+      "title": "为什么有些干毛巾不吸水？这个现象你可能从未注意过！",
+      "author": "炫酷的Mr氧",
+      "durationSeconds": 401,
+      "subjects": [
+        "science"
+      ],
+      "contentType": "experiment",
+      "tags": [
+        "表面张力",
+        "亲水与疏水",
+        "毛细现象",
+        "生活科学",
+        "化学实验"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频从实验室抹布和家用擦手毛巾干时不吸水、水珠滚动的日常现象切入，解释毛巾纤维虽亲水，但干燥表面可能因微观粗糙结构和空气滞留形成Cassie态，水珠难以铺展；经按压、停留或清洗去除油污后，表面转为Wenzel态，水才能进入纤维并发生毛细吸水。还延伸到植物绒毛叶、果实表皮等生活案例，说明表面结构与蜡质、油污对亲水性的影响。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "干毛巾明明是亲水材料，为什么水珠一开始会在上面滚动，按一下才吸进去？",
+          "referenceAnswer": "干燥毛巾表面有微观粗糙结构和滞留空气，水珠像坐在“空气垫”上，处于Cassie态，接触面小所以滚动；按压或停留会挤走空气、让水接触纤维，转为Wenzel态，再靠毛细作用吸进去。",
+          "hints": [
+            "先想水珠和毛巾之间有没有一层空气。",
+            "再想按压后水是接触到了纤维，还是仍悬在表面。"
+          ],
+          "keywords": [
+            "亲水性",
+            "Cassie态",
+            "Wenzel态",
+            "毛细现象",
+            "表面粗糙度"
+          ]
+        },
+        "openQuestions": [
+          "为什么荷叶上的水珠也会滚动？它和干毛巾的情况有什么相同和不同？",
+          "如果毛巾沾了油，为什么用肥皂清洗后可能恢复吸水？"
+        ],
+        "handsOnIdea": "拿一块干燥毛巾和一张纸巾，分别滴几滴水，观察水珠是滚动还是铺开；再用手按压或等一会儿，看看水是否被吸进去，并记录表面变化。",
+        "english": null
+      }
+    },
     {
       "id": "bili-BV1wT411V77U",
       "platform": "bilibili",
@@ -4342,6 +5530,881 @@
           "episodeId": "ep93521",
           "videoId": "BV1pf4y1M7fK",
           "durationSeconds": 901
+        }
+      ]
+    },
+    {
+      "id": "series-guobao-s1",
+      "kind": "series",
+      "platform": "bilibili",
+      "sourceKind": "bangumi",
+      "title": "如果国宝会说话 第一季",
+      "author": "央视纪录",
+      "subjects": [
+        "history",
+        "art",
+        "chinese"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "纪录片",
+        "博物馆",
+        "中外文明",
+        "文物国宝"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "episodes": [
+        {
+          "index": 1,
+          "title": "第 1 集：人头壶",
+          "episodeId": "ep165008",
+          "durationSeconds": 295
+        },
+        {
+          "index": 2,
+          "title": "第 2 集：贾湖骨笛",
+          "episodeId": "ep165009",
+          "durationSeconds": 285
+        },
+        {
+          "index": 3,
+          "title": "第 3 集：陶鹰鼎",
+          "episodeId": "ep165010",
+          "durationSeconds": 285
+        },
+        {
+          "index": 4,
+          "title": "第 4 集：龙山蛋壳黑陶杯",
+          "episodeId": "ep165011",
+          "durationSeconds": 285
+        },
+        {
+          "index": 5,
+          "title": "第 5 集：红山玉龙",
+          "episodeId": "ep165012",
+          "durationSeconds": 330
+        },
+        {
+          "index": 6,
+          "title": "第 6 集：凌家滩玉版玉龟",
+          "episodeId": "ep168910",
+          "durationSeconds": 300
+        },
+        {
+          "index": 7,
+          "title": "第 7 集：良渚玉琮王",
+          "episodeId": "ep168911",
+          "durationSeconds": 300
+        },
+        {
+          "index": 8,
+          "title": "第 8 集：镶嵌绿松石铜牌饰",
+          "episodeId": "ep168912",
+          "durationSeconds": 300
+        },
+        {
+          "index": 9,
+          "title": "第 9 集：殷墟嵌绿松石甲骨",
+          "episodeId": "ep168913",
+          "durationSeconds": 285
+        },
+        {
+          "index": 10,
+          "title": "第 10 集：后母戊鼎",
+          "episodeId": "ep168914",
+          "durationSeconds": 300
+        },
+        {
+          "index": 11,
+          "title": "第 11 集：妇好玉凤",
+          "episodeId": "ep169469",
+          "durationSeconds": 300
+        },
+        {
+          "index": 12,
+          "title": "第 12 集：鸮尊",
+          "episodeId": "ep169470",
+          "durationSeconds": 300
+        },
+        {
+          "index": 13,
+          "title": "第 13 集：利簋",
+          "episodeId": "ep169471",
+          "durationSeconds": 300
+        },
+        {
+          "index": 14,
+          "title": "第 14 集：何尊",
+          "episodeId": "ep169472",
+          "durationSeconds": 285
+        },
+        {
+          "index": 15,
+          "title": "第 15 集：玉组佩",
+          "episodeId": "ep169473",
+          "durationSeconds": 300
+        },
+        {
+          "index": 16,
+          "title": "第 16 集：三星堆青铜人像",
+          "episodeId": "ep172650",
+          "durationSeconds": 295
+        },
+        {
+          "index": 17,
+          "title": "第 17 集：三星堆青铜神树",
+          "episodeId": "ep172651",
+          "durationSeconds": 300
+        },
+        {
+          "index": 18,
+          "title": "第 18 集：太阳神鸟金箔",
+          "episodeId": "ep172652",
+          "durationSeconds": 300
+        },
+        {
+          "index": 19,
+          "title": "第 19 集：大克鼎",
+          "episodeId": "ep172653",
+          "durationSeconds": 300
+        },
+        {
+          "index": 20,
+          "title": "第 20 集：古滇国贮贝器",
+          "episodeId": "ep172654",
+          "durationSeconds": 300
+        },
+        {
+          "index": 21,
+          "title": "第 21 集：莲鹤方壶",
+          "episodeId": "ep173357",
+          "durationSeconds": 315
+        },
+        {
+          "index": 22,
+          "title": "第 22 集：曾侯乙尊盘",
+          "episodeId": "ep173358",
+          "durationSeconds": 300
+        },
+        {
+          "index": 23,
+          "title": "第 23 集：越王勾践剑",
+          "episodeId": "ep173359",
+          "durationSeconds": 300
+        },
+        {
+          "index": 24,
+          "title": "第 24 集：错金银铜版兆域图",
+          "episodeId": "ep173360",
+          "durationSeconds": 300
+        },
+        {
+          "index": 25,
+          "title": "第 25 集：虎符",
+          "episodeId": "ep173361",
+          "durationSeconds": 330
+        }
+      ]
+    },
+    {
+      "id": "series-gugong-100",
+      "kind": "series",
+      "platform": "bilibili",
+      "sourceKind": "bangumi",
+      "title": "故宫100",
+      "author": "哔哩哔哩纪录片",
+      "subjects": [
+        "art",
+        "history",
+        "geography"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "纪录片",
+        "建筑与设计赏析",
+        "中国古建筑",
+        "中外文明"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "episodes": [
+        {
+          "index": 1,
+          "title": "第 1 集：天地之间",
+          "episodeId": "ep757246",
+          "durationSeconds": 360
+        },
+        {
+          "index": 2,
+          "title": "第 2 集：至大无外",
+          "episodeId": "ep757601",
+          "durationSeconds": 360
+        },
+        {
+          "index": 3,
+          "title": "第 3 集：有容乃大",
+          "episodeId": "ep757602",
+          "durationSeconds": 360
+        },
+        {
+          "index": 4,
+          "title": "第 4 集：五凤朝天",
+          "episodeId": "ep757603",
+          "durationSeconds": 360
+        },
+        {
+          "index": 5,
+          "title": "第 5 集：四面玲珑",
+          "episodeId": "ep757604",
+          "durationSeconds": 361
+        },
+        {
+          "index": 6,
+          "title": "第 6 集：玉带天河",
+          "episodeId": "ep758359",
+          "durationSeconds": 361
+        },
+        {
+          "index": 7,
+          "title": "第 7 集：威猛铜狮",
+          "episodeId": "ep758360",
+          "durationSeconds": 361
+        },
+        {
+          "index": 8,
+          "title": "第 8 集：皇帝归宿",
+          "episodeId": "ep758361",
+          "durationSeconds": 361
+        },
+        {
+          "index": 9,
+          "title": "第 9 集：大地色彩",
+          "episodeId": "ep758362",
+          "durationSeconds": 361
+        },
+        {
+          "index": 10,
+          "title": "第 10 集：国家仪式",
+          "episodeId": "ep758363",
+          "durationSeconds": 361
+        },
+        {
+          "index": 11,
+          "title": "第 11 集：检阅天下",
+          "episodeId": "ep761435",
+          "durationSeconds": 361
+        },
+        {
+          "index": 12,
+          "title": "第 12 集：光影时间",
+          "episodeId": "ep761436",
+          "durationSeconds": 361
+        },
+        {
+          "index": 13,
+          "title": "第 13 集：帝王心镜",
+          "episodeId": "ep761437",
+          "durationSeconds": 361
+        },
+        {
+          "index": 14,
+          "title": "第 14 集：金砖墁地",
+          "episodeId": "ep761438",
+          "durationSeconds": 361
+        },
+        {
+          "index": 15,
+          "title": "第 15 集：座拥天下",
+          "episodeId": "ep761439",
+          "durationSeconds": 361
+        },
+        {
+          "index": 16,
+          "title": "第 16 集：六龙御天",
+          "episodeId": "ep763400",
+          "durationSeconds": 361
+        },
+        {
+          "index": 17,
+          "title": "第 17 集：为君之道",
+          "episodeId": "ep763401",
+          "durationSeconds": 361
+        },
+        {
+          "index": 18,
+          "title": "第 18 集：镇殿神符",
+          "episodeId": "ep763402",
+          "durationSeconds": 361
+        },
+        {
+          "index": 19,
+          "title": "第 19 集：巧夺天工",
+          "episodeId": "ep763403",
+          "durationSeconds": 361
+        },
+        {
+          "index": 20,
+          "title": "第 20 集：金光灿烂",
+          "episodeId": "ep763404",
+          "durationSeconds": 361
+        },
+        {
+          "index": 21,
+          "title": "第 21 集：吉祥瑞兽",
+          "episodeId": "ep763405",
+          "durationSeconds": 360
+        },
+        {
+          "index": 22,
+          "title": "第 22 集：木建筑",
+          "episodeId": "ep763406",
+          "durationSeconds": 360
+        },
+        {
+          "index": 23,
+          "title": "第 23 集：中间意味",
+          "episodeId": "ep763407",
+          "durationSeconds": 360
+        },
+        {
+          "index": 24,
+          "title": "第 24 集：皇家殿试",
+          "episodeId": "ep763408",
+          "durationSeconds": 360
+        },
+        {
+          "index": 25,
+          "title": "第 25 集：最大构件",
+          "episodeId": "ep763409",
+          "durationSeconds": 360
+        },
+        {
+          "index": 26,
+          "title": "第 26 集：王者中轴",
+          "episodeId": "ep763410",
+          "durationSeconds": 361
+        },
+        {
+          "index": 27,
+          "title": "第 27 集：龙飞在天",
+          "episodeId": "ep763411",
+          "durationSeconds": 361
+        },
+        {
+          "index": 28,
+          "title": "第 28 集：龙宫未故",
+          "episodeId": "ep763412",
+          "durationSeconds": 361
+        },
+        {
+          "index": 29,
+          "title": "第 29 集：门钉纪事",
+          "episodeId": "ep763413",
+          "durationSeconds": 361
+        },
+        {
+          "index": 30,
+          "title": "第 30 集：紫禁天街",
+          "episodeId": "ep763414",
+          "durationSeconds": 361
+        },
+        {
+          "index": 31,
+          "title": "第 31 集：御门听政",
+          "episodeId": "ep763415",
+          "durationSeconds": 361
+        },
+        {
+          "index": 32,
+          "title": "第 32 集：正大光明",
+          "episodeId": "ep763416",
+          "durationSeconds": 361
+        },
+        {
+          "index": 33,
+          "title": "第 33 集：深宫传说",
+          "episodeId": "ep763417",
+          "durationSeconds": 361
+        },
+        {
+          "index": 34,
+          "title": "第 34 集：传国宝玺",
+          "episodeId": "ep763418",
+          "durationSeconds": 361
+        },
+        {
+          "index": 35,
+          "title": "第 35 集：天地交泰",
+          "episodeId": "ep763419",
+          "durationSeconds": 361
+        },
+        {
+          "index": 36,
+          "title": "第 36 集：皇帝大婚",
+          "episodeId": "ep763420",
+          "durationSeconds": 361
+        },
+        {
+          "index": 37,
+          "title": "第 37 集：萨满祭祀",
+          "episodeId": "ep763421",
+          "durationSeconds": 361
+        },
+        {
+          "index": 38,
+          "title": "第 38 集：时间机器",
+          "episodeId": "ep763422",
+          "durationSeconds": 361
+        },
+        {
+          "index": 39,
+          "title": "第 39 集：清风尚武",
+          "episodeId": "ep763423",
+          "durationSeconds": 361
+        },
+        {
+          "index": 40,
+          "title": "第 40 集：宫廷绘画",
+          "episodeId": "ep763424",
+          "durationSeconds": 361
+        },
+        {
+          "index": 41,
+          "title": "第 41 集：秘书班子",
+          "episodeId": "ep763425",
+          "durationSeconds": 361
+        },
+        {
+          "index": 42,
+          "title": "第 42 集：皇家藏书",
+          "episodeId": "ep763426",
+          "durationSeconds": 361
+        },
+        {
+          "index": 43,
+          "title": "第 43 集：皇帝学堂",
+          "episodeId": "ep763427",
+          "durationSeconds": 361
+        },
+        {
+          "index": 44,
+          "title": "第 44 集：以心传心",
+          "episodeId": "ep763428",
+          "durationSeconds": 361
+        },
+        {
+          "index": 45,
+          "title": "第 45 集：大内出版",
+          "episodeId": "ep763429",
+          "durationSeconds": 361
+        },
+        {
+          "index": 46,
+          "title": "第 46 集：玄武大帝",
+          "episodeId": "ep768815",
+          "durationSeconds": 360
+        },
+        {
+          "index": 47,
+          "title": "第 47 集：庇佑大明",
+          "episodeId": "ep768816",
+          "durationSeconds": 361
+        },
+        {
+          "index": 48,
+          "title": "第 48 集：皇家选秀",
+          "episodeId": "ep768817",
+          "durationSeconds": 361
+        },
+        {
+          "index": 49,
+          "title": "第 49 集：皇宫禁苑",
+          "episodeId": "ep768818",
+          "durationSeconds": 361
+        },
+        {
+          "index": 50,
+          "title": "第 50 集：再见紫禁城",
+          "episodeId": "ep768819",
+          "durationSeconds": 361
+        },
+        {
+          "index": 51,
+          "title": "第 51 集：隐形的历史",
+          "episodeId": "ep768820",
+          "durationSeconds": 360
+        },
+        {
+          "index": 52,
+          "title": "第 52 集：元代记忆",
+          "episodeId": "ep768821",
+          "durationSeconds": 361
+        },
+        {
+          "index": 53,
+          "title": "第 53 集：澡身浴德",
+          "episodeId": "ep768822",
+          "durationSeconds": 361
+        },
+        {
+          "index": 54,
+          "title": "第 54 集：后宫前朝",
+          "episodeId": "ep768823",
+          "durationSeconds": 361
+        },
+        {
+          "index": 55,
+          "title": "第 55 集：垂帘听政",
+          "episodeId": "ep768824",
+          "durationSeconds": 360
+        },
+        {
+          "index": 56,
+          "title": "第 56 集：勤政亲贤",
+          "episodeId": "ep768825",
+          "durationSeconds": 360
+        },
+        {
+          "index": 57,
+          "title": "第 57 集：权力中枢",
+          "episodeId": "ep768826",
+          "durationSeconds": 361
+        },
+        {
+          "index": 58,
+          "title": "第 58 集：皇帝书斋",
+          "episodeId": "ep768827",
+          "durationSeconds": 361
+        },
+        {
+          "index": 59,
+          "title": "第 59 集：皇帝卧室",
+          "episodeId": "ep768828",
+          "durationSeconds": 361
+        },
+        {
+          "index": 60,
+          "title": "第 60 集：水晶之愿",
+          "episodeId": "ep768829",
+          "durationSeconds": 360
+        },
+        {
+          "index": 61,
+          "title": "第 61 集：帝师之间",
+          "episodeId": "ep768830",
+          "durationSeconds": 360
+        },
+        {
+          "index": 62,
+          "title": "第 62 集：顺天承乾",
+          "episodeId": "ep768831",
+          "durationSeconds": 361
+        },
+        {
+          "index": 63,
+          "title": "第 63 集：六宫馀韵",
+          "episodeId": "ep768832",
+          "durationSeconds": 361
+        },
+        {
+          "index": 64,
+          "title": "第 64 集：后宫豪院",
+          "episodeId": "ep768833",
+          "durationSeconds": 361
+        },
+        {
+          "index": 65,
+          "title": "第 65 集：红楼一梦",
+          "episodeId": "ep768834",
+          "durationSeconds": 360
+        },
+        {
+          "index": 66,
+          "title": "第 66 集：景仰仁德",
+          "episodeId": "ep768835",
+          "durationSeconds": 360
+        },
+        {
+          "index": 67,
+          "title": "第 67 集：海棠依旧",
+          "episodeId": "ep768836",
+          "durationSeconds": 361
+        },
+        {
+          "index": 68,
+          "title": "第 68 集：甄选后妃",
+          "episodeId": "ep768837",
+          "durationSeconds": 361
+        },
+        {
+          "index": 69,
+          "title": "第 69 集：前世今生",
+          "episodeId": "ep768838",
+          "durationSeconds": 360
+        },
+        {
+          "index": 70,
+          "title": "第 70 集：潜龙飞天",
+          "episodeId": "ep768839",
+          "durationSeconds": 360
+        },
+        {
+          "index": 71,
+          "title": "第 71 集：潜邸重华",
+          "episodeId": "ep768840",
+          "durationSeconds": 361
+        },
+        {
+          "index": 72,
+          "title": "第 72 集：皇子宫区",
+          "episodeId": "ep768841",
+          "durationSeconds": 361
+        },
+        {
+          "index": 73,
+          "title": "第 73 集：菩提树下",
+          "episodeId": "ep768842",
+          "durationSeconds": 360
+        },
+        {
+          "index": 74,
+          "title": "第 74 集：月满西楼",
+          "episodeId": "ep768843",
+          "durationSeconds": 361
+        },
+        {
+          "index": 75,
+          "title": "第 75 集：宫墙内外",
+          "episodeId": "ep768844",
+          "durationSeconds": 361
+        },
+        {
+          "index": 76,
+          "title": "第 76 集：道法自然",
+          "episodeId": "ep768845",
+          "durationSeconds": 361
+        },
+        {
+          "index": 77,
+          "title": "第 77 集：紫禁寒暑",
+          "episodeId": "ep768846",
+          "durationSeconds": 361
+        },
+        {
+          "index": 78,
+          "title": "第 78 集：皇室炊烟",
+          "episodeId": "ep768847",
+          "durationSeconds": 360
+        },
+        {
+          "index": 79,
+          "title": "第 79 集：龙袍袈裟",
+          "episodeId": "ep768848",
+          "durationSeconds": 360
+        },
+        {
+          "index": 80,
+          "title": "第 80 集：宫中坛城",
+          "episodeId": "ep768849",
+          "durationSeconds": 361
+        },
+        {
+          "index": 81,
+          "title": "第 81 集：珍妃之死",
+          "episodeId": "ep768850",
+          "durationSeconds": 360
+        },
+        {
+          "index": 82,
+          "title": "第 82 集：长寿天下",
+          "episodeId": "ep768851",
+          "durationSeconds": 360
+        },
+        {
+          "index": 83,
+          "title": "第 83 集：翠玉江山",
+          "episodeId": "ep768852",
+          "durationSeconds": 361
+        },
+        {
+          "index": 84,
+          "title": "第 84 集：一诺千钧",
+          "episodeId": "ep768853",
+          "durationSeconds": 361
+        },
+        {
+          "index": 85,
+          "title": "第 85 集：魏晋风流",
+          "episodeId": "ep768854",
+          "durationSeconds": 360
+        },
+        {
+          "index": 86,
+          "title": "第 86 集：倦勤归政",
+          "episodeId": "ep768855",
+          "durationSeconds": 361
+        },
+        {
+          "index": 87,
+          "title": "第 87 集：手工艺再现",
+          "episodeId": "ep768856",
+          "durationSeconds": 361
+        },
+        {
+          "index": 88,
+          "title": "第 88 集：通景画修复",
+          "episodeId": "ep768857",
+          "durationSeconds": 360
+        },
+        {
+          "index": 89,
+          "title": "第 89 集：面壁九龙",
+          "episodeId": "ep768858",
+          "durationSeconds": 361
+        },
+        {
+          "index": 90,
+          "title": "第 90 集：移天缩地",
+          "episodeId": "ep768859",
+          "durationSeconds": 361
+        },
+        {
+          "index": 91,
+          "title": "第 91 集：尘封佛国",
+          "episodeId": "ep768860",
+          "durationSeconds": 361
+        },
+        {
+          "index": 92,
+          "title": "第 92 集：寂静的花",
+          "episodeId": "ep768861",
+          "durationSeconds": 361
+        },
+        {
+          "index": 93,
+          "title": "第 93 集：芸芸众神",
+          "episodeId": "ep768862",
+          "durationSeconds": 361
+        },
+        {
+          "index": 94,
+          "title": "第 94 集：内廷恭造",
+          "episodeId": "ep768863",
+          "durationSeconds": 361
+        },
+        {
+          "index": 95,
+          "title": "第 95 集：水火之间",
+          "episodeId": "ep768864",
+          "durationSeconds": 360
+        },
+        {
+          "index": 96,
+          "title": "第 96 集：洗心防患",
+          "episodeId": "ep768865",
+          "durationSeconds": 361
+        },
+        {
+          "index": 97,
+          "title": "第 97 集：奉天承运",
+          "episodeId": "ep768866",
+          "durationSeconds": 361
+        },
+        {
+          "index": 98,
+          "title": "第 98 集：戏乐升平",
+          "episodeId": "ep768867",
+          "durationSeconds": 360
+        },
+        {
+          "index": 99,
+          "title": "第 99 集：瑰丽庄严",
+          "episodeId": "ep768868",
+          "durationSeconds": 361
+        },
+        {
+          "index": 100,
+          "title": "第 100 集：看见看不见",
+          "episodeId": "ep768869",
+          "durationSeconds": 361
+        }
+      ]
+    },
+    {
+      "id": "series-cells-at-work-s2",
+      "kind": "series",
+      "platform": "bilibili",
+      "sourceKind": "bangumi",
+      "title": "工作细胞 第二季（中配版）",
+      "author": "哔哩哔哩番剧",
+      "subjects": [
+        "health",
+        "biology"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "人体免疫",
+        "健康成长",
+        "生物科普",
+        "科普动画"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": true,
+      "level": "starter",
+      "episodes": [
+        {
+          "index": 1,
+          "title": "第 1 集：肿包",
+          "episodeId": "ep408287",
+          "durationSeconds": 1431
+        },
+        {
+          "index": 2,
+          "title": "第 2 集：获得性免疫",
+          "episodeId": "ep408288",
+          "durationSeconds": 1431
+        },
+        {
+          "index": 3,
+          "title": "第 3 集：登革热",
+          "episodeId": "ep408289",
+          "durationSeconds": 1431
+        },
+        {
+          "index": 4,
+          "title": "第 4 集：螺旋菌",
+          "episodeId": "ep408290",
+          "durationSeconds": 1431
+        },
+        {
+          "index": 5,
+          "title": "第 5 集：细胞因子",
+          "episodeId": "ep408291",
+          "durationSeconds": 1431
+        },
+        {
+          "index": 6,
+          "title": "第 6 集：有害菌",
+          "episodeId": "ep408292",
+          "durationSeconds": 1431
+        },
+        {
+          "index": 7,
+          "title": "第 7 集：癌细胞2（前篇）",
+          "episodeId": "ep408293",
+          "durationSeconds": 1431
+        },
+        {
+          "index": 8,
+          "title": "第 8 集：癌细胞2（后篇）",
+          "episodeId": "ep408294",
+          "durationSeconds": 1416
         }
       ]
     }
