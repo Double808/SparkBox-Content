@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "publishedAt": "2026-12-14T16:00:48.827Z",
+  "version": 5,
+  "publishedAt": "2026-12-16T02:31:47.245Z",
   "categories": [
     {
       "id": "cosmos",
@@ -218,6 +218,255 @@
   ],
   "items": [
     {
+      "id": "bili-BV1pc411p7ha",
+      "platform": "bilibili",
+      "videoId": "BV1pc411p7ha",
+      "sourceType": "original_creator",
+      "title": "足球盘带基础教学，解决你所有的带球问题！",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f0c2e51ca239b0f5e752e97b9e0fdbd231205165.jpg",
+      "author": "锦江7号",
+      "durationSeconds": 356,
+      "subjects": [
+        "sports"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "足球盘带",
+        "控球技巧",
+        "错误动作纠正",
+        "左右脚训练",
+        "球感练习"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "这是一支足球盘带入门教学：作者把带球动作拆成推、切、抹、点等触球方式，讲解脚触球部位、重心与步点配合，并亲自做出“错误示范”对照——比如一步一带却走成“一瘸一拐”，连续同侧切球让动作别扭，再给出修正方法；同时强调左右脚都要练、先求稳再求快的练习顺序。观众弹幕与热评都认可，觉得动作分析很实用，看完可以直接在家小范围练起来。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "视频里说连续两次都用“切球”会特别别扭，改成一次“推球”就流畅了。你觉得这是为什么？推和切在脚触球的方向和身体姿势上有什么不一样？",
+          "referenceAnswer": "因为切球时脚掌常需要横着扫过球面，动作方向偏横向，连续做两次会让身体迅速扭向一侧，重心和步点被迫跟着改，就容易别扭、走成一瘸一拐；而推球是用脚内侧把球顺着行进方向送出去，身体朝向更自然，一步一带节奏连贯，所以连续控球时更流畅。合理做法是根据行进方向组合推与切，而不是连续做同方向切球。",
+          "hints": [
+            "想想脚碰到球的瞬间，是顺着方向“送”出去，还是横着“扫”过去？",
+            "试着站起来空脚做两下横切的感觉，看看你的肩膀和重心是不是要扭一下。"
+          ],
+          "keywords": [
+            "推球",
+            "切球",
+            "触球部位",
+            "重心",
+            "步点配合"
+          ]
+        },
+        "openQuestions": [
+          "如果家里只有两三个矿泉水瓶那么大的空间，你能设计一套“推—切—抹”小范围控球组合练习吗？大概怎么摆、练多久？",
+          "热评里说“犯错+思考+总结=进步”。你最近在练什么动作或技能，遇到的最大别扭点是什么？能不能找出真正的原因？"
+        ],
+        "handsOnIdea": "找两只矿泉水瓶或两个书包当标志物，间隔一两米。用脚内侧把球从左边“推”到右边，再用另一只脚“推”回来，来回二十次；注意每次抬头看前方，不要低头看球。再换成切球试一试，比较哪种更顺、为什么。"
+      }
+    },
+    {
+      "id": "bili-BV1Ap4y1W7wz",
+      "platform": "bilibili",
+      "videoId": "BV1Ap4y1W7wz",
+      "sourceType": "original_creator",
+      "title": "2M1207b：人类史上首次直接成像的系外行星",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/491b6cf2873c41737f10127c18ac1050e15ff235.jpg",
+      "author": "星空大嘟嘟",
+      "durationSeconds": 194,
+      "subjects": [
+        "astronomy"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "系外行星",
+        "褐矮星",
+        "直接成像",
+        "天文观测",
+        "宇宙探索"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频用约3分钟讲解系外行星2M1207b：它是人类历史上第一颗被直接成像出来的系外行星，绕着一颗褐矮星2M1207运转，距离地球约170光年。片子解释了褐矮星为何被称为“失败的恒星”——质量不足以点燃氢聚变，却仍以残存热量发出红外微光；也借此对比飞马座51b一类通过视向速度间接发现的行星，说明直接成像需要在强光旁分辨极暗光点的观测困难，并顺带科普开氏温度与摄氏温度的换算。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "褐矮星几乎算不上恒星，亮得很勉强，那为什么科学家反而能靠它“拍”出旁边的行星？换成太阳这样的亮恒星，会遇到什么麻烦？",
+          "referenceAnswer": "褐矮星温度只有几百到上千开尔文，发出的光微弱，行星相对它没那么容易被完全淹没，所以光点和行星的亮度对比没那么悬殊，直接成像反而可行。如果换成太阳这样的明亮恒星，恒星的光会严重眩光，把行星微弱的反射光彻底淹没，需要用日冕仪、遮光板甚至多个望远镜组成的干涉设备才能挡住恒星的光。",
+          "hints": [
+            "想一想：两张夜景，一张旁边开着大路灯，一张只有萤火虫，哪张能拍到微弱的小灯？",
+            "关键不在行星本身多亮，而在于“光源”和“行星”的亮度差有多大。"
+          ],
+          "keywords": [
+            "直接成像",
+            "褐矮星",
+            "亮度对比",
+            "遮光",
+            "日冕仪"
+          ]
+        },
+        "openQuestions": [
+          "弹幕里有人问“那会不会有生命”。一颗温度只有几百开尔文、又被褐矮星微光照着的行星，你觉得可能存在宜居环境吗？需要哪些条件？",
+          "既然褐矮星被叫作“失败的恒星”，那它和真正的恒星、和木星这样的巨行星，分界线到底靠什么来判断？"
+        ],
+        "handsOnIdea": "关灯后用一支强光手电（模拟褐矮星）和一颗微弱LED小灯（模拟行星）放在相隔一拳的位置，先直接看，再用一根手指或纸板挡在强光前面，观察小灯是否“现身”——这就是天文学家遮住恒星光芒看行星的原理。"
+      }
+    },
+    {
+      "id": "bili-BV1Wk4y1T78P",
+      "platform": "bilibili",
+      "videoId": "BV1Wk4y1T78P",
+      "sourceType": "original_creator",
+      "title": "全网最强过人教学：给你成体系的过人思路+训练方法！",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/dba9632458feda36b5887715a0a89aca39393324.jpg",
+      "author": "锦江7号",
+      "durationSeconds": 210,
+      "subjects": [
+        "sports"
+      ],
+      "contentType": "diy",
+      "tags": [
+        "足球过人",
+        "一对一对抗",
+        "控球训练",
+        "节奏变化",
+        "足球基本功"
+      ],
+      "parentOptIn": false,
+      "chatMode": "sports_nudge",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "这条视频是一个约 7 分钟的足球 1v1 过人教学。作者先在世界级球员的实例上带出“成体系的过人思路”，再讲核心逻辑：靠控球找到机会，用小幅度、快速的触球制造节奏差，把防守人的重心和步点调动起来，拉开距离后加速转身突破。视频说明了这套方法的适用边界：它属于阵地战和低速一对一的解法；高速生吃、靠第一脚触球直接过人等情况不在讨论范围。被包夹时，最合理的选择是把球传给空位队友。后半段给出可以按分解动作反复练的训练手势，比如背身内跨步要快、幅度要大；评论区还补充建议：练熟之后不要只在场上空想，要找水平相当的对手打高强度 1v1，把动作真正练成比赛能力。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "视频里说“过人不是比谁跑得快”，而是先调整角度、把防守人的重心调到一边，再转身突破。你能不能试着用自己的话，讲讲防守人的重心为什么会先“被骗走”，以及这一点为什么比速度更关键？",
+          "referenceAnswer": "防守人需要面对你的进攻方向站好位置。如果你稍微改变进攻角度，或者用几次小幅快速的触球改变节奏，防守人就得不停转身、迈步来跟上你，身体重心会偏向一侧，脚步也会停顿。这时你突然加速转向，他就来不及回位。所以本质上是先制造“节奏差和重心差”，再用爆发力把它兑现成空当；如果没有把防守人带动起来，单纯跑得快，反而正好被他挡在正面。",
+          "hints": [
+            "想象你是防守人：对手每变一次方向，你的脚是不是都必须重新迈一步？连续变几次，你的重心还稳吗？",
+            "想想“停顿”这一刻有多重要：为什么等对手的脚步停下来或重心移偏的瞬间再加速，比一开始就往前冲更容易冲过去？"
+          ],
+          "keywords": [
+            "重心",
+            "节奏差",
+            "触球",
+            "进攻角度",
+            "1v1"
+          ]
+        },
+        "openQuestions": [
+          "如果你带球时被两个人前后夹击，为什么视频里说“传出去就完事了”可能比硬着头皮过人要更聪明？这时候你会怎么观察队友的位置？",
+          "你最怕对手用哪一种假动作？能不能反过来，为它设计一个 1 分钟的小练习，专门练怎么应对？"
+        ],
+        "handsOnIdea": "在家里腾出一小块地板，用软球或足球做 30 秒“原地小幅左右脚快速触球”，每组只求触球频率和身体轻快，不求大力。做两组后停下来感受一下：脚步变轻快了，是不是更容易突然变向？这就是视频里说的“节奏差”的感觉。"
+      }
+    },
+    {
+      "id": "bili-BV1eS4y1X77a",
+      "platform": "bilibili",
+      "videoId": "BV1eS4y1X77a",
+      "sourceType": "original_creator",
+      "title": "赤道能看到的恒星数量比两极多？你所在地理纬度能看到多南面的星呢？",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8e71d54f7220a73c1b49baa8660b5c5fcc053f7f.jpg",
+      "author": "星空大嘟嘟",
+      "durationSeconds": 249,
+      "subjects": [
+        "astronomy",
+        "geography"
+      ],
+      "contentType": "documentary",
+      "tags": [
+        "天球坐标",
+        "赤纬与纬度",
+        "北极星高度",
+        "可见星空范围",
+        "观星入门"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "advanced",
+      "summary": "视频从“赤道能看到的星星是否比两极多”这个反直觉问题切入，用天球与赤纬坐标讲清观测者纬度如何决定可见天区：赤道上一年中不同季节累计可以遍览整个天球，但每个夜晚仍只能看到约半个天空；越靠近两极，天球旋转轨迹与地平越平行，恒显圈与恒隐圈范围越大，能看到的天区只剩宇宙的一半。片中进一步给出北极星高度等于当地纬度的实用规律，并说明如何推算在自己城市最南能看到哪些星，还顺带提到城市光污染与大气厚度对实际观测的影响。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "如果赤道上一整年能把天空看个遍，为什么一个晚上却看不到全部星星？",
+          "referenceAnswer": "因为地球在自转，赤道上任何时刻只有半个天球在地平线以上，另一半在地平线以下；只有随着季节更替，地球公转让夜半球朝向的变化，不同月份才能轮换看到天球的不同部分，所以把全年夜晚加起来才凑齐全部天空。",
+          "hints": [
+            "想象你站在赤道上，抬头一瞬间看到的地平线以上是多大的空间？",
+            "地球公转会让夜空中“正上方”指向的天区随季节改变吗？"
+          ],
+          "keywords": [
+            "天球",
+            "赤纬",
+            "地平线以上半天空",
+            "地球自转",
+            "公转季节变化"
+          ]
+        },
+        "openQuestions": [
+          "如果搬去漠河（北纬约53°）或新加坡（北纬约1°）看同一晚的星空，能看到的最南边的星会差多少？",
+          "南半球没有像北极星那样明亮的南极星，观测者还能用什么办法判断自己所在纬度？"
+        ],
+        "handsOnIdea": "选一个晴朗夜晚，先查好自己所在城市纬度，再用“手臂伸直握拳、一拳约10°”的方法估算北极星离地平线有几拳高，看看是不是刚好等于当地纬度。"
+      }
+    },
+    {
+      "id": "bili-BV1KU4y1Y7u6",
+      "platform": "bilibili",
+      "videoId": "BV1KU4y1Y7u6",
+      "sourceType": "original_creator",
+      "title": "最长的英文单词到底是哪个?!",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c68c2ea533a90eca0c7bfe6f4cb3a9cf91205f7a.jpg",
+      "author": "英语兔",
+      "durationSeconds": 132,
+      "subjects": [
+        "english",
+        "science"
+      ],
+      "contentType": "animation",
+      "tags": [
+        "英语词汇",
+        "最长单词",
+        "趣味英语",
+        "文字游戏",
+        "科学命名"
+      ],
+      "parentOptIn": false,
+      "chatMode": "standard",
+      "requiresVip": false,
+      "level": "starter",
+      "summary": "视频从“最长的英文单词到底是哪个”切入，先用 smiles 中被 mile 隔开的两个 s 玩文字游戏，再展示 supercalifragilisticexpialidocious、internationalization 等超长英文词，说明长词可以拆解理解；最后提到肌联蛋白 titin 的化学全名长到十几万字母，带观众重新认识“单词长度”的标准与趣味。",
+      "chatSeed": {
+        "comprehension": {
+          "question": "视频里说 smiles 是“最长单词”，它真的是字母最多吗？这个梗提醒我们判断单词长度时要注意什么？",
+          "referenceAnswer": "不是。smiles 是把两个 s 之间夹了一个 mile（英里），属于文字游戏；判断最长单词要先说清标准，比如按字母数量、是否是日常词、是否算专有名词或化学全名。",
+          "hints": [
+            "把 smiles 拆成 s + mile + s 看看。",
+            "想想“最长”是在比字母数量，还是在玩文字位置的双关。"
+          ],
+          "keywords": [
+            "smiles",
+            "mile",
+            "词长标准",
+            "文字游戏"
+          ]
+        },
+        "openQuestions": [
+          "如果让你制定“最长英文单词”的评选规则，你会规定只算日常单词、专有名词还是化学名称？为什么？",
+          "你还见过哪些看起来短、其实藏着另一个英文单词的词？"
+        ],
+        "handsOnIdea": "在家里的英文包装或书封上找一个最长的单词，数数字母，再试着按词根或音节拆成几段读一读。",
+        "english": {
+          "words": [
+            "mile",
+            "internationalization",
+            "supercalifragilisticexpialidocious"
+          ],
+          "prompt": "先跟读 mile；再把 internationalization 按音节慢慢拆开读，最后挑战超级长词，不追求快，只求读清。"
+        }
+      }
+    },
+    {
       "id": "bili-BV1H34y1R7qc",
       "platform": "bilibili",
       "videoId": "BV1H34y1R7qc",
@@ -270,7 +519,8 @@
           ],
           "prompt": "跟着视频慢读三词，注意重音在前、中间带/j/滑音，再录一遍对比。"
         }
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/93913b82ed559f8db7675c8e316cf94e0b0cdb1f.jpg"
     },
     {
       "id": "bili-BV1Yknb6fEdn",
@@ -318,7 +568,8 @@
         ],
         "handsOnIdea": "找一张中国地图，用彩笔把诗里出现的五岭、乌蒙山、金沙江、大渡河、岷山连成一条长征路线，并标出你觉得最难走的一段。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/63ae66c0d83e77a25573028d19b84d4c1eb06615.jpg"
     },
     {
       "id": "bili-BV1CV411E7q4",
@@ -366,7 +617,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/75e43c120cf84d338925a10e70d7f87df8c0e750.jpg"
     },
     {
       "id": "bili-BV1Q9CCzTE7i",
@@ -415,7 +667,8 @@
         ],
         "handsOnIdea": "用两本书或两块纸板相向挤压，中间留缝并撒上一层米或沙，模拟板块挤压与河流沉积怎样在群山间填出平地。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4223c9b8909ce72bb69e9e368bff9b92feeb32ad.jpg"
     },
     {
       "id": "bili-BV1Pg4y1f7Dn",
@@ -464,7 +717,8 @@
         ],
         "handsOnIdea": "在纸上写“史、事、吏、使”，圈出相同部件，猜猜各自多出的部件带来什么新意思，再查一个字的甲骨文写法。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/66b83ae1d4c646f8d5c56a35d47c5166e2c769da.jpg"
     },
     {
       "id": "bili-BV1QC411x7jX",
@@ -513,7 +767,8 @@
         ],
         "handsOnIdea": "拿纸笔临摹甲骨文“年”（上禾下人）以及“犬”“豕”，观察古人抓住了哪些典型特征。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cac96b810bdc138b3b725ff2806644e797eed734.jpg"
     },
     {
       "id": "bili-BV1jhK36VEG2",
@@ -562,7 +817,8 @@
         ],
         "handsOnIdea": "在家长陪同下，用磁铁分别靠近铁勺、铝箔、铜线，观察哪些被吸住，想想回收时为什么要先分选金属。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/90c379f999fcd5a923a794277ea5543d78330313.jpg"
     },
     {
       "id": "bili-BV1CJ411575b",
@@ -610,7 +866,8 @@
         ],
         "handsOnIdea": "用红、黄、蓝三色水彩或彩色铅笔在纸上做混色小测：分别调出偏暖的绿和偏冷的绿，再试着加入一点点互补色，观察颜色如何变灰、变沉。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7585df8526e4d2f023357cb86e86801272cd5aa9.jpg"
     },
     {
       "id": "bili-BV19axg6HEny",
@@ -659,7 +916,8 @@
         ],
         "handsOnIdea": "用几根筷子或冰棍棒互相搭接，搭一个小拱桥模型，轻压中间观察力怎样传到两端；注意别用尖锐或过长的材料。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/779decb370b26ccedb2e628ef94853110b5aa713.jpg"
     },
     {
       "id": "bili-BV1gs411m7XZ",
@@ -707,7 +965,8 @@
         ],
         "handsOnIdea": "用一根橡皮筋套在空纸盒上，轻触橡皮筋不同位置再拨动，听听音色变化，感受泛音与共鸣。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5301335f912a724fa78c2f3e2396e430aea60023.jpg"
     },
     {
       "id": "bili-BV1o34y1j7iQ",
@@ -755,7 +1014,8 @@
         ],
         "handsOnIdea": "拿一张纸画出你心中的交响乐团座位图，用不同颜色标出弦乐、木管、铜管和打击乐，再给每个声部写一句“负责什么”。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1fe00811387c444aa30fb9abaa832785e4d0485d.jpg"
     },
     {
       "id": "bili-BV1RtwrzwEdi",
@@ -804,7 +1064,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f9b674397c963bb0ad1f77ce0d617d31c2d67070.jpg"
     },
     {
       "id": "bili-BV1NoW36TEJ7",
@@ -853,7 +1114,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/aaacf7181d7544927c3eb3bbff13762754150bd5.jpg"
     },
     {
       "id": "bili-BV1rB4y197qo",
@@ -901,7 +1163,8 @@
         ],
         "handsOnIdea": "在纸上画一个简易色相环，点出红、黄、蓝等几个主色；再挑一个最喜欢的颜色，分别加白、加黑各调出两格，做成四格色卡，看看它们放在一起是不是天然和谐。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c26a019c42672b98e28f0147aac7aab6e213601f.jpg"
     },
     {
       "id": "bili-BV1Fj421Z7MF",
@@ -950,7 +1213,8 @@
         ],
         "handsOnIdea": "拿两张一样的纸，一张完全摊平、一张轻轻折一道痕，同时从同一高度松手，看落点差多远；重复几次，体会“初始条件差一点点，结果差很多”。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ebd9757533aca5b7b58602906cd35489cd8c300b.jpg"
     },
     {
       "id": "bili-BV1Mg411U7Sq",
@@ -1006,7 +1270,8 @@
           ],
           "prompt": "跟读三遍，注意 Herculean 的重音在第三个音节 /hɜːˈkjuːliən/，Midas touch 中 Midas 的 s 读 /s/ 不读 /z/。"
         }
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/62492e99800b2cae055b3c3360dc2b59be697dcc.jpg"
     },
     {
       "id": "bili-BV1sx411r7pG",
@@ -1061,7 +1326,8 @@
           ],
           "prompt": "跟着慢读三遍，再把重音放在 fluent 和 linking 上快读一遍：Fluent speech comes from linking words together."
         }
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e8d3ec12e7fb7f08c30789c2653ebddca821988e.jpg"
     },
     {
       "id": "bili-BV1sF1rzWERJ",
@@ -1110,7 +1376,8 @@
         ],
         "handsOnIdea": "和家长一起翻一翻家里的药盒说明书，找找有没有「抗生素」「抗菌」字样，看看它和平时说的「消炎」是不是一回事（只读说明，不动药）。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e35f8ab8919b122ee07846759a6e11ac055cbe52.jpg"
     },
     {
       "id": "bili-BV1jV4y1A79N",
@@ -1158,7 +1425,8 @@
         ],
         "handsOnIdea": "对着镜子做4拍Fresno：前-后-左-右，每拍先到位停半秒，再打一次pop；录10秒视频回看自己左右是否对称。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2739ac1a0cdcfdc24fc6bde30c7846d10ce1fbd2.jpg"
     },
     {
       "id": "bili-BV1nUJZzeETV",
@@ -1206,7 +1474,8 @@
         ],
         "handsOnIdea": "在家找一块防滑空旷地面，用慢速数拍把视频里的一段动作拆成4拍练习，录10秒回看手脚是否同步。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/821cd187eda0eb7371e4b72d3a782717bb4f18fb.jpg"
     },
     {
       "id": "bili-BV15m4y1p7eR",
@@ -1255,7 +1524,8 @@
         ],
         "handsOnIdea": "找一张自己画过的旧画或废纸，用棉签蘸一点清水，在边角轻轻擦几下，看看颜料和墨会不会晕开——这就是修复师动手前必做的“小范围试样”。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/70ed5ee3efd584a4072c75e405c7db60d1101cb0.jpg"
     },
     {
       "id": "bili-BV11uHQ6CEH4",
@@ -1304,7 +1574,8 @@
         ],
         "handsOnIdea": "放一段节奏清晰的音乐，先用手指轻拍稳定脉冲，再用点头或肩膀加入另一层节奏，感受两个动作“咬合”起来的律动。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/459cc15526ef247be37c3e3fba2d62b5b6c8756c.jpg"
     },
     {
       "id": "bili-BV1qp4y1s7P1",
@@ -1353,7 +1624,8 @@
         ],
         "handsOnIdea": "在家长陪同下拿一张纸币，用放大镜观察水印、安全线和凹凸感，讨论这些设计如何帮助防伪。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/393c75721764964ec10da29b8460e3770801f780.jpg"
     },
     {
       "id": "bili-BV15Cum6QEU1",
@@ -1401,7 +1673,8 @@
         ],
         "handsOnIdea": "拿一块干燥毛巾和一张纸巾，分别滴几滴水，观察水珠是滚动还是铺开；再用手按压或等一会儿，看看水是否被吸进去，并记录表面变化。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dc6745468e400cf28037203b218f174063c55a71.jpg"
     },
     {
       "id": "bili-BV1wT411V77U",
@@ -1450,7 +1723,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a5527610b1b770c0bdea102c5d1baae68ca00151.jpg"
     },
     {
       "id": "bili-BV1Xz411b7Sn",
@@ -1498,7 +1772,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5b65b652f7653e8a0ba9cbb35f9157fe611f9924.jpg"
     },
     {
       "id": "bili-BV1rP34zREV6",
@@ -1547,7 +1822,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7d54f6693ed0c3cbd3ccad0ced8cc39fe00d6ed5.jpg"
     },
     {
       "id": "bili-BV1Nm4y1K7Cr",
@@ -1596,7 +1872,8 @@
         ],
         "handsOnIdea": "拿纸笔先画一只简笔鹿，再查一查“鹿”的甲骨文字形，对比古人抓住了哪些特征。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/80eafc16083f4ec6577139bb65b79e186b434f47.jpg"
     },
     {
       "id": "bili-BV1dp4y1C7oJ",
@@ -1645,7 +1922,8 @@
         ],
         "handsOnIdea": "打开 Scratch，用变量记录得分，做3道乘法题；答对后广播切换到下一题。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c36404a22558e02d0d9add5247efe7d781c87567.jpg"
     },
     {
       "id": "bili-BV1dP4y1j78A",
@@ -1693,7 +1971,8 @@
         ],
         "handsOnIdea": "连续一周观察小区或路边同一种植物，记录发芽、开花或落叶变化，并写下当天天气，做一张简易物候小表。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/65ab644113a1c04cf1745c5a000187e0828d6fa8.jpg"
     },
     {
       "id": "bili-BV195411K7mM",
@@ -1742,7 +2021,8 @@
         ],
         "handsOnIdea": "做一张“动作清单”：把自己会的动作按跑、跳、投、爬、滚、平衡分类打勾，看看是不是只集中在一种运动里，再挑一个空白格这周去试一试。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/45effbae93105683a99886bae44d64f00f3e75b7.jpg"
     },
     {
       "id": "bili-BV114411j7AD",
@@ -1791,7 +2071,8 @@
         ],
         "handsOnIdea": "把同一根黄瓜切两片，一片直接吃，另一片蘸极少酱油，比较调味如何改变食材本味；少量尝味即可。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4fc1b230942b5311ad70608279e9e086375d1023.jpg"
     },
     {
       "id": "bili-BV1y5411K7sW",
@@ -1840,7 +2121,8 @@
         ],
         "handsOnIdea": "和家人一起记录一周入睡与起床时间，算出平均睡眠时长，并观察第二天精神状态的简单变化。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7f742b787eda48c35130be224a61e95a6601b77c.jpg"
     },
     {
       "id": "bili-BV1rvsqznE3Q",
@@ -1889,7 +2171,8 @@
         ],
         "handsOnIdea": "用硬纸板剪出带凹凸卡口的插片，拼一个人字形“榫卯”小支架；再剪一个用回形针充当“钉子”固定的版本，对比两者被轻推时哪种更稳、哪种更容易松脱。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ff1605154f4471c22c4c145c36f8e615c4d811d5.jpg"
     },
     {
       "id": "bili-BV1LSC1zUE7p",
@@ -1938,7 +2221,8 @@
         ],
         "handsOnIdea": "在一张纸上画一条地平线，定一个消失点，再把桌边或窗框的平行线延长到该点，观察画面纵深感和空间感的变化。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f052f6b6a0bb3abcbb8bbdc5509a6b8c36f1b9d8.jpg"
     },
     {
       "id": "bili-BV1J9pJ67E9F",
@@ -1987,7 +2271,8 @@
         ],
         "handsOnIdea": "用两张硬卡纸各剪一道宽度相同的口子，互相垂直插接成十字，再把四片卡纸拼成一个小方框，轻轻压住两边晃动，观察哪个方向最稳、哪个方向会松脱；想更稳时，可以把卡口剪成上宽下窄的梯形，对比前后差别。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1a46de21a50df2e432769f5d4bd724681445c74e.jpg"
     },
     {
       "id": "bili-BV1uUyCzvEhF",
@@ -2036,7 +2321,8 @@
         ],
         "handsOnIdea": "找一根筷子当“昂”，一支铅笔当支点：把硬币放在筷子两端不同位置，感受“头压尾翘”的杠杆比变化，看看支点挪一挪，要多大的力才能压起来。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dab36a70c2cc1b4ee1f779b8e03a65f7f9a72edd.png"
     },
     {
       "id": "bili-BV1iPF7ePEpN",
@@ -2082,7 +2368,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d3b7bd74579e88afe4d927c18d2278bcc71e078a.jpg"
     },
     {
       "id": "bili-BV1xr4y1y7Dd",
@@ -2131,7 +2418,8 @@
         ],
         "handsOnIdea": "用一张中国地图和一根细绳，沿地图上的长城示意线摆一摆、量一量，再按比例换算，感受‘地图上量长度’和‘实际长度’的差别。",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e7822f7d89f3de0f1131946a6bd92337460285b1.jpg"
     },
     {
       "id": "bili-BV1dpBoB7EMV",
@@ -2177,7 +2465,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/12191c7ae07abb2bfa1a2a2b6715ec2fb0e37f29.jpg"
     },
     {
       "id": "bili-BV1fYes6xEmq",
@@ -2223,7 +2512,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/97de2c245b622baa1d0392779b9dacc670d29ef4.jpg"
     },
     {
       "id": "bili-BV1R34y1Y7yN",
@@ -2268,7 +2558,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/43a0c3d7146acd9746b6de8902a0b64b3951ba5c.jpg"
     },
     {
       "id": "bili-BV1GfLw6vEbY",
@@ -2312,7 +2603,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a1a3ec1a83cb202a259312ad0de38383fdb56293.jpg"
     },
     {
       "id": "bili-BV1qx411V7uv",
@@ -2355,7 +2647,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a158e03c275e935d72a3117ca2787c3061a476ab.jpg"
     },
     {
       "id": "bili-BV1eqkYBsEbM",
@@ -2399,7 +2692,8 @@
         ],
         "handsOnIdea": "如果家里有食盐和温水，往杯子里加盐直到融不动，用棉线泡进去放两天看看能不能长出小盐粒，不试也没关系！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e709d6493b200f9429c83a4cd22070fe3bb0c749.jpg"
     },
     {
       "id": "bili-BV17z4y1z7WR",
@@ -2443,7 +2737,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/62db3836df371974aa241e2e76cd1ee6e2d66b6a.jpg"
     },
     {
       "id": "bili-BV1ua4y1A7HV",
@@ -2487,7 +2782,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b61440822916436d7672479506bec79ba393318e.jpg"
     },
     {
       "id": "bili-BV1iu4y1D7AZ",
@@ -2531,7 +2827,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/29e943689b2024107d01bf591449a078fef14628.jpg"
     },
     {
       "id": "bili-BV18k4y1S7Ta",
@@ -2575,7 +2872,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/91d5d2d456819cdb3f997e60e6b0a4b19c6928dd.jpg"
     },
     {
       "id": "bili-BV1Kx4y1v7Am",
@@ -2619,7 +2917,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6a0ce8e25b0b57c23151cee6464cba8f5f4d9e60.jpg"
     },
     {
       "id": "bili-BV1PYnc6AEqe",
@@ -2663,7 +2962,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6e0513cb8c72aa3cddef03f889a700761a6d775f.jpg"
     },
     {
       "id": "bili-BV1NEW16wEGN",
@@ -2707,7 +3007,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/11caacb80ab533b634178af70aae4db2371f283f.jpg"
     },
     {
       "id": "bili-BV1Yu6iBWEzy",
@@ -2751,7 +3052,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ba91815d85238697ea50624f8dddf5ad2c552c08.jpg"
     },
     {
       "id": "bili-BV19i421Z7Gp",
@@ -2795,7 +3097,8 @@
         ],
         "handsOnIdea": "拿根绳子拴个小橡皮或钥匙当摆锤，先拉高一点松手、再拉低一点松手，默数10秒摆几下试试看，不试也没关系！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d2f29a047d21fe78f44093e5db1928ee81ca202a.jpg"
     },
     {
       "id": "bili-BV1zt421b7uK",
@@ -2839,7 +3142,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c34d2a8b8c99391a621d98fd95cb384846740d44.jpg"
     },
     {
       "id": "bili-BV1M4411f7GS",
@@ -2882,7 +3186,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a3e9b272a2399d5f7837f5e03046192a21bc6303.jpg"
     },
     {
       "id": "bili-BV1PKWj62Ekm",
@@ -2932,7 +3237,8 @@
           ],
           "prompt": "试着用英文说说看：It looks like a hat, but it is an elephant inside!"
         }
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/db581e59e30fb27113d372af17be5b53f26b5732.jpg"
     },
     {
       "id": "bili-BV1GeytzfEFr",
@@ -2983,7 +3289,8 @@
           ],
           "prompt": "试着跟读这个词：unique（独一无二的）"
         }
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ced2888e275cc75048d3a089dc8961049f58dd16.jpg"
     },
     {
       "id": "bili-BV13x41117TL",
@@ -3034,7 +3341,8 @@
           ],
           "prompt": "试着读出单词：lyrics（歌词）和 rhythm（节奏）"
         }
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/49267ce20bc246be6304bf369a3ded0256854c23.jpg"
     },
     {
       "id": "bili-BV1jxMy6CELf",
@@ -3078,7 +3386,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/75983b9e0cf99d35de1e67e061c06b78c1b57445.jpg"
     },
     {
       "id": "bili-BV1RmLR6XEgq",
@@ -3122,7 +3431,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/deac92dabdd677bf5a06a470829671222eade42f.jpg"
     },
     {
       "id": "bili-BV1Za411C7WJ",
@@ -3158,7 +3468,8 @@
         "openQuestions": [],
         "handsOnIdea": "拿上篮球去楼下投十个近距离擦板球，感受一下手指拨球弧度！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d16ff4fec0a6940c7ae8849eaefc4ed04c11f2a3.jpg"
     },
     {
       "id": "bili-BV1Fh41157TT",
@@ -3194,7 +3505,8 @@
         "openQuestions": [],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7be54b71a85389d72255087c65f1af0ded546609.jpg"
     },
     {
       "id": "bili-BV1wZ4y1573M",
@@ -3230,7 +3542,8 @@
         "openQuestions": [],
         "handsOnIdea": "找个空地挑战连续颠球 5 个不落地，加油！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e34e5fbf7eebca0bc1219794ba12f24792580c20.jpg"
     },
     {
       "id": "bili-BV1je4y1R7zs",
@@ -3266,7 +3579,8 @@
         "openQuestions": [],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e588cc84dc445bd16f0aa81da7aca56cd636da47.jpg"
     },
     {
       "id": "bili-BV1pb4y1a7sR",
@@ -3302,7 +3616,8 @@
         "openQuestions": [],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b4616c94257e9060a729b922948a70092ea3a64a.jpg"
     },
     {
       "id": "bili-BV1MN411M7Ek",
@@ -3352,7 +3667,8 @@
           ],
           "prompt": "这集里出现了三个超酷的恐龙词汇，试着跟我念一遍吧：dinosaur、asteroid、extinction！"
         }
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f6b18d34098e22cda39eb4000e777139176adf5b.png"
     },
     {
       "id": "bili-BV18K421h7pn",
@@ -3394,7 +3710,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7c719e0374957f3c63b95613e6c0d68e92c1135f.jpg"
     },
     {
       "id": "bili-BV1gf4y1W7Dq",
@@ -3436,7 +3753,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f7845548e5f8c5516952a6bbc5f134eaa3212c77.jpg"
     },
     {
       "id": "bili-BV1MZ4y1F7Cq",
@@ -3479,7 +3797,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ec95645bc9ef9bcab606ab06eb6407afba21dc2a.jpg"
     },
     {
       "id": "bili-BV1SU4y1A7wX",
@@ -3521,7 +3840,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d27518953d181f85c9f57fff18618e8b092e89bb.jpg"
     },
     {
       "id": "bili-BV1YK4y1W71V",
@@ -3563,7 +3883,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5a6d3da0803eb2ec1dab87cbaf30f681918fab7d.jpg"
     },
     {
       "id": "bili-BV1Dd1HzVENm",
@@ -3604,7 +3925,8 @@
         ],
         "handsOnIdea": "如果家里刚好有气球，吹鼓后捏住气球口慢慢拉宽缝隙放气，听听音调会不会跟着缝隙松紧变化，不试也没关系！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/138e559daaa5141c770caaaec0a2a197840041d8.jpg"
     },
     {
       "id": "bili-BV1g6kSz7Ecj",
@@ -3645,7 +3967,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3abdd66f57f5c9ef413f93b4d3a3c4891f7409a5.jpg"
     },
     {
       "id": "bili-BV1LwyVzsETP",
@@ -3688,7 +4011,8 @@
         ],
         "handsOnIdea": "下次喝完牛奶如果顺手，可以翻看一眼包装盒上的配料表和杀菌方式，看看它写的是不是只有生牛乳，不看也没关系！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/df4314807705f2bb4147eda6169bae63415798fe.jpg"
     },
     {
       "id": "bili-BV1uf4y1P7v8",
@@ -3727,7 +4051,8 @@
         ],
         "handsOnIdea": "如果手边有积木齿轮或变速自行车，空转踏板观察一下大小齿轮转圈圈数的差别就很直观啦！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c7188cfa3bf3790ab7f284b146824161301db4dc.png"
     },
     {
       "id": "bili-BV1HX4y1K7RK",
@@ -3769,7 +4094,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/89c8bc492a06129d368dd0044255100628fa8752.jpg"
     },
     {
       "id": "bili-BV1Y34y1a76J",
@@ -3811,7 +4137,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f9ab6622afe497e478bc58ed9022e7b64207b5da.jpg"
     },
     {
       "id": "bili-BV1ye411x7Yg",
@@ -3852,7 +4179,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cec882551db1d56ea3516f10e6dc5edbf11b3773.jpg"
     },
     {
       "id": "bili-BV19z4y1p7C8",
@@ -3893,7 +4221,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/be3419feadee32b9cd68336b43c4319a7f4b1456.jpg"
     },
     {
       "id": "bili-BV1hL4y1L7Tj",
@@ -3936,7 +4265,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a6ef051cca1953357d9ab39e5d60a796b8b0569b.jpg"
     },
     {
       "id": "bili-BV1AM4y1a7iG",
@@ -3986,7 +4316,8 @@
           ],
           "prompt": "这集里爆米花炸开的三个英文关键词很好记，跟我一起读读看：popcorn、steam、pressure！"
         }
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5a9eb25e595987d7be83d73766ca1be11d7c7290.png"
     },
     {
       "id": "bili-BV19t411U7QC",
@@ -4027,7 +4358,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5e163b8f081d4b01d9dc893de26369dc9cd811b6.jpg"
     },
     {
       "id": "bili-BV1FL4y1K7Ve",
@@ -4069,7 +4401,8 @@
         ],
         "handsOnIdea": "如果桌边刚好有张废草稿纸，可以随手折成手风琴波浪形试试它能不能托起一支笔，不试也没关系！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4d4ed25f3daf53f1dcd26884fd675ec02cef9cb0.jpg"
     },
     {
       "id": "bili-BV1o54y1r7hq",
@@ -4110,7 +4443,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7af95b4e26d16a212a1b3f208f72404e37c89b1f.jpg"
     },
     {
       "id": "bili-BV1s3411H7KY",
@@ -4152,7 +4486,8 @@
         ],
         "handsOnIdea": "待会儿如果听到喜欢的歌，可以随手用手指在腿上跟着鼓点轻轻数一轮 1 到 8 拍玩玩，不试也没关系！",
         "english": null
-      }
+      },
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c2c0af63ae272c1a89c9cae588d09a934b9a03b4.jpg"
     },
     {
       "id": "bili-BV1rJ411p7MN",
@@ -4194,7 +4529,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b0d88bc8ff1a4548b92d7967813f454d364aa095.jpg"
     },
     {
       "id": "bili-BV1kf4y1e7yd",
@@ -4234,7 +4570,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1af2ba24f85613c4d3020c10c598e10328d3c820.jpg"
     },
     {
       "id": "bili-BV1mzWrzgEm6",
@@ -4276,7 +4613,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fe0ed6a905349daaf0792aaaf5c3825eab57f061.jpg"
     },
     {
       "id": "bili-BV1e34y1b7NY",
@@ -4319,7 +4657,8 @@
         ],
         "handsOnIdea": null,
         "english": null
-      }
+      },
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d0e5fa7fdfc76f8062b8f01e0beae5364b8c3dc7.jpg"
     }
   ],
   "series": [
@@ -4698,7 +5037,8 @@
           "page": 51,
           "durationSeconds": 162
         }
-      ]
+      ],
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/225195b889579a4e5d1f2198c582648d564911b6.jpg"
     },
     {
       "id": "series-mendeleev",
@@ -4754,7 +5094,8 @@
           "videoId": "BV1cK411G7dR",
           "durationSeconds": 1501
         }
-      ]
+      ],
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f9f825e6ae73c29d55a5047043b3cf5f243ec071.png"
     },
     {
       "id": "theater-hongmao-lantu",
@@ -5531,7 +5872,8 @@
           "videoId": "BV1pf4y1M7fK",
           "durationSeconds": 901
         }
-      ]
+      ],
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3bc6a06fe83d762afebafa77ee6d7cd00f465c59.jpg"
     },
     {
       "id": "series-guobao-s1",
@@ -5707,7 +6049,8 @@
           "episodeId": "ep173361",
           "durationSeconds": 330
         }
-      ]
+      ],
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6bfa0bc6c3612e204c44b03b19d10beab0cd303e.jpg"
     },
     {
       "id": "series-gugong-100",
@@ -6333,7 +6676,8 @@
           "episodeId": "ep768869",
           "durationSeconds": 361
         }
-      ]
+      ],
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c86881b6d5a3ca262b4488a482f9ae4d92a67977.png"
     },
     {
       "id": "series-cells-at-work-s2",
@@ -6406,7 +6750,8 @@
           "episodeId": "ep408294",
           "durationSeconds": 1416
         }
-      ]
+      ],
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/351df1f93aa21fd212087a60c57e3df6366f43cf.jpg"
     }
   ]
 }
